@@ -360,6 +360,11 @@ export default function App() {
     [allQuestions, getAns]
   );
 
+  const switchView = useCallback((nextView) => {
+    setView(nextView);
+    window.scrollTo({ top: 0 });
+  }, []);
+
   return (
     <div className="app-shell">
       <header className="topbar">
@@ -373,14 +378,14 @@ export default function App() {
           </div>
 
           <nav className="nav-tabs" aria-label="Workspace views">
-            <button className={`nav-tab ${view === 'study' ? 'active' : ''}`} onClick={() => setView('study')}>
+            <button className={`nav-tab ${view === 'study' ? 'active' : ''}`} onClick={() => switchView('study')}>
               Study
             </button>
-            <button className={`nav-tab ${view === 'review' ? 'active' : ''}`} onClick={() => setView('review')}>
+            <button className={`nav-tab ${view === 'review' ? 'active' : ''}`} onClick={() => switchView('review')}>
               Review
               {dueCount > 0 && <span className="badge-count">{dueCount}</span>}
             </button>
-            <button className={`nav-tab ${view === 'analytics' ? 'active' : ''}`} onClick={() => setView('analytics')}>
+            <button className={`nav-tab ${view === 'analytics' ? 'active' : ''}`} onClick={() => switchView('analytics')}>
               Mastery
             </button>
           </nav>

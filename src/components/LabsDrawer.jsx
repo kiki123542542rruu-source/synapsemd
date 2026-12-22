@@ -37,7 +37,7 @@ export default function LabsDrawer({ open, onClose }) {
             placeholder="Search lab (e.g., potassium, pH, lipase, INR)..."
             autoFocus
           />
-          <div style={{ display: 'flex', gap: 6, overflowX: 'auto', scrollbarWidth: 'none', whiteSpace: 'nowrap' }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
             {cats.map((c) => (
               <button key={c} className={`pill-btn ${cat === c ? 'solid-active' : ''}`} onClick={() => setCat(c)}>
                 {c}
