@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "updated": "2026-12-22",
+  "packs": [
+    {
+      "id": "cardio-pulm-renal",
+      "title": "Cardiopulmonary & Renal Emergencies",
+      "description": "High-yield Step 1↔2 hemodynamic, airway, acid-base, and microbiology cases.",
+      "file": "packs/cardio-pulm-renal.json",
+      "count": 6,
+      "systems": ["Cardiology", "Pulmonology", "Renal"]
+    },
+    {
+      "id": "endo-gi-heme",
+      "title": "Endocrine, GI & Hematology Traps",
+      "description": "Electrolyte cutoffs, hepatobiliary patterns, thyroid storm, and MAHA workup.",
+      "file": "packs/endo-gi-heme.json",
+      "count": 6,
+      "systems": ["Endocrinology", "GI", "Hematology"]
+    },
+    {
+      "id": "neuro-id-ob-psych",
+      "title": "Neuro, ID, OB/GYN & Psychiatry",
+      "description": "Time-critical CNS, obstetric, toxidrome, and antimicrobial coverage rules.",
+      "file": "packs/neuro-id-ob-psych.json",
+      "count": 6,
+      "systems": ["Infectious Disease", "Neurology", "OB/GYN", "Psychiatry"]
+    },
+    {
+      "id": "pharm-biostats-ethics",
+      "title": "Pharmacology, Biostats & Ethics",
+      "description": "Receptor selectivity, CYP interactions, RCT math, screening PPV, and consent.",
+      "file": "packs/pharm-biostats-ethics.json",
+      "count": 6,
+      "systems": ["Pharmacology", "Biostatistics", "Ethics"]
+    }
+  ]
+}

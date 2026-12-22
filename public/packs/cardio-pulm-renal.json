@@ -1,0 +1,190 @@
+[
+  {
+    "id": "q-cardio-rvmi",
+    "packId": "cardio-pulm-renal",
+    "title": "Acute Inferior & RV Infarction",
+    "system": "Cardiology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 62-year-old man is brought to the emergency department with 90 minutes of crushing substernal chest pressure, diaphoresis, and lightheadedness. His temperature is 36.8°C, blood pressure is 84/52 mm Hg, pulse is 58/min, respirations are 18/min, and oxygen saturation is 97% on room air. Physical examination reveals elevated jugular venous distension with Kussmaul sign, clear lungs to auscultation bilaterally, and no cardiac murmurs or gallops. An ECG shows 3-mm ST-segment elevations in leads II, III, and aVF with reciprocal ST depression in aVL; right-sided lead V4R shows 1.5-mm ST-segment elevation.",
+    "labs": null,
+    "leadIn": "In addition to activating emergent percutaneous coronary intervention and administering aspirin, which of the following is the most appropriate immediate intervention for his hypotension?",
+    "choices": [
+      { "k": "A", "text": "Administer intravenous isotonic normal saline bolus", "why": "Correct. This patient has an acute inferior STEMI complicated by right ventricular (RV) infarction (classic triad: hypotension, elevated JVD, clear lungs). The stunned RV is exquisitely preload-dependent; IV isotonic crystalloids optimize RV filling and restore left ventricular preload and cardiac output." },
+      { "k": "B", "text": "Administer sublingual nitroglycerin", "why": "Wrong (dangerous!). Nitrates dilate venous capacitance vessels via cGMP, sharply dropping RV preload and precipitating refractory shock. When would it be right? Uncomplicated angina or acute left-sided pulmonary edema with adequate blood pressure and NO RV infarction or recent PDE-5 inhibitor use." },
+      { "k": "C", "text": "Administer intravenous metoprolol", "why": "Wrong. Beta-blockers slow heart rate and reduce contractility, worsening both his sinus bradycardia (from SA/AV nodal ischemia via RCA) and impaired RV output. When would it be right? Hypertensive, tachycardic ACS patients without heart failure, shock, bradycardia, or heart block." },
+      { "k": "D", "text": "Administer intravenous furosemide", "why": "Wrong. Loop diuretics deplete intravascular volume and reduce preload; his lungs are completely clear, indicating no pulmonary congestion. When would it be right? Acute decompensated left-sided heart failure with pulmonary edema and adequate perfusion." },
+      { "k": "E", "text": "Administer intravenous morphine sulfate", "why": "Wrong. Morphine causes venodilation (lowering preload), worsens hypotension in RV infarction, and can blunt antiplatelet (P2Y12) absorption. When would it be right? Refractory ischemic pain only after stabilizing hemodynamics and excluding RV MI." }
+    ],
+    "correct": "A",
+    "objective": "Right ventricular infarction (inferior MI + hypotension + JVD + clear lungs) is preload-dependent: administer IV isotonic fluids for hypotension and strictly avoid preload-reducing agents (nitrates, diuretics, opioids).",
+    "chain": {
+      "clues": "ST ↑ II/III/aVF + V4R, ↓ BP, ↑ JVD, clear lungs",
+      "step1": "Proximal RCA occlusion → RV ischemia & nodal bradycardia",
+      "dx": "Inferior STEMI with RV infarction",
+      "step2": "IV 0.9% NaCl bolus + urgent PCI; avoid nitrates"
+    },
+    "step1": "The right coronary artery (RCA) supplies the inferior LV wall, the RV free wall, the SA node (~60% of people), and the AV node (~85%). ST elevation in lead III > II strongly favors RCA over LCx. Because the thin-walled RV relies heavily on passive filling pressure (Frank-Starling mechanism), acute ischemia dramatically impairs forward flow to the LV.",
+    "step2": "Immediate resuscitation uses cautious IV isotonic saline boluses to maintain RV preload alongside dual antiplatelet therapy, anticoagulation, and emergent PCI. Right-sided precordial leads (V4R) should be obtained in all inferior STEMIs; nitroglycerin, furosemide, beta-blockers, and morphine should be withheld during acute hypotension.",
+    "trap": "Reflexively giving the classic 'MONA' mnemonic (Morphine, Oxygen, Nitrates, Aspirin) to every chest pain patient—nitrates can cause catastrophic shock in inferior/RV MI."
+  },
+  {
+    "id": "q-cardio-sbovis",
+    "packId": "cardio-pulm-renal",
+    "title": "Streptococcus gallolyticus Endocarditis",
+    "system": "Cardiology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 69-year-old man presents with 4 weeks of low-grade fevers, fatigue, drenching night sweats, and an unintentional 4-kg weight loss. Physical examination reveals a new grade 3/6 holosystolic murmur at the apex radiating to the left axilla. Transthoracic echocardiography confirms a 9-mm mobile vegetation on the anterior mitral leaflet. Two sets of blood cultures grow gram-positive cocci in chains that are catalase-negative, gamma-hemolytic, hydrolyze bile-esculin agar (turning the slant black), and fail to grow in 6.5% NaCl broth.",
+    "labs": null,
+    "leadIn": "Beyond targeted intravenous antibiotic therapy, which of the following diagnostic studies is most strongly indicated during this evaluation?",
+    "choices": [
+      { "k": "A", "text": "Colonoscopy", "why": "Correct. The organism is Streptococcus gallolyticus (formerly S. bovis biotype I). Bacteremia or infective endocarditis with S. gallolyticus carries a strong association with underlying colorectal adenoma or adenocarcinoma, making colonoscopy mandatory." },
+      { "k": "B", "text": "Bone marrow biopsy", "why": "Wrong. Bone marrow evaluation does not address the classic GI malignancy link. When would it be right? Unexplained pancytopenia, suspected hematologic malignancy, or disseminated intracellular infections." },
+      { "k": "C", "text": "High-resolution CT of the chest", "why": "Wrong. Routine HRCT is not the primary malignancy screen for S. gallolyticus. When would it be right? Suspected septic pulmonary emboli in right-sided tricuspid endocarditis (classically S. aureus in IVDU) or interstitial lung disease." },
+      { "k": "D", "text": "Renal artery Doppler ultrasound", "why": "Wrong. Renal vascular imaging evaluates renovascular hypertension, not endocarditis-associated occult neoplasia." },
+      { "k": "E", "text": "Flexible bronchoscopy", "why": "Wrong. S. gallolyticus is a colonic commensal, not a primary lower-airway pathogen." }
+    ],
+    "correct": "A",
+    "objective": "Streptococcus gallolyticus (S. bovis) endocarditis/bacteremia is strongly linked to colorectal neoplasia and requires a screening colonoscopy.",
+    "chain": {
+      "clues": "Subacute IE + bile-esculin (+), 6.5% NaCl (−)",
+      "step1": "Group D non-enterococcal strep; colonic translocation",
+      "dx": "S. gallolyticus (S. bovis) infective endocarditis",
+      "step2": "IV ceftriaxone/penicillin + diagnostic colonoscopy"
+    },
+    "step1": "Bile-esculin hydrolysis differentiates Lancefield Group D organisms (Enterococcus and S. gallolyticus) from viridans streptococci. Growth in 6.5% NaCl cleanly splits Enterococcus (grows) from S. gallolyticus (fails to grow). Colonic mucosal breaks from adenomas/carcinomas allow S. gallolyticus translocation into the bloodstream.",
+    "step2": "Confirm endocarditis using modified Duke criteria, treat with 4 weeks of IV penicillin G or ceftriaxone (depending on susceptibility), and ALWAYS perform colonoscopy—even without overt GI bleeding or anemia—to rule out colorectal carcinoma.",
+    "trap": "Confusing S. gallolyticus (6.5% NaCl−, colonoscopy) with Enterococcus faecalis (6.5% NaCl+, linked to GU instrumentation/procedures)."
+  },
+  {
+    "id": "q-cardio-tamponade",
+    "packId": "cardio-pulm-renal",
+    "title": "Cardiac Tamponade & Pulsus Paradoxus",
+    "system": "Cardiology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 58-year-old man with recently diagnosed metastatic lung adenocarcinoma develops acute dyspnea and lightheadedness. His blood pressure is 82/56 mm Hg, pulse is 128/min, respirations are 26/min, and oxygen saturation is 92% on 4 L nasal cannula. Manual sphygmomanometry demonstrates an 18-mm Hg drop in systolic blood pressure during quiet inspiration. Exam shows marked jugular venous distension, distant muffled heart sounds, and equal clear breath sounds bilaterally without tracheal deviation. ECG reveals sinus tachycardia with low-voltage QRS complexes and alternating beat-to-beat QRS amplitude.",
+    "labs": null,
+    "leadIn": "Which of the following is the most appropriate immediate definitive intervention?",
+    "choices": [
+      { "k": "A", "text": "Emergent pericardiocentesis", "why": "Correct. Beck triad (hypotension, JVD, muffled heart sounds), pulsus paradoxus > 10 mm Hg (here 18 mm Hg), electrical alternans, and clear symmetric breath sounds point to acute cardiac tamponade from malignant pericardial effusion. Emergent pericardiocentesis rapidly restores ventricular filling and cardiac output." },
+      { "k": "B", "text": "Needle thoracostomy at the second intercostal space", "why": "Wrong. Needle decompression treats tension pneumothorax, which presents with unilateral absent breath sounds, hyperresonance to percussion, and contralateral tracheal deviation—NOT muffled heart sounds, electrical alternans, and clear equal breath sounds." },
+      { "k": "C", "text": "Rapid-sequence endotracheal intubation prior to drainage", "why": "Wrong (dangerous trap!). Positive-pressure ventilation sharply increases intrathoracic pressure, collapsing venous return into an already compressed RV and causing cardiac arrest in tamponade. Drain FIRST while the patient breathes spontaneously if possible." },
+      { "k": "D", "text": "High-dose intravenous furosemide", "why": "Wrong. Diuresis drops preload and precipitates cardiovascular collapse in tamponade, which is an obstructive shock state requiring preload maintenance." },
+      { "k": "E", "text": "Urgent intravenous thrombolysis", "why": "Wrong. Systemic tPA is for massive PE or STEMI when PCI is unavailable; in malignant pericardial effusion it would cause fatal hemopericardium." }
+    ],
+    "correct": "A",
+    "objective": "Cardiac tamponade (Beck triad + pulsus paradoxus > 10 mm Hg + electrical alternans + equal lung sounds) is treated with emergent pericardiocentesis while avoiding positive-pressure ventilation before drainage.",
+    "chain": {
+      "clues": "Hypotension, JVD, muffled tones, pulsus 18, electrical alternans",
+      "step1": "Inspiration → ↑ RV filling → septum bows left → ↓ LV output",
+      "dx": "Acute cardiac tamponade",
+      "step2": "Emergent pericardiocentesis (+ cautious IV fluids as bridge)"
+    },
+    "step1": "Increased intrapericardial pressure constrains total cardiac volume (fixed outer limit). During inspiration, negative intrathoracic pressure boosts venous return to the RV; because the RV free wall cannot expand outward, the interventricular septum bows into the LV, dropping LV preload, stroke volume, and systolic BP by > 10 mm Hg (pulsus paradoxus). Equalization of diastolic pressures across all 4 chambers is the hemodynamic hallmark.",
+    "step2": "Confirm rapidly at the bedside with point-of-care echocardiography (diastolic RV collapse, plethoric non-collapsing IVC) if it does not delay intervention, administer cautious IV fluid boluses as a temporizing bridge, and perform **emergent pericardiocentesis** (or surgical pericardial window for recurrent malignant effusion).",
+    "trap": "Intubating a hypotensive tamponade patient before draining the pericardium—positive-pressure ventilation can trigger immediate pulseless electrical activity (PEA)."
+  },
+  {
+    "id": "q-pulm-aerd",
+    "packId": "cardio-pulm-renal",
+    "title": "Aspirin-Exacerbated Respiratory Disease",
+    "system": "Pulmonology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "Moderate",
+    "stem": "A 36-year-old woman presents to the emergency department with acute wheezing, chest tightness, and shortness of breath 45 minutes after taking oral ibuprofen for a tension headache. Her history is notable for adult-onset asthma and chronic nasal congestion; she underwent removal of translucent nasal polyps 2 years ago. Her temperature is 37.0°C, pulse is 102/min, respirations are 24/min, and oxygen saturation is 94% on room air. Auscultation reveals diffuse bilateral expiratory wheezes without urticaria or tongue swelling.",
+    "labs": null,
+    "leadIn": "Which of the following biochemical mechanisms best explains this patient's acute bronchospasm?",
+    "choices": [
+      { "k": "A", "text": "Shunting of arachidonic acid toward 5-lipoxygenase following COX-1 inhibition", "why": "Correct. Samter triad (asthma, nasal polyps, NSAID sensitivity) reflects COX-1 inhibition shunting arachidonic acid away from bronchoprotective PGE2 into the 5-lipoxygenase pathway, surging cysteinyl leukotrienes (LTC4, LTD4, LTE4) that drive potent bronchoconstriction." },
+      { "k": "B", "text": "IgE-mediated cross-linking on mast cells causing histamine release", "why": "Wrong. AERD is a pseudoallergic (non-IgE) reaction triggered across structurally unrelated COX-1 inhibitors. When would it be right? True IgE-mediated anaphylaxis (urticaria, angioedema, hypotension)." },
+      { "k": "C", "text": "Impaired degradation of bradykinin in airway mucosa", "why": "Wrong. NSAIDs do not inhibit ACE/kininase II. When would it be right? Dry cough or angioedema precipitated by ACE inhibitors." },
+      { "k": "D", "text": "Antagonism of bronchial β1-adrenergic receptors", "why": "Wrong. Airway smooth muscle relaxation is mediated by β2 (not β1) receptors. When would it be right? Nonselective beta-blocker triggering bronchospasm in asthma." },
+      { "k": "E", "text": "C1-esterase inhibitor deficiency leading to C5a-driven neutrophil chemotaxis", "why": "Wrong. Hereditary angioedema is driven by excess bradykinin, not C5a, and is unrelated to NSAID-induced wheezing." }
+    ],
+    "correct": "A",
+    "objective": "Aspirin-exacerbated respiratory disease (Samter triad) results from COX-1 inhibition shunting arachidonic acid into the 5-lipoxygenase/leukotriene pathway (↑ LTC4, D4, E4).",
+    "chain": {
+      "clues": "Asthma + nasal polyps + post-ibuprofen wheezing",
+      "step1": "COX-1 block → ↓ PGE2, ↑ 5-LOX → ↑ LTC4/D4/E4",
+      "dx": "Aspirin-exacerbated respiratory disease (AERD)",
+      "step2": "Avoid COX-1 NSAIDs; add montelukast or zileuton"
+    },
+    "step1": "COX-1 produces PGE2, which normally suppresses 5-lipoxygenase and promotes bronchodilation. Blocking COX-1 removes this brake and overproduces cysteinyl leukotrienes (LTC4, LTD4, LTE4), causing bronchoconstriction, mucus secretion, and eosinophilic nasal polyposis.",
+    "step2": "Long-term management combines strict avoidance of COX-1 inhibitors (selective COX-2 inhibitors such as celecoxib are usually tolerated), inhaled/intranasal corticosteroids, and leukotriene modifiers (zileuton [5-LOX inhibitor] or montelukast [CysLT1 antagonist]). Aspirin desensitization is used when daily aspirin is clinically needed.",
+    "trap": "Assuming this is a true IgE drug allergy—because patients react to chemically unrelated NSAIDs, COX-1 cross-reactivity points directly to the arachidonic acid shunt."
+  },
+  {
+    "id": "q-pulm-pjp",
+    "packId": "cardio-pulm-renal",
+    "title": "PJP Pneumonia & Steroid Threshold",
+    "system": "Pulmonology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 34-year-old man with untreated HIV (last CD4 count 68/mm³) presents with 3 weeks of progressive exertional dyspnea, nonproductive cough, and low-grade fevers. His temperature is 38.6°C, pulse is 108/min, respirations are 28/min, and oxygen saturation is 88% on room air. Lung auscultation reveals only faint scattered crackles despite marked dyspnea. Chest radiograph shows bilateral diffuse symmetric interstitial infiltrates. An arterial blood gas is obtained on room air (FiO2 0.21, atmospheric pressure 760 mm Hg).",
+    "labs": [
+      { "name": "pH (ABG)", "val": "7.46", "ref": "7.35–7.45", "flag": "H" },
+      { "name": "PaCO2", "val": "32 mm Hg", "ref": "35–45 mm Hg", "flag": "L" },
+      { "name": "PaO2", "val": "62 mm Hg", "ref": "80–100 mm Hg", "flag": "L" },
+      { "name": "LDH (serum)", "val": "510 U/L", "ref": "110–210 U/L", "flag": "H" }
+    ],
+    "leadIn": "Which of the following is the most appropriate immediate pharmacotherapy regimen?",
+    "choices": [
+      { "k": "A", "text": "Trimethoprim-sulfamethoxazole plus prednisone", "why": "Correct. This classic presentation of Pneumocystis jirovecii pneumonia (PJP) meets BOTH criteria for adjunctive corticosteroids: PaO2 < 70 mm Hg (62) AND A-a gradient ≥ 35 mm Hg (PAO2 = 150 − 32/0.8 = 110; A-a = 110 − 62 = 48 mm Hg)." },
+      { "k": "B", "text": "Trimethoprim-sulfamethoxazole alone", "why": "Wrong. Because PaO2 is 62 (< 70) and A-a gradient is 48 (≥ 35), omitting corticosteroids significantly increases risk of respiratory failure and mortality. When would it be right? Mild PJP with PaO2 ≥ 70 AND A-a < 35." },
+      { "k": "C", "text": "Atovaquone plus azithromycin", "why": "Wrong. Atovaquone is for mild-to-moderate PJP in sulfa-allergic patients, and azithromycin targets atypicals/MAC prophylaxis, not severe PJP." },
+      { "k": "D", "text": "Ceftriaxone plus azithromycin", "why": "Wrong. Empiric bacterial CAP coverage lacks activity against Pneumocystis jirovecii." },
+      { "k": "E", "text": "Amphotericin B plus flucytosine", "why": "Wrong. Although P. jirovecii is classified as a fungus, its membrane contains cholesterol (NOT ergosterol!), making polyenes/azoles ineffective. Right for cryptococcal meningitis induction." }
+    ],
+    "correct": "A",
+    "objective": "Moderate-to-severe PJP (PaO2 < 70 mm Hg OR A-a gradient ≥ 35 mm Hg on room air) is treated with TMP-SMX plus adjunctive corticosteroids (prednisone) to prevent lethal inflammatory deterioration.",
+    "chain": {
+      "clues": "CD4 68, dry cough, diffuse CXR, PaO2 62, A-a 48",
+      "step1": "Fungal cell wall lacks ergosterol; methenamine silver (+)",
+      "dx": "Moderate-to-severe PJP pneumonia",
+      "step2": "High-dose TMP-SMX + prednisone (PaO2 < 70 or A-a ≥ 35)"
+    },
+    "step1": "Pneumocystis jirovecii is an opportunistic yeast-like fungus that uses cholesterol rather than ergosterol in its membrane—which explains why antifungals like amphotericin B fail. TMP-SMX sequentially blocks folate synthesis (DHPS and DHFR). Diagnosis uses induced sputum or BAL with methenamine silver stain.",
+    "step2": "PAO2 = 150 − (PaCO2 / 0.8) = 150 − 40 = 110 mm Hg, giving an A-a gradient of 110 − 62 = 48 mm Hg. Adjunctive prednisone is indicated whenever PaO2 < 70 mm Hg OR A-a gradient ≥ 35 mm Hg. Initiate prophylaxis with TMP-SMX once CD4 < 200/mm³.",
+    "trap": "Forgetting to calculate the A-a gradient (open the Calc drawer to verify!) or wrongly choosing amphotericin B because PJP is taxonomically a fungus."
+  },
+  {
+    "id": "q-renal-eglycol",
+    "packId": "cardio-pulm-renal",
+    "title": "Ethylene Glycol Toxicity & Osmolar Gap",
+    "system": "Renal",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 45-year-old man is brought to the emergency department with somnolence, slurred speech, nausea, and bilateral flank pain. His temperature is 36.7°C, blood pressure is 128/78 mm Hg, pulse is 104/min, and respirations are 26/min. Urinalysis shows numerous envelope-shaped birefringent crystals and mild hematuria. Laboratory studies are shown below.",
+    "labs": [
+      { "name": "Sodium (Na+)", "val": "140 mEq/L", "ref": "136–145 mEq/L", "flag": "" },
+      { "name": "Chloride (Cl−)", "val": "100 mEq/L", "ref": "95–105 mEq/L", "flag": "" },
+      { "name": "Bicarbonate (HCO3−)", "val": "12 mEq/L", "ref": "22–28 mEq/L", "flag": "L" },
+      { "name": "BUN / Cr", "val": "14 / 2.3 mg/dL", "ref": "7–20 / 0.6–1.2", "flag": "H" },
+      { "name": "Glucose", "val": "90 mg/dL", "ref": "70–100 mg/dL", "flag": "" },
+      { "name": "Calcium (total)", "val": "7.6 mg/dL", "ref": "8.4–10.2 mg/dL", "flag": "L" },
+      { "name": "Measured Osmolality", "val": "325 mOsm/kg", "ref": "275–295 mOsm/kg", "flag": "H" },
+      { "name": "ABG pH / PaCO2", "val": "7.26 / 26 mm Hg", "ref": "7.35–7.45 / 35–45", "flag": "L" }
+    ],
+    "leadIn": "Which of the following agents most directly prevents generation of the toxic metabolites responsible for this patient's acidosis and acute kidney injury?",
+    "choices": [
+      { "k": "A", "text": "Fomepizole", "why": "Correct. AG = 140 − (100 + 12) = 28 (Winter's expected PaCO2 = 26 ± 2). Calc Osm = 2(140) + 90/18 + 14/2.8 = 290 → Osmolar gap = 35! Envelope-shaped calcium oxalate crystals + hypocalcemia + AKI point to ethylene glycol. Fomepizole competitively inhibits alcohol dehydrogenase." },
+      { "k": "B", "text": "N-acetylcysteine", "why": "Wrong. NAC replenishes hepatic glutathione stores. Right for acetaminophen overdose (NAPQI, zone 3 centrilobular necrosis)." },
+      { "k": "C", "text": "Sodium bicarbonate infusion alone", "why": "Wrong. Bicarbonate does NOT block alcohol dehydrogenase from turning ethylene glycol into glycolic and oxalic acid." },
+      { "k": "D", "text": "Flumazenil", "why": "Wrong. Benzodiazepine antagonist; does not cause a high AG or osmolar gap acidosis and risks seizures." },
+      { "k": "E", "text": "Calcium gluconate alone", "why": "Wrong. Treats symptomatic hypocalcemia from oxalate chelation but leaves toxic metabolite generation unchecked." }
+    ],
+    "correct": "A",
+    "objective": "High AG metabolic acidosis + osmolar gap > 10 + calcium oxalate (envelope) crystals + hypocalcemia indicates ethylene glycol poisoning; block alcohol dehydrogenase immediately with fomepizole (± hemodialysis).",
+    "chain": {
+      "clues": "AG 28 + Osm gap 35 + envelope crystals + ↓ Ca2+",
+      "step1": "ADH → glycolic & oxalic acid; chelates Ca2+ in tubules",
+      "dx": "Ethylene glycol (antifreeze) poisoning",
+      "step2": "Fomepizole (inhibits ADH) ± emergent hemodialysis"
+    },
+    "step1": "Ethylene glycol creates the osmolar gap (35), while alcohol dehydrogenase (ADH) converts it into glycolic acid (high AG acidosis) and oxalic acid (precipitates with Ca²⁺ as envelope-shaped crystals, causing AKI and hypocalcemia). Compare with methanol → formic acid (retinal toxicity/blindness).",
+    "step2": "Administer fomepizole immediately to competitively inhibit ADH. Use hemodialysis for severe acidosis, renal failure, refractory electrolyte abnormalities, or very high serum levels.",
+    "trap": "Forgetting to calculate BOTH the anion gap (28) AND osmolar gap (35)—or confusing methanol (vision loss) with ethylene glycol (flank pain, calcium oxalate crystals, ↓ Ca²⁺)."
+  }
+]

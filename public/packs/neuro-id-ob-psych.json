@@ -1,0 +1,176 @@
+[
+  {
+    "id": "q-id-meningitis",
+    "packId": "neuro-id-ob-psych",
+    "title": "Elderly Bacterial Meningitis Coverage",
+    "system": "Infectious Disease",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 67-year-old man with poorly controlled type 2 diabetes mellitus presents with 18 hours of fever (39.4°C), severe headache, photophobia, nuchal rigidity, and confusion. Physical examination reveals no focal neurologic deficits, no papilledema, and no history of seizures. After blood cultures are drawn and intravenous dexamethasone is administered, lumbar puncture reveals opening pressure 28 cm H2O, WBC 1,450/mm³ (88% neutrophils), glucose 24 mg/dL (serum 160 mg/dL), and protein 190 mg/dL.",
+    "labs": null,
+    "leadIn": "Which of the following empiric intravenous antimicrobial regimens is most appropriate?",
+    "choices": [
+      { "k": "A", "text": "Vancomycin + ceftriaxone + ampicillin", "why": "Correct. Adults > 50 years old (or immunocompromised / pregnant / neonates) require ampicillin in addition to vancomycin + ceftriaxone to cover Listeria monocytogenes, which is intrinsically resistant to ALL cephalosporins." },
+      { "k": "B", "text": "Vancomycin + ceftriaxone alone", "why": "Wrong. Adequate for immunocompetent adults aged 2 to 50 years, but misses Listeria monocytogenes in this 67-year-old diabetic man!" },
+      { "k": "C", "text": "Ceftriaxone + acyclovir", "why": "Wrong. Misses drug-resistant S. pneumoniae (vancomycin) AND Listeria (ampicillin). Acyclovir targets HSV encephalitis (lymphocytic CSF, normal glucose, temporal lobe findings)." },
+      { "k": "D", "text": "Ampicillin + gentamicin", "why": "Wrong. Targets neonatal (< 1 month) meningitis (GBS, E. coli, Listeria), not an older adult." },
+      { "k": "E", "text": "Cefepime + metronidazole", "why": "Wrong. Covers Pseudomonas and anaerobes in penetrating trauma/brain abscess, yet still misses cephalosporin-resistant Listeria." }
+    ],
+    "correct": "A",
+    "objective": "Add ampicillin to vancomycin + ceftriaxone for empiric bacterial meningitis in patients > 50 years old, pregnant, or immunocompromised to cover cephalosporin-resistant Listeria monocytogenes.",
+    "chain": {
+      "clues": "Age 67 + PMN CSF + ↓ glu + ↑ protein",
+      "step1": "Listeria: beta-hemolytic gram+ rod, actin rockets, ceph-resistant",
+      "dx": "Acute bacterial meningitis (> 50 yo risk group)",
+      "step2": "Dexamethasone + vancomycin + ceftriaxone + ampicillin"
+    },
+    "step1": "Listeria monocytogenes is a facultative intracellular gram-positive rod displaying tumbling motility at 22°C, cold enrichment, and intracellular 'actin rocket' spread. Low PBP affinity makes ALL cephalosporins inactive against Listeria.",
+    "step2": "Draw blood cultures → give IV dexamethasone (before/with first antibiotic dose) + empiric antibiotics immediately (never delay treatment for head CT before LP!). Age > 50 demands vancomycin + ceftriaxone + ampicillin.",
+    "trap": "Assuming ceftriaxone or cefepime covers Listeria—remember the classic 'Listeria gap' in cephalosporins."
+  },
+  {
+    "id": "q-neuro-mg",
+    "packId": "neuro-id-ob-psych",
+    "title": "Myasthenia Gravis & Thymoma Workup",
+    "system": "Neurology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "Moderate",
+    "stem": "A 31-year-old woman reports 4 months of bilateral drooping eyelids and double vision that worsen significantly while reading in the evening and improve after a night's rest. She also notes fatigue in her jaw when chewing tough foods. Neurologic examination shows normal pupillary light reflexes, intact deep tendon reflexes, and fatigable ptosis after 30 seconds of sustained upward gaze. Applying an ice pack over the closed eyelid for 2 minutes produces marked temporary improvement in ptosis.",
+    "labs": null,
+    "leadIn": "After confirming the diagnosis with serum autoantibody testing, which of the following imaging studies is essential in her evaluation?",
+    "choices": [
+      { "k": "A", "text": "Chest CT to evaluate for thymoma", "why": "Correct. Myasthenia gravis (fatigable weakness, normal pupils, intact reflexes, positive ice-pack test) is caused by IgG autoantibodies targeting postsynaptic nicotinic ACh receptors. Up to 15% harbor a thymoma and ~65% thymic hyperplasia; chest CT is mandatory." },
+      { "k": "B", "text": "Chest CT to screen for small cell lung cancer", "why": "Wrong. SCLC is linked to Lambert-Eaton myasthenic syndrome (LEMS)—presynaptic anti-VGCC antibodies, proximal leg weakness that IMPROVES with use, hyporeflexia, and dry mouth." },
+      { "k": "C", "text": "MRI of the cervical and thoracic spine", "why": "Wrong. Evaluates MS/cord compression; MS has UMN signs, optic neuritis, or INO." },
+      { "k": "D", "text": "CT angiography of the head", "why": "Wrong. Screens for PComm aneurysm causing painful unilateral CN III palsy with a blown pupil." },
+      { "k": "E", "text": "Abdominal CT with adrenal protocol", "why": "Wrong. Evaluates adrenal tumors, unrelated to NMJ autoantibody disease." }
+    ],
+    "correct": "A",
+    "objective": "Myasthenia gravis (postsynaptic anti-AChR IgG; fatigable ocular/bulbar weakness, normal reflexes) requires chest CT to screen for thymoma/thymic hyperplasia.",
+    "chain": {
+      "clues": "Evening ptosis/diplopia, ice-pack (+), normal pupils & DTRs",
+      "step1": "Type II HS: IgG vs postsynaptic nicotinic AChR at NMJ",
+      "dx": "Myasthenia gravis (MG)",
+      "step2": "Anti-AChR Ab + Chest CT (thymoma) + pyridostigmine"
+    },
+    "step1": "IgG binds postsynaptic nicotinic ACh receptors (NM), accelerating receptor destruction. Cold (ice-pack test) slows AChE, transiently raising synaptic ACh. Repetitive nerve stimulation (RNS) shows DECREASING amplitude (vs LEMS, increasing).",
+    "step2": "Confirm with anti-AChR Ab (anti-MuSK if negative), perform chest CT for thymoma, treat symptomatically with pyridostigmine, and watch for crisis triggers (aminoglycosides, fluoroquinolones, beta-blockers, Mg2+).",
+    "trap": "Mixing up MG (postsynaptic, worsens with use, thymoma, normal DTRs) with Lambert-Eaton (presynaptic, improves with use, SCLC, ↓ DTRs, dry mouth)."
+  },
+  {
+    "id": "q-neuro-stroke",
+    "packId": "neuro-id-ob-psych",
+    "title": "Acute Ischemic Stroke & tPA BP Cutoff",
+    "system": "Neurology",
+    "focus": "Step 2 CK Focus",
+    "difficulty": "High-Yield",
+    "stem": "A 68-year-old man is brought to the emergency department 90 minutes after the sudden onset of right-sided hemiparesis, right facial droop, and nonfluent expressive aphasia. He has no history of recent surgery, bleeding, or head trauma. His blood pressure is 196/112 mm Hg, pulse is 82/min, and fingerstick glucose is 114 mg/dL. An emergent noncontrast CT scan of the head shows no hemorrhage or early mass effect.",
+    "labs": null,
+    "leadIn": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "k": "A", "text": "Lower blood pressure to < 185/110 mm Hg with IV labetalol or nicardipine, then administer IV alteplase (tPA)", "why": "Correct. He is well within the 4.5-hour IV thrombolytic window with normal glucose and NO hemorrhage on CT! However, BP is 196/112 mm Hg—above the **185/110 mm Hg** tPA cutoff. Lower gently to < 185/110 first to prevent hemorrhagic transformation, then administer IV alteplase (or tenecteplase)." },
+      { "k": "B", "text": "Withhold antihypertensives (permissive hypertension up to 220/120 mm Hg) and administer aspirin 325 mg", "why": "Wrong (major Step 2 trap!). Permissive hypertension up to **220/120 mm Hg** applies ONLY to acute ischemic stroke patients who are **NOT** receiving thrombolysis! Here he is an ideal tPA candidate." },
+      { "k": "C", "text": "Administer IV alteplase immediately without treating blood pressure", "why": "Wrong. Administering tPA when BP ≥ 185/110 mm Hg markedly elevates the risk of catastrophic intracranial hemorrhage." },
+      { "k": "D", "text": "Obtain an MRI brain with diffusion-weighted imaging before deciding on tPA", "why": "Wrong. Time is brain! A noncontrast head CT is all that is needed to exclude hemorrhage before giving tPA; waiting for MRI delays reperfusion needlessly." },
+      { "k": "E", "text": "Administer IV mannitol and call neurosurgery for hemicraniectomy", "why": "Wrong. Reserved for malignant cerebral edema/herniation, typically 24–72 hours after large hemispheric infarction—not 90 minutes post-onset." }
+    ],
+    "correct": "A",
+    "objective": "In acute ischemic stroke within 4.5 h (no hemorrhage on CT, normal glucose), lower BP to < 185/110 mm Hg BEFORE IV tPA (keep < 180/105 afterward). Use permissive hypertension (< 220/120) only if NOT giving tPA.",
+    "chain": {
+      "clues": "Left MCA stroke, 90 min onset, CT no bleed, BP 196/112",
+      "step1": "tPA converts plasminogen → plasmin; high BP ↑ ICH risk",
+      "dx": "Acute ischemic stroke (tPA candidate)",
+      "step2": "IV labetalol/nicardipine (< 185/110) → IV alteplase"
+    },
+    "step1": "Tissue plasminogen activator (alteplase) cleaves plasminogen to plasmin to lyse fibrin thrombi. Always rule out hypoglycemia (stroke mimic) and intracranial hemorrhage on noncontrast CT first.",
+    "step2": "Memorize both BP cutoffs: **With tPA:** < 185/110 before, maintain < 180/105 for 24 h (hold aspirin for 24 h). **Without tPA:** permissive hypertension up to **220/120** to preserve ischemic penumbra perfusion. Evaluate for mechanical thrombectomy if large vessel occlusion (up to 24 h).",
+    "trap": "Applying the 220/120 'no-tPA' rule to a patient who is 90 minutes out and eligible for IV thrombolysis!"
+  },
+  {
+    "id": "q-ob-preeclampsia",
+    "packId": "neuro-id-ob-psych",
+    "title": "Preeclampsia Severe Features & Mg Toxicity",
+    "system": "OB/GYN",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 30-year-old primigravid woman at 33 weeks gestation presents with a severe persistent headache, visual scotomata, and right upper quadrant pain. Blood pressure is 166/108 mm Hg on two readings 15 minutes apart. Labs reveal platelets 84,000/mm³, AST 156 U/L, ALT 142 U/L, and urine protein-to-creatinine ratio 0.65. Fetal heart tracing is Category I.",
+    "labs": null,
+    "leadIn": "Which of the following medications is indicated for seizure prophylaxis, and what is the earliest clinical sign of its toxicity?",
+    "choices": [
+      { "k": "A", "text": "Intravenous magnesium sulfate; loss of deep tendon reflexes", "why": "Correct. Preeclampsia with severe features requires IV MgSO4 for seizure prophylaxis. Loss of patellar/Achilles DTRs is the EARLIEST sign of toxicity (antidote: **IV calcium gluconate**)." },
+      { "k": "B", "text": "Intravenous labetalol; respiratory depression", "why": "Wrong. Labetalol lowers severe BP ≥ 160/110 to prevent maternal stroke, NOT seizures." },
+      { "k": "C", "text": "Intravenous magnesium sulfate; cardiac arrest", "why": "Wrong. Cardiac arrest occurs at extreme levels (~25–30 mEq/L), far AFTER DTR loss (~7–10) and respiratory depression (~10–12)." },
+      { "k": "D", "text": "Intravenous phenytoin; hypotension", "why": "Wrong. Inferior to MgSO4 for eclampsia prophylaxis." },
+      { "k": "E", "text": "Oral nifedipine; oliguria", "why": "Wrong. Antihypertensive only; oliguria actually increases risk of Mg toxicity (renal clearance!)." }
+    ],
+    "correct": "A",
+    "objective": "Preeclampsia with severe features requires IV magnesium sulfate for seizure prophylaxis (+ antihypertensive if BP ≥ 160/110). Earliest sign of Mg toxicity = loss of DTRs; treat with IV calcium gluconate.",
+    "chain": {
+      "clues": "33 wks, BP 166/108, headache, RUQ pain, plts 84k, AST 156",
+      "step1": "Abnormal spiral artery remodeling → sFlt-1/sEng → endothelial injury",
+      "dx": "Preeclampsia with severe features",
+      "step2": "IV MgSO4 (prophylaxis) + labetalol/hydralazine; track DTRs"
+    },
+    "step1": "Failure of trophoblastic remodeling of spiral arteries causes placental ischemia and release of anti-angiogenic factors (sFlt-1, soluble endoglin), driving maternal vasospasm, proteinuria, and HELLP microangiopathy.",
+    "step2": "Give IV MgSO4 + acute antihypertensive (labetalol, hydralazine, or IR nifedipine) and plan delivery. Stop MgSO4 and give **IV calcium gluconate** if DTR loss or respiratory depression occurs.",
+    "trap": "Reversing the Mg toxicity sequence: DTR loss FIRST → respiratory depression SECOND → cardiac arrest LAST."
+  },
+  {
+    "id": "q-ob-ectopic",
+    "packId": "neuro-id-ob-psych",
+    "title": "Ectopic Pregnancy & Discriminatory Zone",
+    "system": "OB/GYN",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 26-year-old woman (G2P1) presents with 2 days of sharp right lower quadrant pain and light vaginal spotting 6.5 weeks after her last menstrual period. She is afebrile; blood pressure is 114/70 mm Hg and pulse is 86/min. Abdominal exam shows mild right adnexal tenderness without rebound or guarding. Quantitative serum β-hCG is 2,400 mIU/mL. Transvaginal ultrasound demonstrates an empty uterine cavity, a 2.4-cm unruptured right adnexal mass without fetal cardiac activity, and no free fluid in the cul-de-sac. CBC, liver enzymes, and creatinine are normal.",
+    "labs": null,
+    "leadIn": "Which of the following is the most appropriate management?",
+    "choices": [
+      { "k": "A", "text": "Intramuscular methotrexate with serial β-hCG monitoring", "why": "Correct. Empty uterus + β-hCG above the discriminatory zone (~1,500–2,000 mIU/mL) + adnexal mass strongly indicates ectopic pregnancy. Because she is **hemodynamically stable**, mass is small (< 3.5–4 cm), no fetal cardiac activity, no rupture/free fluid, and normal labs, **IM methotrexate** (folate antagonist) is first-line medical therapy." },
+      { "k": "B", "text": "Emergent exploratory laparotomy with salpingectomy", "why": "Wrong. Reserved for hemodynamically **unstable** / ruptured ectopic pregnancy or contraindications to methotrexate (e.g., fetal cardiac activity, β-hCG > 5,000, mass > 3.5–4 cm, hepatic/renal dysfunction, poor follow-up)." },
+      { "k": "C", "text": "Repeat quantitative β-hCG in 48 hours and observe expectantly", "why": "Wrong. Observing expects a potential normal early intrauterine pregnancy when β-hCG is BELOW the discriminatory zone; here β-hCG is already 2,400 WITH a visible adnexal mass!" },
+      { "k": "D", "text": "Oral misoprostol monotherapy", "why": "Wrong. Misoprostol treats intrauterine early pregnancy loss/medication abortion—it does NOT treat tubal ectopic pregnancy and risks delayed rupture." },
+      { "k": "E", "text": "Administer high-dose oral progesterone supplementation", "why": "Wrong. Does not resolve an ectopic implantation." }
+    ],
+    "correct": "A",
+    "objective": "Unruptured, hemodynamically stable ectopic pregnancy (small mass, no fetal heartbeat, normal labs, reliable follow-up) is treated with IM methotrexate (DHFR inhibitor); unstable/ruptured requires surgery.",
+    "chain": {
+      "clues": "β-hCG 2,400 + empty uterus + stable + 2.4-cm mass",
+      "step1": "Methotrexate inhibits DHFR → blocks DNA synthesis in trophoblast",
+      "dx": "Unruptured tubal ectopic pregnancy",
+      "step2": "IM methotrexate + serial β-hCG (day 4 & 7: ≥ 15% drop)"
+    },
+    "step1": "Most ectopic pregnancies implant in the **ampulla** of the fallopian tube (risk factors: prior ectopic, PID/Chlamydia scarring, IUD failure, smoking). Methotrexate competitively inhibits dihydrofolate reductase (DHFR), halting rapidly dividing trophoblastic cells.",
+    "step2": "Check Rh status—give **Rho(D) immune globulin** if Rh-negative! After IM methotrexate, verify ≥ 15% drop in β-hCG between day 4 and day 7. Avoid folate supplements, NSAIDs, and alcohol during therapy.",
+    "trap": "Choosing surgery automatically for every ectopic pregnancy—stable, small, unruptured cases with no heartbeat qualify for methotrexate!"
+  },
+  {
+    "id": "q-psych-serotonin",
+    "packId": "neuro-id-ob-psych",
+    "title": "Serotonin Syndrome vs NMS",
+    "system": "Psychiatry",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 27-year-old woman taking sertraline for major depressive disorder is started on oral linezolid for a complicated skin infection. Twelve hours later, she is brought to the emergency department with agitation, confusion, profuse diaphoresis, and diarrhea. Temperature is 39.4°C, blood pressure is 154/96 mm Hg, and pulse is 132/min. Neurologic exam shows dilated pupils, lower-extremity hyperreflexia, and inducible bilateral ankle clonus.",
+    "labs": null,
+    "leadIn": "Which of the following is the best targeted pharmacologic antidote if supportive care and benzodiazepines fail to control her symptoms?",
+    "choices": [
+      { "k": "A", "text": "Cyproheptadine", "why": "Correct. Sertraline (SSRI) + **linezolid** (oxazolidinone antibiotic with weak **MAO-inhibitor** activity!) precipitated acute **serotonin syndrome** (rapid onset, diarrhea, hyperreflexia, inducible clonus). First-line care is stopping both drugs + IV fluids + benzodiazepines; **cyproheptadine** (5-HT2A antagonist) is the specific antidote for refractory cases." },
+      { "k": "B", "text": "Dantrolene", "why": "Wrong. Dantrolene blocks RyR1 Ca2+ release in **malignant hyperthermia** (post-succinylcholine/inhaled anesthetics) and occasionally **NMS**—NOT serotonin syndrome." },
+      { "k": "C", "text": "Bromocriptine", "why": "Wrong. D2 dopamine agonist used in **neuroleptic malignant syndrome (NMS)** (antipsychotics, slow onset over days, 'lead-pipe' rigidity, bradyreflexia—NO clonus!)." },
+      { "k": "D", "text": "Physostigmine", "why": "Wrong. Reverses central anticholinergic toxicity (dry skin, urinary retention, normal reflexes, 'mad as a hatter')—NOT diaphoretic hyperreflexic serotonin syndrome." },
+      { "k": "E", "text": "Flumazenil", "why": "Wrong. Benzodiazepine antagonist; would worsen agitation and precipitate seizures here!" }
+    ],
+    "correct": "A",
+    "objective": "Differentiate serotonin syndrome (rapid onset, SSRI + MAOI/linezolid/tramadol, **hyperreflexia + clonus**, antidote cyproheptadine) from NMS (days, antipsychotic, **lead-pipe rigidity + ↓ reflexes**, bromocriptine/dantrolene).",
+    "chain": {
+      "clues": "Sertraline + linezolid, 12 hrs, diaphoresis, clonus, ↑ DTRs",
+      "step1": "Linezolid = weak MAOI → excess synaptic 5-HT (5-HT2A)",
+      "dx": "Acute serotonin syndrome",
+      "step2": "Stop agents + benzos + supportive; antidote cyproheptadine"
+    },
+    "step1": "Memorize hidden serotonergic drugs tested constantly on USMLE: **linezolid** (MAO inhibition), **tramadol**, **meperidine**, **dextromethorphan**, **St. John's wort**, **ondansetron**, and **triptans**. Compare Hunter criteria (clonus + ↑ DTRs = serotonin syndrome) vs NMS (D2 blockade → lead-pipe rigidity, bradyreflexia, sky-high CK).",
+    "step2": "Immediate steps: (1) discontinue all serotonergic agents, (2) aggressive cooling, IV fluids, and **benzodiazepines** for agitation/autonomic instability, and (3) **cyproheptadine** (5-HT2A receptor antagonist) for moderate-to-severe refractory symptoms.",
+    "trap": "Missing **linezolid** as an MAOI trigger, or picking dantrolene/bromocriptine when the stem hands you inducible **clonus**!"
+  }
+]

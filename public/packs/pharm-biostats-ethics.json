@@ -1,0 +1,176 @@
+[
+  {
+    "id": "q-pharm-organophos",
+    "packId": "pharm-biostats-ethics",
+    "title": "Organophosphate Toxicity Receptors",
+    "system": "Pharmacology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "Moderate",
+    "stem": "A 38-year-old agricultural greenhouse worker is brought to the emergency department diaphoretic with pinpoint pupils, copious oral secretions, audible wheezing, diffuse bronchorrhea, urinary incontinence, pulse 44/min, and blood pressure 88/54 mm Hg. Examination of his forearms and calves also shows prominent skeletal muscle fasciculations. After decontamination, high-dose intravenous atropine is administered immediately.",
+    "labs": null,
+    "leadIn": "Which of the following explains why atropine rapidly improves his bronchorrhea and bradycardia yet fails to resolve his muscle fasciculations?",
+    "choices": [
+      { "k": "A", "text": "Atropine blocks muscarinic receptors but has no effect on nicotinic receptors at the NMJ", "why": "Correct. Organophosphates inhibit acetylcholinesterase, flooding BOTH muscarinic (bronchorrhea, bradycardia, miosis) and nicotinic (fasciculations/weakness) synapses with ACh. Atropine blocks muscarinic receptors; **pralidoxime (2-PAM)** regenerates AChE to resolve nicotinic NMJ fasciculations." },
+      { "k": "B", "text": "Atropine cannot cross the blood-brain barrier", "why": "Wrong. Tertiary amine atropine DOES cross the BBB (causing central anticholinergic delirium in overdose), and fasciculations are peripheral NMJ events anyway." },
+      { "k": "C", "text": "Atropine acts as a direct agonist at skeletal muscle nicotinic receptors", "why": "Wrong. Excess ACh overstimulates nicotinic NMJ receptors; atropine is purely a competitive muscarinic antagonist." },
+      { "k": "D", "text": "Fasciculations are mediated by GABA-A receptor blockade", "why": "Wrong. GABA-A inhibition causes central seizures/spasms, not cholinergic peripheral fasciculations." },
+      { "k": "E", "text": "Pralidoxime irreversibly destroys nicotinic receptors before aging", "why": "Wrong. Pralidoxime dephosphorylates and REACTIVATES AChE before 'aging' occurs." }
+    ],
+    "correct": "A",
+    "objective": "In organophosphate poisoning, atropine (muscarinic blocker) reverses lethal bronchorrhea/bradycardia; pralidoxime (2-PAM) is additionally required to regenerate AChE and reverse nicotinic NMJ weakness/fasciculations.",
+    "chain": {
+      "clues": "DUMBBELSS + pinpoint pupils + bronchorrhea + fasciculations",
+      "step1": "Irreversible AChE phosphorylation → ↑ ACh at M & N receptors",
+      "dx": "Acute organophosphate poisoning",
+      "step2": "Decontaminate + atropine (endpoint: clear lungs!) + 2-PAM"
+    },
+    "step1": "Organophosphates phosphorylate acetylcholinesterase; spontaneous dealkylation ('aging') makes the bond irreversible over hours, rendering 2-PAM ineffective if delayed. Carbamates bind reversibly and do not age.",
+    "step2": "Decontaminate first, then titrate IV atropine to the **clinical endpoint of clearing bronchial secretions** (not pupil dilation or heart rate!), followed by IV pralidoxime (2-PAM).",
+    "trap": "Stopping atropine as soon as HR rises or pupils dilate—the true titration endpoint is drying life-threatening bronchorrhea."
+  },
+  {
+    "id": "q-pharm-warfarin",
+    "packId": "pharm-biostats-ethics",
+    "title": "Warfarin & TMP-SMX CYP2C9 Interaction",
+    "system": "Pharmacology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 71-year-old man receiving stable warfarin therapy for atrial fibrillation (INR 2.2–2.6 over the past 6 months) was started on trimethoprim-sulfamethoxazole 5 days ago for an uncomplicated urinary tract infection. He now presents with mild intermittent epistaxis that stopped with direct nasal pressure. Vital signs are normal, hemoglobin is at baseline (13.4 g/dL), and there is no melena, hematuria, or neurologic deficit. Repeat INR is 6.8.",
+    "labs": null,
+    "leadIn": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "k": "A", "text": "Hold warfarin and administer low-dose oral vitamin K (2.5–5 mg)", "why": "Correct. TMP-SMX inhibits **CYP2C9** (metabolizing the more potent S-enantiomer of warfarin) and displaces warfarin from albumin, spiking INR. For **INR 4.5–10 with minor/no serious bleeding**, hold warfarin and give low-dose oral vitamin K (if INR 4.5–10 and NO bleeding at all, simply holding warfarin is often enough; mild epistaxis favors low-dose PO vitamin K)." },
+      { "k": "B", "text": "Administer 4-factor prothrombin complex concentrate (PCC) plus high-dose IV vitamin K", "why": "Wrong. Reserve 4-factor PCC + IV vitamin K for **major / life-threatening bleeding** (e.g., intracranial hemorrhage, hemodynamic instability, severe GI bleed) regardless of INR!" },
+      { "k": "C", "text": "Continue warfarin at the same dose and repeat INR in 1 month", "why": "Wrong. Ignoring an INR of 6.8 with active epistaxis risks major intracranial or GI hemorrhage." },
+      { "k": "D", "text": "Administer protamine sulfate", "why": "Wrong. Protamine sulfate reverses **unfractionated heparin** (and partially LMWH), NOT warfarin." },
+      { "k": "E", "text": "Administer idarucizumab", "why": "Wrong. Idarucizumab reverses **dabigatran** (direct thrombin inhibitor), NOT warfarin." }
+    ],
+    "correct": "A",
+    "objective": "TMP-SMX (also metronidazole, fluconazole, amiodarone) inhibits CYP2C9 and spikes warfarin INR. Use 4-factor PCC + IV vitamin K ONLY for life-threatening bleeding; otherwise hold warfarin (± low-dose PO vitamin K).",
+    "chain": {
+      "clues": "Stable warfarin + TMP-SMX 5 days ago → mild bleed, INR 6.8",
+      "step1": "CYP2C9 inhibition slows S-warfarin clearance; ↓ vit K epoxide reductase",
+      "dx": "Drug-induced supratherapeutic INR (minor bleeding)",
+      "step2": "Hold warfarin + PO vitamin K (PCC only if major bleed)"
+    },
+    "step1": "S-warfarin (3–5× more potent than R-warfarin) is cleared primarily by **CYP2C9**. Potent inhibitors include **TMP-SMX, metronidazole, fluconazole, and amiodarone**. Inducers (rifampin, carbamazepine, St. John's wort) lower INR and risk thrombosis.",
+    "step2": "Match reversal intensity to BLEEDING severity + INR: (1) No bleed, INR < 4.5 → lower/skip dose; (2) No bleed, INR 4.5–10 → hold warfarin; (3) No bleed, INR > 10 OR minor bleed → hold warfarin + **low-dose PO vitamin K**; (4) **Major/life-threatening bleed** → **4-factor PCC + IV vitamin K (10 mg)**.",
+    "trap": "Reaching for 4-factor PCC or IV vitamin K purely because the INR is 6.8—always check whether the bleed is major/life-threatening first!"
+  },
+  {
+    "id": "q-biostats-nnt",
+    "packId": "pharm-biostats-ethics",
+    "title": "Number Needed to Treat (NNT) Trap",
+    "system": "Biostatistics",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "Moderate",
+    "stem": "A double-blind randomized controlled trial enrolls 400 adults with elevated LDL cholesterol and randomizes them equally to receive either a novel PCSK9-modulating agent (n = 200) or placebo (n = 200). After 5 years of follow-up, major adverse cardiovascular events occur in 30 patients in the treatment group and 40 patients in the placebo group (p = 0.03).",
+    "labs": null,
+    "leadIn": "Based on these data, how many patients must be treated for 5 years with the new agent to prevent one major adverse cardiovascular event?",
+    "choices": [
+      { "k": "A", "text": "20", "why": "Correct. CER = 40/200 = 0.20. EER = 30/200 = 0.15. ARR = 0.20 − 0.15 = 0.05 (5%). NNT = 1 / ARR = 1 / 0.05 = 20 patients." },
+      { "k": "B", "text": "4", "why": "Wrong (classic trap!). RRR = 0.05 / 0.20 = 0.25. Taking 1 / RRR gives 4—always use ABSOLUTE risk reduction (ARR)!" },
+      { "k": "C", "text": "5", "why": "Wrong. Reports ARR percentage (5%) without taking its reciprocal (1 / 0.05)." },
+      { "k": "D", "text": "10", "why": "Wrong. Raw difference in events (40 − 30) ignoring denominator n = 200." },
+      { "k": "E", "text": "25", "why": "Wrong. Reports RRR percentage (25%) rather than NNT." }
+    ],
+    "correct": "A",
+    "objective": "NNT = 1 / ARR (as a decimal). Never use relative risk reduction (RRR) or raw event count differences to calculate NNT.",
+    "chain": {
+      "clues": "EER = 30/200 (0.15), CER = 40/200 (0.20)",
+      "step1": "ARR = CER − EER = 0.05; RRR = ARR / CER = 0.25",
+      "dx": "NNT calculation from RCT",
+      "step2": "NNT = 1 / 0.05 = 20 patients over 5 years"
+    },
+    "step1": "RR = EER / CER = 0.75. RRR = 1 − RR = 0.25 (25%). ARR = CER − EER = 0.05 (5%). Only ARR reflects baseline risk.",
+    "step2": "When counseling patients or evaluating drug abstracts, ARR and NNT are the most clinically meaningful metrics—never get anchored by inflated RRR headlines.",
+    "trap": "Computing 1 / RRR (= 4) instead of 1 / ARR (= 20). Remember: 'NNT = 1 over A (Absolute)!'"
+  },
+  {
+    "id": "q-biostats-ppv",
+    "packId": "pharm-biostats-ethics",
+    "title": "PPV & Prevalence Shift Paradox",
+    "system": "Biostatistics",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "Moderate",
+    "stem": "A new rapid antigen screening test for a rare autoimmune condition has a sensitivity of 90% and a specificity of 90%. Public health officials deploy this test to screen 10,000 asymptomatic adults in a general community where the disease prevalence is 1%.",
+    "labs": null,
+    "leadIn": "Approximately what percentage of patients who test POSITIVE on this screening test actually have the disease (positive predictive value)?",
+    "choices": [
+      { "k": "A", "text": "8.3%", "why": "Correct. Build a 2×2 table for N = 10,000 at 1% prevalence: Diseased = 100 → TP = 90, FN = 10. Healthy = 9,900 → FP = 990, TN = 8,910. **PPV = TP / (TP + FP) = 90 / (90 + 990) = 90 / 1,080 = 8.3%!** Even with 90%/90% sensitivity & specificity, low prevalence floods the pool with false positives." },
+      { "k": "B", "text": "90.0%", "why": "Wrong (classic base-rate fallacy!). Confuses Sensitivity (90%) with PPV. Sensitivity is P(+ | disease), whereas PPV is P(disease | +)." },
+      { "k": "C", "text": "50.0%", "why": "Wrong. PPV equals 90% only when prevalence is 50% (at 50% prevalence, TP = 4,500 and FP = 500 → PPV = 90%)." },
+      { "k": "D", "text": "99.9%", "why": "Wrong. That is the **negative predictive value (NPV)** here: TN / (TN + FN) = 8,910 / 8,920 = 99.9%!" },
+      { "k": "E", "text": "1.0%", "why": "Wrong. That is the pre-test disease prevalence before applying the test." }
+    ],
+    "correct": "A",
+    "objective": "PPV and NPV depend heavily on prevalence (↑ prevalence → ↑ PPV, ↓ NPV), whereas Sensitivity and Specificity are intrinsic to the test and do NOT change with prevalence.",
+    "chain": {
+      "clues": "Sens 90%, Spec 90%, N = 10,000, prev 1%",
+      "step1": "TP = 90, FP = 990 → PPV = 90 / 1,080",
+      "dx": "Low-prevalence screening PPV collapse",
+      "step2": "PPV ≈ 8.3% (confirm positives with high-specificity test!)"
+    },
+    "step1": "Build the 2×2 table cleanly every single time: Total Diseased = 1% × 10,000 = 100 (TP 90, FN 10). Total Healthy = 9,900 (FP = 10% × 9,900 = 990, TN 8,910). Notice 990 false positives vastly outweigh 90 true positives!",
+    "step2": "This explains **two-step screening** (e.g., HIV 4th-gen screen → confirmatory assay): use a high-sensitivity test first (low FN, rules OUT), then confirm positives with a high-specificity test (drops FP, raises PPV).",
+    "trap": "Confusing Sensitivity (90%) with PPV (8.3%) or overlooking the huge healthy denominator when prevalence is low—try the PPV calculator in the Calc drawer!"
+  },
+  {
+    "id": "q-ethics-teen",
+    "packId": "pharm-biostats-ethics",
+    "title": "Adolescent Confidentiality Exceptions",
+    "system": "Ethics",
+    "focus": "Step 2 CK Focus",
+    "difficulty": "High-Yield",
+    "stem": "A 15-year-old girl comes to an outpatient clinic alone requesting testing for sexually transmitted infections and a prescription for oral contraception. She has been sexually active with one partner of the same age for 4 months. She denies coercion, abuse, pregnancy symptoms, depression, or suicidal thoughts. She asks the physician not to inform her parents because she fears their reaction.",
+    "labs": null,
+    "leadIn": "Which of the following is the most appropriate next step by the physician?",
+    "choices": [
+      { "k": "A", "text": "Provide confidential STI testing and contraception counseling while gently encouraging her to involve her parents", "why": "Correct. In general US USMLE ethics, minors may independently consent—without parental notification—to **contraception, STI testing/treatment, prenatal care, substance use, and mental health counseling**. Maintain confidentiality while encouraging open family communication." },
+      { "k": "B", "text": "Call her parents to obtain consent before performing STI testing", "why": "Wrong. Breaches adolescent confidentiality in an exempt domain and deters minors from seeking essential reproductive healthcare." },
+      { "k": "C", "text": "Refuse contraception until she brings a signed note from a legal guardian", "why": "Wrong. Parental consent is NOT required for contraception or STI care in standard USMLE board scenarios." },
+      { "k": "D", "text": "Notify Child Protective Services immediately", "why": "Wrong. Mandatory reporting applies to suspected abuse, neglect, or non-consensual/coercive exploitation—NOT consensual peer activity without red flags." },
+      { "k": "E", "text": "Agree to STI testing only but refuse contraception discussion", "why": "Wrong. Both STI care and contraception fall under protected confidential adolescent services." }
+    ],
+    "correct": "A",
+    "objective": "Minors can consent independently and confidentially to **STI care, contraception, prenatal care, mental health, and substance use treatment** (always encourage parental involvement without requiring it, unless abuse/imminent harm exists).",
+    "chain": {
+      "clues": "15 yo alone, STI test + contraception, no abuse/harm",
+      "step1": "Protected adolescent autonomy & public health benefit",
+      "dx": "Exempt confidential minor care",
+      "step2": "Provide care privately + encourage parent dialogue"
+    },
+    "step1": "Core exceptions allowing minors to consent alone: (1) Emergency life/limb care, (2) Emancipated/mature minors, and (3) **Sensitive health services** (STIs, contraception, pregnancy/prenatal care, mental health, substance use).",
+    "step2": "On communication items, look for the choice that **both protects confidentiality AND gently encourages—without forcing—family communication**, plus safe sex/consent screening. Always breach confidentiality if imminent harm to self/others or suspected abuse occurs.",
+    "trap": "Choosing 'encourage her to bring a parent FIRST before prescribing'—encouraging is right, **requiring** is wrong!"
+  },
+  {
+    "id": "q-ethics-surrogate",
+    "packId": "pharm-biostats-ethics",
+    "title": "Surrogate Decision-Making Hierarchy",
+    "system": "Ethics",
+    "focus": "Step 2 CK Focus",
+    "difficulty": "High-Yield",
+    "stem": "A 74-year-old man is intubated and sedated in the ICU after a severe anoxic brain injury and lacks decision-making capacity. He never completed a written living will or designated a durable power of attorney for healthcare. His wife, who lives with him and visits daily, states that he repeatedly told her he would never want long-term mechanical ventilation. His adult daughter, who lives in another state, insists that full aggressive support continue indefinitely because 'he always fought through everything.'",
+    "labs": null,
+    "leadIn": "Who holds primary legal authority as the surrogate decision-maker, and which ethical standard guides the decision?",
+    "choices": [
+      { "k": "A", "text": "The spouse; substituted judgment standard", "why": "Correct. When no advance directive or designated healthcare proxy (DPOA) exists, the default surrogate hierarchy is: **Spouse → Adult children → Parents → Adult siblings**. The surrogate must apply the **substituted judgment** standard ('What would the patient himself choose if awake?') before resorting to best interests." },
+      { "k": "B", "text": "The adult daughter; best interest standard", "why": "Wrong. Adult children fall BELOW the spouse in the default hierarchy, and best-interest standard is used only when the patient's wishes are completely unknown." },
+      { "k": "C", "text": "The attending physician; unilateral medical futility", "why": "Wrong. Physicians must collaborate with the legal surrogate and guide decisions using the patient's stated wishes rather than overriding family unilaterally." },
+      { "k": "D", "text": "Majority vote among the spouse and all adult children", "why": "Wrong. Surrogate authority follows a strict legal priority order—not a family majority vote." },
+      { "k": "E", "text": "No one; continue full life support until a court order arrives", "why": "Wrong. Court involvement is reserved only for intractable conflict when no lawful surrogate exists or clear bad faith/abuse is suspected." }
+    ],
+    "correct": "A",
+    "objective": "Without an advance directive or DPOA, surrogate priority is **Spouse → Adult children → Parents → Adult siblings**, applying **substituted judgment** (patient's known wishes) before **best interest**.",
+    "chain": {
+      "clues": "Incapacitated, no living will/DPOA; spouse vs daughter",
+      "step1": "Autonomy extended via substituted judgment",
+      "dx": "Default surrogate hierarchy conflict",
+      "step2": "Spouse leads; apply patient's known prior wishes"
+    },
+    "step1": "Ethical decision ladder for incapacitated patients: (1) Written advance directive / living will, (2) Designated healthcare proxy (DPOA), (3) Default surrogate hierarchy (**Spouse → Adult children → Parents → Siblings**).",
+    "step2": "Acknowledge the daughter's grief empathetically (avoid dismissing her!), clarify the spouse's legal role gently, and re-center the conversation on what the *patient* clearly said he would want (substituted judgment). If family conflict persists, invite an ethics consultation or palliative care meeting.",
+    "trap": "Defaulting to 'best interest' when the stem explicitly states the patient expressed clear prior wishes (that's **substituted judgment**!)."
+  }
+]

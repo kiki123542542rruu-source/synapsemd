@@ -1,0 +1,192 @@
+[
+  {
+    "id": "q-endo-pheo",
+    "packId": "endo-gi-heme",
+    "title": "Pheochromocytoma Preoperative Blockade",
+    "system": "Endocrinology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 41-year-old woman presents with 6 months of episodic pounding headaches, profuse diaphoresis, and palpitations lasting 15 to 20 minutes. During an episode in the clinic, her blood pressure is 188/112 mm Hg and her pulse is 116/min. Fractionated plasma free metanephrines are markedly elevated. Abdominal CT reveals a 3.4-cm heterogeneous, lipid-poor right adrenal mass. Surgical adrenalectomy is planned.",
+    "labs": null,
+    "leadIn": "Which of the following medications must be initiated FIRST during preoperative preparation?",
+    "choices": [
+      { "k": "A", "text": "Phenoxybenzamine", "why": "Correct. Irreversible, nonselective α-adrenergic blockade (phenoxybenzamine, or selective α1 blockade like doxazosin) MUST be initiated first (typically 10–14 days pre-op with high salt/fluid intake) to prevent intraoperative hypertensive crisis." },
+      { "k": "B", "text": "Propranolol", "why": "Wrong (life-threatening trap!). Starting a beta-blocker BEFORE α-blockade blocks vasodilatory β2 receptors while leaving α1 vasoconstriction unopposed, precipitating severe hypertensive crisis and pulmonary edema." },
+      { "k": "C", "text": "Metoprolol", "why": "Wrong. Even β1-selective blockade prior to α-blockade blunts compensatory cardiac output against intense α1-mediated vasoconstriction. Add beta-blockade ONLY after adequate α-blockade." },
+      { "k": "D", "text": "Lisinopril", "why": "Wrong. ACE inhibitors do not reliably prevent acute catecholamine-induced α1 vasoconstrictive surges during surgical manipulation." },
+      { "k": "E", "text": "Hydrocortisone", "why": "Wrong. Stress-dose steroids are not first-line pre-op blockade for unilateral pheochromocytoma." }
+    ],
+    "correct": "A",
+    "objective": "Pheochromocytoma requires α-adrenergic blockade (e.g., phenoxybenzamine) BEFORE β-blockade to prevent unopposed α1-mediated hypertensive crisis.",
+    "chain": {
+      "clues": "Episodic headache, diaphoresis, palpitations + ↑ metanephrines",
+      "step1": "Neural crest chromaffin tumor; COMT/MAO → metanephrines/VMA",
+      "dx": "Pheochromocytoma",
+      "step2": "1) Phenoxybenzamine (α) → 2) β-blocker → 3) Resection"
+    },
+    "step1": "Pheochromocytomas arise from neural crest-derived chromaffin cells of the adrenal medulla (associated with RET [MEN 2A/2B], VHL, and NF1). Catecholamines are degraded by COMT to metanephrines and MAO to vanillylmandelic acid (VMA).",
+    "step2": "Screen with plasma free metanephrines (highest sensitivity) or 24-hour urine fractionated metanephrines BEFORE imaging. Once localized, start α-blockade + volume expansion first, then add β-blockade for persistent tachycardia before resection.",
+    "trap": "Reaching for propranolol or metoprolol to treat the HR of 116/min—always ask: 'Did they α-block first?'"
+  },
+  {
+    "id": "q-endo-dka",
+    "packId": "endo-gi-heme",
+    "title": "DKA & The Potassium Priority Trap",
+    "system": "Endocrinology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 22-year-old man with type 1 diabetes mellitus presents with abdominal pain, repeated vomiting, rapid deep respirations, and fruity-smelling breath. His blood pressure is 96/60 mm Hg and pulse is 122/min. Serum β-hydroxybutyrate is 6.8 mmol/L. Initial laboratory studies are shown below.",
+    "labs": [
+      { "name": "Sodium (Na+)", "val": "129 mEq/L", "ref": "136–145 mEq/L", "flag": "L" },
+      { "name": "Potassium (K+)", "val": "3.1 mEq/L", "ref": "3.5–5.0 mEq/L", "flag": "L" },
+      { "name": "Chloride (Cl−)", "val": "94 mEq/L", "ref": "95–105 mEq/L", "flag": "L" },
+      { "name": "Bicarbonate (HCO3−)", "val": "10 mEq/L", "ref": "22–28 mEq/L", "flag": "L" },
+      { "name": "Glucose", "val": "620 mg/dL", "ref": "70–100 mg/dL", "flag": "H" },
+      { "name": "BUN / Cr", "val": "28 / 1.4 mg/dL", "ref": "7–20 / 0.6–1.2", "flag": "H" },
+      { "name": "ABG pH / PaCO2", "val": "7.18 / 23 mm Hg", "ref": "7.35–7.45 / 35–45", "flag": "L" }
+    ],
+    "leadIn": "Alongside aggressive intravenous isotonic fluid resuscitation, which of the following is the most critical immediate management step?",
+    "choices": [
+      { "k": "A", "text": "Replete intravenous potassium and HOLD insulin until K+ ≥ 3.3 mEq/L", "why": "Correct. Despite total-body potassium depletion in ALL DKA patients, serum K+ is often normal/high initially due to acidosis. Here, serum K+ is already 3.1 mEq/L (< 3.3)! Giving insulin immediately would drive K+ into cells and risk fatal ventricular arrhythmias." },
+      { "k": "B", "text": "Start immediate intravenous regular insulin infusion", "why": "Wrong (fatal board trap!). Insulin activates Na+/K+-ATPase and drives extracellular K+ rapidly intracellularly. With K+ already 3.1 (< 3.3), wait until K+ ≥ 3.3 mEq/L." },
+      { "k": "C", "text": "Administer intravenous sodium bicarbonate", "why": "Wrong. Bicarbonate is generally avoided in DKA unless pH < 6.9; it worsens hypokalemia and risks paradoxical CNS acidosis." },
+      { "k": "D", "text": "Infuse 3% hypertonic saline for hyponatremia", "why": "Wrong. Corrected Na+ = 129 + 1.6 × (6.2 − 1) ≈ 137.3 mEq/L! This is translocational hyponatremia, not true severe hypotonic hyponatremia." },
+      { "k": "E", "text": "Administer subcutaneous insulin glargine only", "why": "Wrong. Basal-only SC insulin does not clear acute ketoacidosis and still risks worsening hypokalemia without K+ repletion." }
+    ],
+    "correct": "A",
+    "objective": "In DKA with serum K+ < 3.3 mEq/L, initiate IV fluids and REPLETE potassium FIRST while holding insulin until K+ ≥ 3.3 mEq/L; always calculate corrected Na+ before treating apparent hyponatremia.",
+    "chain": {
+      "clues": "AG 25, glu 620, pH 7.18, K+ 3.1 (< 3.3!)",
+      "step1": "Insulin drives K+ into cells via Na+/K+-ATPase",
+      "dx": "Diabetic ketoacidosis with hypokalemia",
+      "step2": "IV fluids + replete K+ FIRST; hold insulin until K+ ≥ 3.3"
+    },
+    "step1": "Unopposed glucagon stimulates hormone-sensitive lipase → free fatty acids → hepatic β-oxidation → acetoacetate and β-hydroxybutyrate (AG = 129 − [94+10] = 25). High glucose pulls water into the vascular space, lowering measured Na+ by ~1.6 mEq/L per 100 mg/dL glucose > 100 (corrected Na+ = 137.3).",
+    "step2": "DKA Potassium thresholds: (1) K+ < 3.3 → give K+ and HOLD insulin; (2) K+ 3.3–5.2 → give insulin AND add K+ to fluids; (3) K+ > 5.2 → start insulin and recheck K+ every 2 hours. Add D5 once glucose drops to ~200 mg/dL until the anion gap closes.",
+    "trap": "Starting insulin on reflex without checking K+ (3.1 mEq/L) or needlessly treating 'hyponatremia' (129) before calculating corrected Na+ (137.3)."
+  },
+  {
+    "id": "q-endo-tstorm",
+    "packId": "endo-gi-heme",
+    "title": "Thyroid Storm Pharmacologic Sequence",
+    "system": "Endocrinology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 32-year-old woman with poorly controlled Graves disease becomes acutely agitated and delirious 12 hours after an urgent appendectomy. Her temperature is 39.8°C, blood pressure is 148/62 mm Hg, pulse is 158/min and irregularly irregular, and respirations are 26/min. Exam reveals warm diaphoretic skin, proptosis, lid lag, and a diffuse nontender goiter with a soft bruit. Serum TSH is < 0.01 µU/mL and free T4 is 5.8 ng/dL (normal 0.8–1.8).",
+    "labs": null,
+    "leadIn": "Which of the following represents the most appropriate initial sequence of pharmacotherapy?",
+    "choices": [
+      { "k": "A", "text": "Propranolol + propylthiouracil + hydrocortisone, then potassium iodide ≥ 1 hour later", "why": "Correct. Thyroid storm demands multi-axis blockade: (1) Propranolol (β-block + mild T4→T3 block), (2) PTU (preferred over methimazole in storm because it blocks BOTH TPO synthesis AND peripheral 5'-deiodinase T4→T3 conversion), (3) Hydrocortisone (blocks T4→T3 + treats possible concomitant adrenal insufficiency), and (4) Iodine (SSKI/Lugol) given AT LEAST 1 hour AFTER PTU to prevent new hormone synthesis." },
+      { "k": "B", "text": "Potassium iodide FIRST, followed 2 hours later by methimazole", "why": "Wrong (classic trap!). Giving iodine BEFORE thionamide blockade provides raw substrate for hyperactive thyroid follicles to synthesize even more thyroid hormone (Jod-Basedow phenomenon), worsening the storm." },
+      { "k": "C", "text": "Methimazole + aspirin for fever control", "why": "Wrong. Aspirin/salicylates displace T4/T3 from thyroid-binding globulin (TBG), acutely raising free active hormone levels! Use acetaminophen and cooling blankets instead." },
+      { "k": "D", "text": "Metoprolol + radioactive iodine (I-131) ablation immediately", "why": "Wrong. Radioiodine ablation is contraindicated in unstable thyroid storm because acute radiation thyroiditis triggers a massive surge of preformed hormone release." },
+      { "k": "E", "text": "Intravenous levothyroxine + dexamethasone", "why": "Wrong. Levothyroxine is for myxedema coma, not thyroid storm." }
+    ],
+    "correct": "A",
+    "objective": "Thyroid storm (4 P's/blockade): Propranolol + PTU (inhibits TPO AND T4→T3) + Hydrocortisone, followed ≥ 1 hour later by iodine (SSKI/Lugol); strictly avoid aspirin.",
+    "chain": {
+      "clues": "Graves + post-op trigger, T 39.8, HR 158 AFib, delirium",
+      "step1": "PTU blocks TPO + 5'-deiodinase; iodine ≥ 1 hr later (Wolff-Chaikoff)",
+      "dx": "Acute thyroid storm",
+      "step2": "Propranolol + PTU + steroids → SSKI ≥ 1 hr; no aspirin"
+    },
+    "step1": "Unlike methimazole (TPO inhibitor only; first-line in uncomplicated hyperthyroidism after 1st trimester), **propylthiouracil (PTU)** also inhibits peripheral 5'-deiodinase (converting T4 → more potent T3). Propranolol and glucocorticoids further reduce T4→T3 conversion. Delayed iodine induces the **Wolff-Chaikoff effect** (inhibits organification and hormone release).",
+    "step2": "Remember the exact clinical order: (1) β-blocker (propranolol or esmolol drip if unstable/HF), (2) PTU loading dose, (3) Glucocorticoid (hydrocortisone/dexamethasone), and (4) **Wait at least 1 hour**, then give Lugol iodine / SSKI. Control fever with acetaminophen—NEVER aspirin.",
+    "trap": "Giving iodine before PTU (fueling hormone synthesis) or giving aspirin for the fever of 39.8°C (displacing T4/T3 from TBG)."
+  },
+  {
+    "id": "q-gi-psc",
+    "packId": "endo-gi-heme",
+    "title": "Primary Sclerosing Cholangitis",
+    "system": "GI",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "Moderate",
+    "stem": "A 33-year-old man with a 5-year history of ulcerative colitis presents with generalized pruritus, fatigue, and darkening of his urine. Physical examination reveals mild scleral icterus without spider angiomata. Labs show total bilirubin 3.4 mg/dL (direct 2.7), alkaline phosphatase 480 U/L, AST 72 U/L, and ALT 84 U/L. Antimitochondrial antibody is negative, whereas p-ANCA is positive. MRCP demonstrates multifocal alternating strictures and dilations ('beads-on-a-string' appearance) of both intrahepatic and extrahepatic bile ducts.",
+    "labs": null,
+    "leadIn": "Which of the following histologic findings and long-term malignancy risks best characterize this patient's condition?",
+    "choices": [
+      { "k": "A", "text": "Concentric periductal 'onion-skin' fibrosis; cholangiocarcinoma and colorectal cancer", "why": "Correct. Primary sclerosing cholangitis (PSC) is strongly associated with ulcerative colitis and p-ANCA positivity. Histology shows concentric 'onion-skin' fibrosis around bile ducts, with high risks of cholangiocarcinoma, gallbladder cancer, and colorectal adenocarcinoma." },
+      { "k": "B", "text": "Granulomatous destruction of interlobular bile ducts; AMA positivity", "why": "Wrong. That describes primary biliary cholangitis (PBC)—middle-aged women, AMA-positive, intrahepatic ducts only, no UC association." },
+      { "k": "C", "text": "Interface hepatitis with dense plasma cell infiltrate; anti-smooth muscle antibody", "why": "Wrong. That describes autoimmune hepatitis (hepatocellular pattern with markedly elevated AST/ALT)." },
+      { "k": "D", "text": "Zone 3 Mallory-Denk bodies with neutrophilic infiltrate; hepatocellular carcinoma", "why": "Wrong. That describes alcoholic hepatitis (typically AST:ALT > 2:1)." },
+      { "k": "E", "text": "Ground-glass hepatocytes with granular eosinophilic cytoplasm; cirrhosis", "why": "Wrong. Reflects HBsAg accumulation in chronic Hepatitis B." }
+    ],
+    "correct": "A",
+    "objective": "PSC (UC + cholestatic labs + p-ANCA + 'beads-on-a-string' MRCP) displays concentric 'onion-skin' periductal fibrosis and requires surveillance for cholangiocarcinoma and colorectal cancer.",
+    "chain": {
+      "clues": "UC + pruritus + ↑ ALP + p-ANCA + beaded MRCP",
+      "step1": "Concentric 'onion-skin' fibrosis of intra/extrahepatic ducts",
+      "dx": "Primary sclerosing cholangitis (PSC)",
+      "step2": "MRCP/CA 19-9 & annual colonoscopy surveillance"
+    },
+    "step1": "PSC affects BOTH intrahepatic and extrahepatic bile ducts (vs PBC: intrahepatic only). Inflammatory destruction leads to obliterative concentric ('onion-skin') periductal fibrosis and increased dysplasia risk across both colon and biliary tree.",
+    "step2": "MRCP is the diagnostic test of choice. Because PSC + UC multiplies colorectal cancer risk, initiate **annual colonoscopy** at diagnosis plus cholangiocarcinoma surveillance (MRCP/US ± CA 19-9).",
+    "trap": "Confusing PSC (men, UC, p-ANCA, intra+extrahepatic ducts, onion-skin) with PBC (women, AMA, intrahepatic only, granulomatous duct lesions)."
+  },
+  {
+    "id": "q-gi-pancreatitis",
+    "packId": "endo-gi-heme",
+    "title": "Acute Gallstone Pancreatitis Initial Care",
+    "system": "GI",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 48-year-old woman presents with 10 hours of constant severe epigastric pain radiating straight through to her back, accompanied by persistent nausea and vomiting. Temperature is 37.5°C, blood pressure is 116/72 mm Hg, and pulse is 108/min. Exam shows epigastric tenderness without guarding or jaundice. Lipase is 1,420 U/L (ref 13–60), ALT is 245 U/L (ref 10–40), and total bilirubin is 1.1 mg/dL. Right upper quadrant ultrasound demonstrates cholelithiasis with a normal 4-mm common bile duct and no wall thickening or pericholecystic fluid.",
+    "labs": null,
+    "leadIn": "Which of the following is the most appropriate initial management?",
+    "choices": [
+      { "k": "A", "text": "Intravenous lactated Ringer's resuscitation, pain control, and early oral diet as tolerated", "why": "Correct. This patient meets diagnostic criteria for acute gallstone pancreatitis (ALT > 3× ULN strongly predicts biliary origin!). Without cholangitis or persistent CBD obstruction, initial care is goal-directed IV **lactated Ringer's** (preferred over NS—lowers systemic inflammation/SIRS), analgesia, antiemetics, and early oral refeeding once pain/nausea improve, followed by **same-admission cholecystectomy**." },
+      { "k": "B", "text": "Emergent ERCP within 12 hours", "why": "Wrong (common Step 2 trap!). Urgent ERCP is indicated ONLY for concomitant **acute cholangitis** (fever, jaundice, RUQ pain) or persistent CBD obstruction—NOT uncomplicated gallstone pancreatitis with normal bilirubin and a 4-mm CBD." },
+      { "k": "C", "text": "Prophylactic intravenous meropenem", "why": "Wrong. Prophylactic antibiotics are NOT recommended for mild/sterile acute pancreatitis (even sterile necrosis). Reserve antibiotics for confirmed infected necrosis or extrapancreatic infection." },
+      { "k": "D", "text": "Strict NPO status for 7 days with total parenteral nutrition", "why": "Wrong. Early enteral/oral nutrition protects gut mucosal integrity and reduces infectious complications; TPN is linked to higher mortality and line infections." },
+      { "k": "E", "text": "Discharge home with outpatient cholecystectomy in 6 months", "why": "Wrong. Delaying cholecystectomy risks recurrent severe gallstone pancreatitis (~30% relapse rate!). Perform laparoscopic cholecystectomy during the **same index hospitalization** once acute inflammation resolves." }
+    ],
+    "correct": "A",
+    "objective": "Uncomplicated acute gallstone pancreatitis (ALT > 150 / > 3× ULN, no cholangitis) is managed with IV lactated Ringer's, analgesia, early oral feeding as tolerated, and same-admission cholecystectomy (NO routine ERCP or prophylactic antibiotics).",
+    "chain": {
+      "clues": "Epigastric→back pain, lipase 1,420, ALT 245, CBD 4 mm",
+      "step1": "Premature trypsinogen activation → autodigestion & SIRS",
+      "dx": "Acute gallstone pancreatitis (no cholangitis)",
+      "step2": "IV LR + analgesia + early PO + same-stay cholecystectomy"
+    },
+    "step1": "Transient obstruction at the ampulla of Vater causes premature intra-acinar activation of trypsinogen → trypsin, which cascades into activation of phospholipase A2, elastase, and chymotrypsin → autodigestion, fat necrosis (saponification → ↓ Ca²⁺), and cytokine storm. ALT > 3× normal carries ~95% specificity for a biliary (gallstone) etiology.",
+    "step2": "Diagnose with ≥ 2 of 3 Atlanta criteria (classic pain, lipase/amylase ≥ 3× ULN, characteristic CT/MRI). Give goal-directed **lactated Ringer's** (avoid fluid overload), opioids/acetaminophen, early PO diet as soon as tolerated, and perform **same-admission cholecystectomy**. Hold ERCP unless cholangitis or persistent CBD obstruction exists.",
+    "trap": "Ordering emergent ERCP or prophylactic antibiotics automatically in gallstone pancreatitis—check for fever, jaundice, and CBD dilation first!"
+  },
+  {
+    "id": "q-heme-ttp",
+    "packId": "endo-gi-heme",
+    "title": "TTP vs HUS vs DIC",
+    "system": "Hematology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 29-year-old woman is brought to the emergency department with 2 days of fever, severe headache, waxing-waning confusion, and lower-extremity petechiae. She reports no recent diarrhea or new medications. Peripheral blood smear shows numerous schistocytes and markedly reduced platelets. Laboratory studies are shown below.",
+    "labs": [
+      { "name": "Hemoglobin", "val": "7.9 g/dL", "ref": "12.0–16.0 g/dL", "flag": "L" },
+      { "name": "Platelets", "val": "18,000/mm³", "ref": "150k–400k/mm³", "flag": "L" },
+      { "name": "Creatinine", "val": "1.9 mg/dL", "ref": "0.6–1.2 mg/dL", "flag": "H" },
+      { "name": "LDH", "val": "1,450 U/L", "ref": "110–210 U/L", "flag": "H" },
+      { "name": "Haptoglobin", "val": "< 10 mg/dL", "ref": "30–200 mg/dL", "flag": "L" },
+      { "name": "PT (INR)", "val": "12.4 s (1.0)", "ref": "11–13.5 s", "flag": "" },
+      { "name": "aPTT", "val": "29 s", "ref": "25–35 s", "flag": "" }
+    ],
+    "leadIn": "Which of the following enzyme abnormalities and immediate therapies best match this patient's diagnosis?",
+    "choices": [
+      { "k": "A", "text": "ADAMTS13 deficiency; emergent plasma exchange (plasmapheresis)", "why": "Correct. Classic TTP pentad (fever, neuro symptoms, thrombocytopenia, MAHA [schistocytes, ↑ LDH, ↓ haptoglobin], renal dysfunction) with NORMAL PT/aPTT! Emergent plasmapheresis (+ steroids) cuts mortality from > 90% to < 15%." },
+      { "k": "B", "text": "Shiga toxin endothelial injury; supportive hydration alone", "why": "Wrong. Typical HUS—classically children post-bloody diarrhea (E. coli O157:H7), prominent renal failure, usually lacks neuro/fever pentad." },
+      { "k": "C", "text": "Consumptive coagulopathy; cryoprecipitate transfusion", "why": "Wrong. DIC prolongs PT/aPTT and lowers fibrinogen. Normal PT (12.4 s) and aPTT (29 s) rule it out here!" },
+      { "k": "D", "text": "Anti-GpIIb/IIIa autoantibodies; platelet transfusion plus IVIG", "why": "Wrong (dangerous!). ITP lacks MAHA/schistocytes, fever, and neuro deficits—and **platelet transfusion is avoided in TTP** because it fuels microvascular thrombosis." },
+      { "k": "E", "text": "Vitamin K epoxide reductase inhibition; 4-factor PCC", "why": "Wrong. Warfarin toxicity prolongs PT/INR without schistocytes or thrombocytopenia." }
+    ],
+    "correct": "A",
+    "objective": "TTP presents with MAHA + thrombocytopenia + neurologic/fever/renal features and NORMAL PT/aPTT; caused by ADAMTS13 deficiency and treated urgently with plasma exchange (avoid platelet transfusion).",
+    "chain": {
+      "clues": "Fever, confusion, plts 18k, schistocytes, normal PT/aPTT",
+      "step1": "Autoantibody to ADAMTS13 → uncleaved ultra-large vWF",
+      "dx": "Thrombotic thrombocytopenic purpura (TTP)",
+      "step2": "Emergent plasma exchange + steroids (no platelets!)"
+    },
+    "step1": "ADAMTS13 normally cleaves ultra-large vWF multimers. Without it, platelets spontaneously aggregate on exposed vWF strands, creating platelet-rich microthrombi that shear RBCs (schistocytes → ↑ LDH, ↓ haptoglobin) while sparing the coagulation cascade (normal PT/aPTT/fibrinogen).",
+    "step2": "Do NOT wait for ADAMTS13 activity levels to initiate emergent plasma exchange (PLEX) + glucocorticoids. Strictly avoid routine platelet transfusions unless life-threatening hemorrhage occurs.",
+    "trap": "Ordering platelets for a count of 18,000/mm³ (fuels thrombosis in TTP!) or confusing TTP with DIC (normal PT/aPTT = TTP!)."
+  }
+]
