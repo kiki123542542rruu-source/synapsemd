@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updated": "2026-12-22",
+  "version": 2,
+  "updated": "2026-12-30",
   "packs": [
     {
       "id": "cardio-pulm-renal",
@@ -33,6 +33,38 @@
       "file": "packs/pharm-biostats-ethics.json",
       "count": 6,
       "systems": ["Pharmacology", "Biostatistics", "Ethics"]
+    },
+    {
+      "id": "micro-immuno-onc",
+      "title": "Microbiology, Immunology & Oncology",
+      "description": "TB/INH, C. diff, Lyme carditis, CGD, tumor lysis syndrome, and HIT type 2.",
+      "file": "packs/micro-immuno-onc.json",
+      "count": 6,
+      "systems": ["Infectious Disease", "Hematology"]
+    },
+    {
+      "id": "renal-cardio-pulm-2",
+      "title": "Renal, Cardio & Pulm Deep Dive",
+      "description": "MCD, hyperkalemia ECG, HOCM maneuvers, Type A dissection, PE Wells, and SIADH.",
+      "file": "packs/renal-cardio-pulm-2.json",
+      "count": 6,
+      "systems": ["Renal", "Cardiology", "Pulmonology"]
+    },
+    {
+      "id": "gi-endo-msk-derm",
+      "title": "GI, Endocrine, MSK & Dermatology",
+      "description": "SBP, hemochromatosis, 21-OH CAH, primary HPT vs FHH, gout, and SJS/TEN.",
+      "file": "packs/gi-endo-msk-derm.json",
+      "count": 6,
+      "systems": ["GI", "Endocrinology", "Pharmacology"]
+    },
+    {
+      "id": "peds-ob-neuro-psych-2",
+      "title": "Pediatrics, OB, Neuro & Psych II",
+      "description": "Kawasaki, pyloric stenosis, previa, GBS, SAH + nimodipine, and lithium DI.",
+      "file": "packs/peds-ob-neuro-psych-2.json",
+      "count": 6,
+      "systems": ["Cardiology", "GI", "OB/GYN", "Neurology", "Psychiatry"]
     }
   ]
 }

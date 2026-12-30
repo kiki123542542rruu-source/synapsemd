@@ -1,0 +1,181 @@
+[
+  {
+    "id": "q-peds-kawasaki",
+    "packId": "peds-ob-neuro-psych-2",
+    "title": "Kawasaki Disease & Coronary Aneurysms",
+    "system": "Cardiology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 3-year-old boy is brought in with 6 days of persistent high fever (39.5°C) unresponsive to acetaminophen. Exam reveals bilateral nonexudative conjunctival injection, cracked erythematous lips with a prominent 'strawberry' tongue, a diffuse polymorphous maculopapular rash, swollen erythematous palms and soles, and a single 2-cm tender left anterior cervical lymph node.",
+    "labs": null,
+    "leadIn": "Which of the following pharmacologic regimens is indicated FIRST to prevent this patient's most feared long-term complication?",
+    "choices": [
+      { "k": "A", "text": "Intravenous immunoglobulin (IVIG) plus high-dose oral aspirin", "why": "Correct. Fever ≥ 5 days + ≥ 4 of 5 CRASH criteria (**C**onjunctivitis [bilateral non-purulent], **R**ash, **A**denopathy [≥ 1.5 cm cervical], **S**trawberry tongue/lips, **H**ands/feet erythema/edema) diagnoses **Kawasaki disease**. **IVIG + high-dose aspirin** within 10 days sharply drops the risk of **coronary artery aneurysms**! (One of the few classic exceptions where aspirin IS given in children!)" },
+      { "k": "B", "text": "Oral amoxicillin monotherapy for scarlet fever", "why": "Wrong. Scarlet fever has exudative pharyngitis, Sandpaper rash, and spares conjunctivae; Kawasaki is a medium-vessel vasculitis unresponsive to antibiotics." },
+      { "k": "C", "text": "Oral ibuprofen plus supportive observation", "why": "Wrong. Fails to prevent coronary artery aneurysms—in fact, ibuprofen **competitively blocks aspirin's antiplatelet binding to COX-1**!" },
+      { "k": "D", "text": "Intramuscular epinephrine and diphenhydramine", "why": "Wrong. Treats anaphylaxis, not 6-day febrile mucocutaneous vasculitis." },
+      { "k": "E", "text": "Intravenous vancomycin plus ceftriaxone", "why": "Wrong. Empiric antibiotics without IVIG leave a ~25% risk of coronary artery aneurysms." }
+    ],
+    "correct": "A",
+    "objective": "Kawasaki disease (**fever ≥ 5 days + ≥ 4/5 CRASH**, **medium-vessel vasculitis**): treat promptly with **IVIG + high-dose aspirin** to prevent **coronary artery aneurysms**; obtain baseline & follow-up **echocardiograms** (defer live vaccines × 11 months post-IVIG!).",
+    "chain": {
+      "clues": "3 yo, fever 6d + nonexudative red eyes, strawberry tongue, hands/feet",
+      "step1": "Medium-vessel vasculitis (coronary arteries) with fibrinoid necrosis",
+      "dx": "Kawasaki disease",
+      "step2": "IVIG + high-dose ASA + serial echo (hold MMR/varicella 11 mo)"
+    },
+    "step1": "Kawasaki disease is a self-limited **medium-vessel vasculitis** (shares pathology with polyarteritis nodosa!) with strong tropism for **coronary arteries**. Labs typically show marked **leukocytosis, ↑ ESR/CRP, and reactive thrombocytosis** (often weeks 2–3!).",
+    "step2": "Treat within 10 days of fever onset with **IVIG + high-dose aspirin**, transitioning to **low-dose aspirin** for 6–8 weeks once afebrile. Order **baseline & follow-up echocardiograms**. Remember the Step 2 vaccine pearl: **delay MMR and varicella live vaccines for 11 months** after high-dose IVIG (passive antibodies neutralize the live vaccine!).",
+    "trap": "Refusing aspirin in a 3-year-old due to **Reye syndrome**—Kawasaki disease is the classic board exception (stop only if active influenza/varicella infection!)."
+  },
+  {
+    "id": "q-peds-pyloric",
+    "packId": "peds-ob-neuro-psych-2",
+    "title": "Hypertrophic Pyloric Stenosis Sequence",
+    "system": "GI",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 4-week-old full-term boy (first-born) presents with 1 week of progressively worsening forceful, nonbilious vomiting immediately after every feed. After vomiting, he cries and eagerly wants to feed again. Abdominal exam reveals a firm, mobile, olive-shaped mass in the right upper quadrant. Serum labs show sodium 134 mEq/L, potassium 2.9 mEq/L, chloride 84 mEq/L, and bicarbonate 34 mEq/L.",
+    "labs": [
+      { "name": "Sodium (Na+)", "val": "134 mEq/L", "ref": "136–145 mEq/L", "flag": "L" },
+      { "name": "Potassium (K+)", "val": "2.9 mEq/L", "ref": "3.5–5.0 mEq/L", "flag": "L" },
+      { "name": "Chloride (Cl−)", "val": "84 mEq/L", "ref": "95–105 mEq/L", "flag": "L" },
+      { "name": "Bicarbonate (HCO3−)", "val": "34 mEq/L", "ref": "22–28 mEq/L", "flag": "H" }
+    ],
+    "leadIn": "After confirming the diagnosis with abdominal ultrasound, which of the following is the MOST appropriate next step in management?",
+    "choices": [
+      { "k": "A", "text": "Correct dehydration and electrolyte abnormalities with IV isotonic fluids and potassium BEFORE surgery", "why": "Correct. This infant has **hypertrophic pyloric stenosis** (nonbilious projectile vomiting, 'hungry vomiter', RUQ olive mass, **hypochloremic hypokalemic metabolic alkalosis**). Because surgery is **NOT a surgical emergency**, you MUST **correct volume depletion, K+, and Cl− with IV fluids FIRST** before **Ramstedt pyloromyotomy** (prevents perioperative respiratory apnea/arrhythmias!)." },
+      { "k": "B", "text": "Proceed emergently to the operating room for pyloromyotomy right now", "why": "Wrong (major Step 2 trap!). Operating on a severely hypokalemic (K+ 2.9), hypochloremic (Cl− 84), alkalotic infant risks lethal cardiac arrhythmias and **post-op respiratory depression**! Stabilize electrolytes FIRST." },
+      { "k": "C", "text": "Order upper GI contrast series to rule out malrotation with volvulus", "why": "Wrong. Malrotation with midgut volvulus presents with **BILIOUS (green)** vomiting—true surgical emergency! Nonbilious projectile vomiting + olive mass at 4 weeks = pyloric stenosis (diagnosed by **ultrasound**)." },
+      { "k": "D", "text": "Prescribe oral omeprazole and thicken feeds", "why": "Wrong. Treats benign GERD ('happy spitter'), NOT mechanical gastric outlet obstruction from hypertrophied pyloric muscle." },
+      { "k": "E", "text": "Administer oral erythromycin prokinetic therapy", "why": "Wrong. Early neonatal **macrolides (erythromycin/azithromycin)** are actually an established *risk factor* for inducing hypertrophic pyloric stenosis!" }
+    ],
+    "correct": "A",
+    "objective": "Hypertrophic pyloric stenosis (**2–6 wks, firstborn boy, nonbilious projectile vomiting, hungry, RUQ olive, ↓ Cl−/↓ K+/↑ HCO3−**): confirm with **US**, then **replete IV fluids/K+/Cl− FIRST** before **pyloromyotomy**.",
+    "chain": {
+      "clues": "4-wk boy, nonbilious projectile, olive mass, Cl 84, K 2.9, HCO3 34",
+      "step1": "Loss of gastric HCl → ↓ Cl−/↓ K+ metabolic alkalosis + paradoxical aciduria",
+      "dx": "Hypertrophic pyloric stenosis",
+      "step2": "Abdominal US → IV fluids/K+ FIRST → Ramstedt pyloromyotomy"
+    },
+    "step1": "Vomiting stomach acid (HCl) causes direct loss of H+ and Cl− (hypochloremic metabolic alkalosis). Volume contraction activates RAAS → aldosterone reabsorbs Na+ at the expense of K+ and H+ (**paradoxical aciduria** despite systemic alkalosis!). Note risk factors: **firstborn male, smoking, early erythromycin/azithromycin exposure**.",
+    "step2": "**Nonbilious** = proximal to ampulla of Vater (pyloric stenosis). Confirm with **abdominal ultrasound** (pyloric muscle wall thickness ≥ 3 mm, length ≥ 15–17 mm). Always **stabilize IV D5 0.45%–0.9% NaCl + KCl FIRST** until urine output resumes and HCO3− < 30/Cl− normalizes, *then* perform **pyloromyotomy**.",
+    "trap": "Rushing straight to the OR before correcting **K+ 2.9, Cl− 84, and HCO3− 34**—pyloric stenosis is a **medical emergency first**, surgery second!"
+  },
+  {
+    "id": "q-ob-placenta",
+    "packId": "peds-ob-neuro-psych-2",
+    "title": "Placenta Previa & The Digital Exam Rule",
+    "system": "OB/GYN",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 32-year-old woman (G3P2, two prior low-transverse cesarean deliveries) at 32 weeks gestation presents with sudden-onset painless bright red vaginal bleeding that saturated two pads over 30 minutes. Maternal blood pressure is 114/72 mm Hg and pulse is 88/min. Her abdomen is soft and nontender with no contractions, and the fetal heart tracing is Category I (reassuring).",
+    "labs": null,
+    "leadIn": "Which of the following is the MOST appropriate immediate diagnostic step?",
+    "choices": [
+      { "k": "A", "text": "Transabdominal ultrasound (strictly avoiding digital vaginal exam)", "why": "Correct. **Painless bright red bleeding** after 20 weeks + soft nontender uterus + prior C-sections = **placenta previa** until proven otherwise! Perform **transabdominal (then cautious transvaginal if needed) ultrasound** first—and **NEVER perform a digital vaginal exam**, which can tear placental vessels and cause massive maternal/fetal hemorrhage!" },
+      { "k": "B", "text": "Immediate sterile digital cervical exam to assess dilation", "why": "Wrong (classic lethal board trap!). Inserting fingers into the cervix in placenta previa can avulse the placenta over the internal os, precipitating catastrophic exsanguination!" },
+      { "k": "C", "text": "Immediate induction of labor with oxytocin", "why": "Wrong. Vaginal delivery is **contraindicated** in complete placenta previa; plan scheduled **cesarean delivery at 36–37 weeks** (or emergent C-section if unstable/hemorrhaging)." },
+      { "k": "D", "text": "Administer IV magnesium sulfate and labetalol", "why": "Wrong. Treats preeclampsia with severe features, not painless third-trimester bleeding with BP 114/72." },
+      { "k": "E", "text": "Administer oral misoprostol", "why": "Wrong. Induces uterine contractions and cervical ripening—strictly contraindicated in placenta previa!" }
+    ],
+    "correct": "A",
+    "objective": "**Painless** bright red bleeding > 20 weeks (soft uterus, normal FHR, prior C-sections) = **placenta previa**: **transabdominal ultrasound FIRST; NEVER do a digital exam!** Contrast with **abruption** (**painful**, dark blood, rigid uterus, fetal distress).",
+    "chain": {
+      "clues": "32 wks, painless bright red bleed, soft uterus, 2 prior C-sections",
+      "step1": "Placenta implants over internal cervical os; risk = accreta spectrum",
+      "dx": "Suspected placenta previa",
+      "step2": "Transabdominal US (NO digital exam!) + Rh status + C-section plan"
+    },
+    "step1": "Compare the 3 classic late-pregnancy bleeds: **(1) Placenta previa** (painless, bright red, soft uterus, normal FHR; risk: prior C-section!), **(2) Placental abruption** (painful, dark red, rigid uterus, fetal distress, DIC; risk: HTN, cocaine, trauma!), **(3) Vasa previa** (painless bleeding right after **membrane rupture** + sudden **fetal bradycardia** → emergent C-section!).",
+    "step2": "Place 2 large-bore IVs, type & cross, check **Rh status (give RhoGAM if Rh−)**, perform **transabdominal ultrasound**, and give **betamethasone** (fetal lung maturity < 34 weeks) if stable/expectant. Remember **prior C-sections + previa = high risk of placenta accreta spectrum** (abnormal invasion past decidua basalis → prepare for possible cesarean hysterectomy!).",
+    "trap": "Performing a **digital cervical exam** before ultrasound rules out placenta previa—always scan FIRST!"
+  },
+  {
+    "id": "q-neuro-gbs",
+    "packId": "peds-ob-neuro-psych-2",
+    "title": "Guillain-Barré Syndrome & FVC Monitoring",
+    "system": "Neurology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 34-year-old man presents with 4 days of symmetric weakness beginning in his ankles and climbing to his thighs and upper arms, accompanied by mild tingling in his toes. Two weeks ago, he recovered from a self-limited episode of bloody diarrhea. Exam shows intact sensation, bilateral 0/4 patellar and Achilles reflexes, and 3/5 proximal leg strength. Lumbar puncture reveals normal opening pressure, WBC 2/mm³, glucose 62 mg/dL, and protein 145 mg/dL.",
+    "labs": null,
+    "leadIn": "Alongside initiating IVIG (or plasmapheresis), which of the following bedside monitoring measures is MOST critical to prevent mortality?",
+    "choices": [
+      { "k": "A", "text": "Serial forced vital capacity (FVC) and negative inspiratory force (NIF)", "why": "Correct. Post-*Campylobacter* ascending symmetric paralysis + **areflexia** + **albuminocytologic dissociation** (CSF protein 145, WBC 2) = **Guillain-Barré syndrome (GBS)**. The #1 cause of death is **respiratory muscle failure**—track **serial FVC** (intubate if **< 20 mL/kg**) and **NIF** (intubate if **> −30 cm H2O** [weaker!]) alongside **IVIG or plasma exchange**." },
+      { "k": "B", "text": "High-dose intravenous methylprednisolone", "why": "Wrong (classic Step 2 trap!). **Corticosteroids provide NO benefit (and may slow recovery)** in GBS! Use **IVIG or plasmapheresis** only." },
+      { "k": "C", "text": "Serial serum potassium checks for hypokalemia", "why": "Wrong. Hypokalemic periodic paralysis has normal CSF protein and low K+, not post-infectious albuminocytologic dissociation." },
+      { "k": "D", "text": "Serial brain MRI with gadolinium", "why": "Wrong. GBS is a **peripheral** nerve autoimmune demyelination (AIDP), not CNS plaque disease like MS." },
+      { "k": "E", "text": "Empiric oral pyridostigmine", "why": "Wrong. Treats postsynaptic myasthenia gravis (fatigable ocular weakness, intact reflexes), NOT GBS." }
+    ],
+    "correct": "A",
+    "objective": "GBS (post-*Campylobacter*, ascending weakness, **areflexia**, **CSF ↑ protein / normal WBC**): monitor **serial FVC & NIF** (intubate if FVC < 20 mL/kg) and treat with **IVIG or plasmapheresis** (**NO steroids!**).",
+    "chain": {
+      "clues": "Post-Campylobacter, ascending weakness, areflexia, CSF prot 145 / WBC 2",
+      "step1": "Molecular mimicry (anti-GM1 ganglioside) → Schwann/myelin destruction",
+      "dx": "Guillain-Barré syndrome (AIDP)",
+      "step2": "Serial FVC/NIF (resp failure!) + IVIG or PLEX (no steroids)"
+    },
+    "step1": "Following *Campylobacter jejuni* (or CMV/Zika/Mycoplasma), cross-reactive antibodies target **GM1 gangliosides** on peripheral nerves, causing acute inflammatory demyelinating polyradiculoneuropathy (AIDP). Remember **albuminocytologic dissociation** (↑ protein, normal WBC) in CSF (may be normal in week 1!).",
+    "step2": "Monitor **respiratory mechanics (FVC < 20 mL/kg, NIF less negative than −30 cm H2O)** AND **autonomic instability** (labile BP/arrhythmias—#2 cause of death!). Treat with **IVIG or plasmapheresis** (equally effective—do NOT combine them!). **Do NOT give steroids!**",
+    "trap": "Giving **high-dose steroids** (works in CIDP & MS, **fails in acute GBS!**) or waiting for SpO2 to drop before measuring **FVC/NIF**!"
+  },
+  {
+    "id": "q-neuro-subarachnoid",
+    "packId": "peds-ob-neuro-psych-2",
+    "title": "Subarachnoid Hemorrhage & Nimodipine",
+    "system": "Neurology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 49-year-old woman with polycystic kidney disease presents 18 hours after sudden onset of the 'worst headache of her life' while lifting groceries, accompanied by vomiting and brief loss of consciousness. She has neck stiffness on exam without focal motor weakness. An emergent noncontrast CT scan of the head is read as normal.",
+    "labs": null,
+    "leadIn": "What is the MOST appropriate next diagnostic step, and if it confirms the suspected diagnosis, which medication prevents delayed cerebral ischemia?",
+    "choices": [
+      { "k": "A", "text": "Lumbar puncture for xanthochromia; oral nimodipine", "why": "Correct. Because CT sensitivity for **subarachnoid hemorrhage (SAH)** drops after 6–12 hours, a **normal CT does NOT rule out SAH**! Next step = **lumbar puncture** looking for **xanthochromia** (yellow supernatant from RBC heme → bilirubin) and RBCs that fail to clear from tube 1→4. Once confirmed, give **oral nimodipine** (CCB) to reduce **vasospasm / delayed cerebral ischemia**!" },
+      { "k": "B", "text": "Discharge home with sumatriptan for migraine", "why": "Wrong (fatal miss!). Thunderclap onset + PCKD (**berry aneurysm** risk!) + syncope + nuchal rigidity requires excluding SAH despite a normal CT at 18 h." },
+      { "k": "C", "text": "Repeat noncontrast CT head in 24 hours; IV propranolol", "why": "Wrong. Waiting further drops CT sensitivity even lower while risking fatal aneurysmal re-bleeding." },
+      { "k": "D", "text": "Start IV alteplase (tPA); aspirin 325 mg", "why": "Wrong. Fatal in hemorrhagic SAH!" },
+      { "k": "E", "text": "Lumbar puncture for oligoclonal bands; IV methylprednisolone", "why": "Wrong. Oligoclonal bands diagnose multiple sclerosis, not acute aneurysmal SAH." }
+    ],
+    "correct": "A",
+    "objective": "Suspected SAH ('worst headache of my life', PCKD berry aneurysm) with **negative noncontrast CT**: perform **LP for xanthochromia** next! Prevent delayed **cerebral vasospasm** with **oral nimodipine**.",
+    "chain": {
+      "clues": "PCKD + thunderclap headache 18h ago + normal noncontrast CT",
+      "step1": "ADPKD/Marfan → saccular (berry) aneurysm (AComm #1) → RBC→bilirubin",
+      "dx": "Suspected aneurysmal subarachnoid hemorrhage (SAH)",
+      "step2": "LP (xanthochromia!) → CTA/coiling + nimodipine (prevent vasospasm)"
+    },
+    "step1": "Saccular ('berry') aneurysms occur at Circle of Willis bifurcations (**AComm #1**, PComm, MCA) due to absent tunica media. Strongly linked to **ADPKD**, Ehlers-Danlos, smoking, and HTN. **Xanthochromia** develops over hours as macrophages metabolize hemoglobin → bilirubin.",
+    "step2": "Diagnostic path: **Noncontrast CT head FIRST** → if negative (especially > 6 h post-onset) → **LP for xanthochromia + non-clearing RBCs (tubes 1–4)**. Once confirmed: urgent **CTA/angiogram + neurosurgical clipping/coiling**, control BP, and start **oral nimodipine** (dihydropyridine CCB with CNS tropism; reduces ischemic deficits from **vasospasm** peaking days 4–14!).",
+    "trap": "Stopping the workup after a **negative noncontrast head CT**—at 18 hours post-onset, **LP for xanthochromia** is mandatory!"
+  },
+  {
+    "id": "q-psych-lithium",
+    "packId": "peds-ob-neuro-psych-2",
+    "title": "Lithium Toxicity & Nephrogenic DI",
+    "system": "Psychiatry",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 48-year-old woman with bipolar I disorder stably maintained on lithium carbonate for 4 years presents with 3 days of nausea, vomiting, ataxia, slurred speech, and a coarse bilateral resting hand tremor. One week ago, her primary care physician added hydrochlorothiazide for newly diagnosed hypertension. She also reports chronic polyuria and polydipsia over the past 2 years. Serum lithium level is 2.6 mEq/L (therapeutic 0.6–1.2).",
+    "labs": null,
+    "leadIn": "Which renal mechanism explains BOTH her acute lithium toxicity trigger and her chronic polyuria?",
+    "choices": [
+      { "k": "A", "text": "Thiazide-induced proximal Na+/Li+ reabsorption; chronic Li+ inhibition of ADH/cAMP signaling in collecting ducts", "why": "Correct. **Thiazides** (plus **NSAIDs** and **ACE inhibitors/ARBs!**) reduce renal lithium clearance by stimulating compensatory **proximal tubular reabsorption of Na+ and Li+**. Chronically, lithium enters principal cells via **ENaC**, blunting **ADH-V2-cAMP** signaling → **nephrogenic diabetes insipidus (DI)** (use **amiloride**!)." },
+      { "k": "B", "text": "CYP450 3A4 inhibition by hydrochlorothiazide; central suppression of pituitary ADH", "why": "Wrong. Lithium is **NOT hepatically metabolized** (100% cleared renally unchanged!), and lithium-induced DI is **nephrogenic** (resistant to DDAVP!), NOT central." },
+      { "k": "C", "text": "Thiazide-induced hypercalcemia displacing lithium from albumin", "why": "Wrong. Lithium is **NOT protein-bound** in plasma!" },
+      { "k": "D", "text": "Loop-of-Henle NKCC2 blockade increasing lithium secretion", "why": "Wrong. Thiazides act on DCT NCC (and cause mild volume depletion driving PCT Li+ reabsorption); increased secretion would *lower* lithium levels." },
+      { "k": "E", "text": "Hepatic induction of glucuronidation; osmotic diuresis from hyperglycemia", "why": "Wrong. Lithium is renally excreted unchanged and does not induce hyperglycemia-driven osmotic diuresis." }
+    ],
+    "correct": "A",
+    "objective": "**Lithium** is cleared 100% renally (not protein-bound, no CYP!): **thiazides, NSAIDs, and ACEi/ARBs** spike Li+ levels (toxicity: coarse tremor, ataxia, vomiting; **dialysis if > 4.0 or severe CNS symptoms**). Chronic **nephrogenic DI** = treat with **amiloride** (blocks ENaC!).",
+    "chain": {
+      "clues": "Bipolar + Li+ + new HCTZ → coarse tremor, ataxia, Li 2.6 + polyuria",
+      "step1": "PCT co-reabsorbs Li+ with Na+; ENaC entry blunts V2-cAMP → NDI",
+      "dx": "Acute lithium toxicity + chronic nephrogenic DI",
+      "step2": "Hold Li+/HCTZ + IV NS (± dialysis if > 4.0/severe); amiloride for NDI"
+    },
+    "step1": "Lithium mimics **Na+** across renal tubules (narrow therapeutic index: 0.6–1.2 mEq/L). Memorize **LMNOP** side effects: **L**eukocytosis (benign), **M**ovement (**coarse tremor**), **N**ephrogenic DI (**ENaC** entry → blocks cAMP/AQP2 → resistant to DDAVP!), **O**pposite of hyperthyroid (**hypothyroidism**), **P**regnancy (**Ebstein anomaly** — atrialization of RV!).",
+    "step2": "Watch the **Big 3 drug interactions** raising Li+ levels: **Thiazides**, **NSAIDs** (except aspirin/sulindac), and **ACE inhibitors / ARBs** (+ dehydration!). Acute toxicity: stop Li+ + **IV normal saline**; **hemodialysis** if Li+ > 4.0 mEq/L (or > 2.5 with severe neuro/renal failure). Treat chronic Li+-induced NDI with **amiloride** (ENaC blocker keeps Li+ out of principal cells!).",
+    "trap": "Thinking lithium has CYP450 interactions or protein binding—**NO!** It's pure renal sodium handling!"
+  }
+]

@@ -1,0 +1,181 @@
+[
+  {
+    "id": "q-gi-sbp",
+    "packId": "gi-endo-msk-derm",
+    "title": "Spontaneous Bacterial Peritonitis (SBP)",
+    "system": "GI",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 56-year-old man with decompensated alcohol-associated cirrhosis and tense ascites presents with low-grade fever (38.2°C), mild diffuse abdominal discomfort, and slight confusion. Blood pressure is 102/64 mm Hg and pulse is 104/min. Diagnostic paracentesis yields slightly cloudy yellow fluid showing 480 WBC/mm³ (88% neutrophils, absolute PMN 422/mm³), protein 0.9 g/dL, and serum-ascites albumin gradient (SAAG) 1.7 g/dL. Serum creatinine is 1.5 mg/dL (baseline 1.0) and total bilirubin is 4.6 mg/dL.",
+    "labs": null,
+    "leadIn": "Which of the following is the MOST appropriate immediate treatment?",
+    "choices": [
+      { "k": "A", "text": "Intravenous ceftriaxone (or cefotaxime) plus intravenous albumin", "why": "Correct. Ascitic fluid **PMN ≥ 250/mm³** (here 422/mm³) confirms **spontaneous bacterial peritonitis (SBP)**—even before culture results! Treat immediately with a **3rd-generation cephalosporin** (ceftriaxone/cefotaxime covering *E. coli/Klebsiella*) **PLUS IV albumin** (days 1 & 3), which significantly cuts **hepatorenal syndrome (HRS)** and mortality!" },
+      { "k": "B", "text": "Wait for ascitic fluid culture results before starting antibiotics", "why": "Wrong (dangerous!). Cultures are negative in ~40% of true SBP; **PMN ≥ 250/mm³ alone** is diagnostic and mandates immediate empiric antibiotics!" },
+      { "k": "C", "text": "Emergent exploratory laparotomy", "why": "Wrong. SBP is **non-surgical** primary monomicrobial translocation. Surgery is reserved for **secondary bacterial peritonitis** (e.g., perforated ulcer: polymicrobial culture, very high protein > 1 g/dL, glucose < 50, LDH > serum ULN, free air)." },
+      { "k": "D", "text": "Intravenous vancomycin plus metronidazole only", "why": "Wrong. Misses the predominant gram-negative enteric culprits (*E. coli, Klebsiella*) causing SBP." },
+      { "k": "E", "text": "High-dose oral spironolactone monotherapy", "why": "Wrong. Diuretics manage uncomplicated portal hypertension ascites, NOT infected peritonitis." }
+    ],
+    "correct": "A",
+    "objective": "SBP (**ascitic PMN ≥ 250/mm³**) requires immediate **IV 3rd-gen cephalosporin (ceftriaxone/cefotaxime) + IV albumin** (prevents HRS; no need to wait for culture!). Secondary prophylaxis: **oral ciprofloxacin/TMP-SMX**.",
+    "chain": {
+      "clues": "Cirrhosis + fever/confusion + ascitic PMN 422 (≥ 250), SAAG 1.7",
+      "step1": "Bacterial translocation (E. coli/Klebsiella) across edematous gut wall",
+      "dx": "Spontaneous bacterial peritonitis (SBP)",
+      "step2": "IV ceftriaxone + IV albumin (days 1 & 3) → lifelong ppx"
+    },
+    "step1": "Low ascitic protein (< 1.5 g/dL) reflects poor opsonization/complement in portal-hypertension ascites (SAAG ≥ 1.1). *E. coli*, *Klebsiella*, and *S. pneumoniae* translocate directly from the gut lumen without visceral perforation.",
+    "step2": "Perform diagnostic paracentesis in **every hospitalized cirrhotic with ascites** (even without overt pain/fever!). Give **IV albumin** (1.5 g/kg day 1, 1.0 g/kg day 3) especially if Cr > 1.0, BUN > 30, or Tbili > 4.0 to prevent HRS. Follow recovery with **lifelong secondary prophylaxis** (PO ciprofloxacin/TMP-SMX).",
+    "trap": "Forgetting **IV albumin** alongside ceftriaxone when Cr/bilirubin are elevated—albumin is a huge USMLE survival bonus!"
+  },
+  {
+    "id": "q-gi-hemochrom",
+    "packId": "gi-endo-msk-derm",
+    "title": "Hereditary Hemochromatosis & HFE",
+    "system": "GI",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "Moderate",
+    "stem": "A 52-year-old man of Northern European descent presents with progressive fatigue, decreased libido, and aching pain in the second and third metacarpophalangeal joints of both hands. Physical exam reveals generalized slate-gray/bronze skin hyperpigmentation and mild hepatomegaly. Labs show fasting glucose 184 mg/dL, AST 94 U/L, ALT 112 U/L, ferritin 1,680 ng/mL (ref 30–300), and transferrin saturation 84% (ref 20–50%).",
+    "labs": null,
+    "leadIn": "Which genetic defect and first-line treatment best match this patient's diagnosis?",
+    "choices": [
+      { "k": "A", "text": "HFE gene mutation (C282Y, chr 6); serial therapeutic phlebotomy", "why": "Correct. Classic 'bronze diabetes' + **2nd/3rd MCP arthropathy** + hypogonadism + **↑↑ ferritin & transferrin saturation > 45% (84%)** diagnoses **hereditary hemochromatosis** (autosomal recessive **HFE C282Y** on **chromosome 6**). **Serial therapeutic phlebotomy** removes excess iron (deferoxamine only if anemic/cannot phlebotomize!)." },
+      { "k": "B", "text": "ATP7B mutation (chr 13); D-penicillamine or trientine", "why": "Wrong. Describes **Wilson disease** (copper accumulation: Kayser-Fleischer rings, low ceruloplasmin, neuropsychiatric movement disorder, young patients)." },
+      { "k": "C", "text": "SERPINA1 mutation (chr 14); alpha-1 antitrypsin augmentation", "why": "Wrong. Describes **α1-antitrypsin deficiency** (panacinar emphysema + PAS+ diastase-resistant hepatocyte globules)." },
+      { "k": "D", "text": "HFE gene mutation; oral iron chelator deferasirox first-line", "why": "Wrong. Reserve iron chelators (**deferoxamine/deferasirox**) for **secondary hemochromatosis** (e.g., β-thalassemia major with chronic transfusions) or anemic patients who cannot tolerate phlebotomy." },
+      { "k": "E", "text": "JAK2 V617F mutation; hydroxyurea", "why": "Wrong. Polycythemia vera causes high Hct/aquagenic pruritus/low EPO—not bronze diabetes with ferritin 1,680 and TSAT 84%." }
+    ],
+    "correct": "A",
+    "objective": "Hereditary hemochromatosis (**AR HFE C282Y on chr 6**; ↓ **hepcidin** → unregulated duodenal iron absorption): classic triad = **cirrhosis, bronze skin, diabetes** (+ 2nd/3rd MCP arthritis, dilated/restrictive cardiomyopathy, hypogonadism). First-line tx: **therapeutic phlebotomy**.",
+    "chain": {
+      "clues": "Bronze skin + DM + 2nd/3rd MCP pain + ferritin 1,680 / TSAT 84%",
+      "step1": "HFE C282Y → ↓ hepcidin → ↑ ferroportin → parenchymal Fe3+ (Prussian blue)",
+      "dx": "Hereditary hemochromatosis",
+      "step2": "Serial phlebotomy + screen 1st-degree relatives + HCC US"
+    },
+    "step1": "Normally **hepcidin** degrades **ferroportin** on enterocytes/macrophages to block iron absorption. Mutated **HFE (C282Y, chr 6)** drops hepcidin → unchecked iron absorption → toxic free radicals (Fenton reaction) damaging liver (micronodular cirrhosis → **↑ HCC risk!**), pancreas, heart, skin, pituitary, and joints. **Prussian blue** stains iron bright blue.",
+    "step2": "Initial screening labs: **ferritin + transferrin saturation (> 45%)**, then confirm with **HFE genetic testing** (skip routine liver biopsy unless assessing fibrosis!). **Phlebotomy** targets ferritin < 50–100 ng/mL; screen **first-degree relatives** and monitor **cirrhotic patients with q6mo ultrasound for HCC**.",
+    "trap": "Choosing **deferoxamine** (iron chelator) first-line instead of **phlebotomy**—phlebotomy is cheaper, safer, and the gold standard for hereditary hemochromatosis!"
+  },
+  {
+    "id": "q-endo-cah",
+    "packId": "gi-endo-msk-derm",
+    "title": "21-Hydroxylase Deficiency (Classic CAH)",
+    "system": "Endocrinology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 10-day-old newborn is brought to the emergency department lethargic with poor feeding and recurrent vomiting. Birth examination had noted clitoromegaly and partially fused labioscrotal folds; karyotype sent at birth confirms 46,XX. Blood pressure is 56/32 mm Hg and pulse is 182/min. Labs reveal sodium 121 mEq/L, potassium 6.5 mEq/L, glucose 44 mg/dL, and markedly elevated 17-hydroxyprogesterone.",
+    "labs": [
+      { "name": "Sodium (Na+)", "val": "121 mEq/L", "ref": "136–145 mEq/L", "flag": "L" },
+      { "name": "Potassium (K+)", "val": "6.5 mEq/L", "ref": "3.5–5.0 mEq/L", "flag": "H" },
+      { "name": "Glucose", "val": "44 mg/dL", "ref": "70–100 mg/dL", "flag": "L" },
+      { "name": "17-OH Progesterone", "val": "Markedly ↑", "ref": "Low", "flag": "H" }
+    ],
+    "leadIn": "Deficiency of which adrenal enzyme causes this life-threatening presentation?",
+    "choices": [
+      { "k": "A", "text": "21-hydroxylase", "why": "Correct. Accounts for > 90% of **congenital adrenal hyperplasia (CAH)**. Blocks both **aldosterone** (→ salt-wasting crisis: ↓ Na+, ↑ K+, hypotension) and **cortisol** (→ hypoglycemia, ↑ ACTH → adrenal hyperplasia), shunting precursors into **androgens** (→ **virilized genitalia in 46,XX!**) and piling up **17-hydroxyprogesterone**." },
+      { "k": "B", "text": "11β-hydroxylase", "why": "Wrong. Still causes virilization in 46,XX and low cortisol, **BUT** accumulates **11-deoxycorticosterone (DOC)**, a potent mineralocorticoid—producing **HYPERTENSION and HYPOKALEMIA** (NOT hypotension + hyperkalemia!)." },
+      { "k": "C", "text": "17α-hydroxylase", "why": "Wrong. Blocks cortisol AND sex steroids, diverting everything into mineralocorticoids → **HTN, ↓ K+**, and **undervirilized 46,XY** (looks female) / delayed puberty in 46,XX." },
+      { "k": "D", "text": "Aromatase", "why": "Wrong. Maternal virilization during pregnancy and ambiguous 46,XX genitalia without adrenal salt-wasting crisis." },
+      { "k": "E", "text": "5α-reductase", "why": "Wrong. Affects DHT production in **46,XY** infants (ambiguous genitalia at birth, virilizes at puberty) with normal electrolytes and cortisol." }
+    ],
+    "correct": "A",
+    "objective": "**21-hydroxylase deficiency** (↑↑ **17-hydroxyprogesterone**): ↓ cortisol + ↓ aldosterone (**↓ Na+, ↑ K+, hypotension, hypoglycemia**) + ↑ androgens (**46,XX virilization**). Treat crisis with **IV normal saline + dextrose + hydrocortisone** (maintenance: hydrocortisone + fludrocortisone).",
+    "chain": {
+      "clues": "10-day-old 46,XX virilized + ↓ Na+, ↑ K+, ↓ BP, ↑ 17-OHP",
+      "step1": "CYP21A2 block → ↓ aldo/cortisol, ↑ ACTH → androgen shunt",
+      "dx": "Salt-wasting CAH (21-hydroxylase deficiency)",
+      "step2": "IV NS + dextrose + hydrocortisone (+ fludrocortisone chronic)"
+    },
+    "step1": "Use the classic **CAH 1-letter rule**: **11β** and **17α** start with **1** → **1** = **↑ BP** (via DOC mineralocorticoid excess)! **21-hydroxylase** causes **↓ BP / ↓ Na+ / ↑ K+** (no aldosterone!). Both **21** and **11β** keep **↑ androgens** (virilize 46,XX); **17α** drops sex hormones.",
+    "step2": "Acute adrenal crisis in neonates requires immediate **IV 0.9% NaCl bolus + IV dextrose + IV hydrocortisone**. Long-term maintenance uses **glucocorticoids** (to suppress ACTH/androgen excess) + **fludrocortisone** (mineralocorticoid replacement) + salt supplementation in infancy.",
+    "trap": "Mixing up **21-hydroxylase** (**↓ BP, ↑ K+**) with **11β-hydroxylase** (**↑ BP, ↓ K+**)—check BP and K+ first!"
+  },
+  {
+    "id": "q-endo-hypercalc",
+    "packId": "gi-endo-msk-derm",
+    "title": "Primary Hyperparathyroidism vs FHH",
+    "system": "Endocrinology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "Moderate",
+    "stem": "A 56-year-old woman presents with recurrent calcium oxalate kidney stones, fatigue, mild constipation, and diffuse bone aches. Labs show corrected serum calcium 11.4 mg/dL (ref 8.4–10.2), serum phosphate 2.1 mg/dL (ref 3.0–4.5), intact PTH 104 pg/mL (ref 10–65), and normal creatinine. A 24-hour urine calcium excretion is elevated at 340 mg/24 h (fractional excretion of calcium > 2%).",
+    "labs": null,
+    "leadIn": "Which of the following is the MOST common underlying etiology and definitive treatment?",
+    "choices": [
+      { "k": "A", "text": "Solitary benign parathyroid adenoma; surgical parathyroidectomy", "why": "Correct. **↑ Ca2+, ↓ PO4, inappropriately ↑ PTH, and ↑ urine Ca2+ (> 200 mg/24 h; FECa > 1%)** confirms **primary hyperparathyroidism** (~85% caused by a **solitary benign chief-cell adenoma**). Because she has symptomatic **nephrolithiasis** (also Ca2+ > 1 mg/dL above ULN!), **surgical parathyroidectomy** is definitively indicated!" },
+      { "k": "B", "text": "Familial hypocalciuric hypercalcemia (CaSR mutation); observation only", "why": "Wrong. FHH causes mild asymptomatic hypercalcemia with normal/slightly ↑ PTH, **BUT** has **LOW 24-hour urine Ca2+ (< 100 mg/24 h; FECa < 1%)**! Here urine Ca2+ is **340 mg/24 h** (> 2% FECa), cleanly ruling out FHH." },
+      { "k": "C", "text": "PTHrP-secreting squamous cell lung carcinoma; chemotherapy", "why": "Wrong. Humoral hypercalcemia of malignancy suppresses **intact PTH** (< 10 pg/mL) while raising PTHrP." },
+      { "k": "D", "text": "Sarcoidosis (macrophage 1α-hydroxylase); prednisone", "why": "Wrong. Granulomatous excess 1,25-(OH)2-D3 elevates Ca2+ **and PO4**, while **suppressing PTH**." },
+      { "k": "E", "text": "Parathyroid carcinoma; radiation therapy", "why": "Wrong. Accounts for < 1% of primary hyperparathyroidism (usually extreme Ca2+ > 14 mg/dL and palpable neck mass)." }
+    ],
+    "correct": "A",
+    "objective": "Primary hyperparathyroidism (**↑ Ca2+, ↓ PO4, ↑ PTH, ↑ urine Ca2+ / FECa > 2%**) is usually a **solitary parathyroid adenoma**; perform **parathyroidectomy** if symptomatic (stones, fractures) OR Ca2+ > 1 mg/dL above ULN, age < 50, osteoporosis, or eGFR < 60.",
+    "chain": {
+      "clues": "Stones, Ca 11.4, ↓ PO4 (2.1), ↑ PTH (104), urine Ca 340",
+      "step1": "PTH ↑ bone resorption (RANKL), ↑ renal Ca2+ reabs, ↓ PO4 reabs, ↑ 1α-OHase",
+      "dx": "Primary hyperparathyroidism (solitary adenoma)",
+      "step2": "Parathyroidectomy (rules out FHH via high urine Ca2+!)"
+    },
+    "step1": "PTH acts on osteoblasts to release **RANKL** (activating osteoclasts—do NOT pick direct osteoclast PTH receptors!), increases renal **Ca2+ reabsorption** (DCT) and **PO4 wasting** (PCT → ↓ PO4), and stimulates **1α-hydroxylase** (PCT → ↑ calcitriol → ↑ gut Ca2+/PO4 absorption). Always order **24-hr urine Ca2+ / FECa** to exclude **FHH** (inactivating CaSR defect, AD, benign, **DO NOT operate!**).",
+    "step2": "Surgical indications for primary hyperparathyroidism: **symptomatic** (stones/fragility fractures), OR asymptomatic with **(1) Ca2+ > 1 mg/dL above ULN, (2) age < 50, (3) T-score ≤ −2.5 (osteoporosis), (4) CrCl < 60, or (5) 24-h urine Ca2+ > 400 mg**. Note: localize pre-op with sestamibi scan or neck US only *after* confirming the biochemical diagnosis!",
+    "trap": "Always check **urine Ca2+ (FECa)** before recommending surgery—missing **FHH** (FECa < 1%) leads to an unnecessary, ineffective parathyroidectomy!"
+  },
+  {
+    "id": "q-msk-gout",
+    "packId": "gi-endo-msk-derm",
+    "title": "Acute Gout Flare & Allopurinol Trap",
+    "system": "Pharmacology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 58-year-old man with hypertension (on hydrochlorothiazide) awakens with excruciating pain, swelling, and erythema of his right first metatarsophalangeal joint. Temperature is 37.8°C. Arthrocentesis reveals 38,000 WBC/mm³ (82% neutrophils), negative Gram stain, and intracellular needle-shaped crystals that appear yellow when aligned parallel to the slow axis of polarized light (negatively birefringent). He has never been prescribed urate-lowering therapy.",
+    "labs": null,
+    "leadIn": "Which of the following is the MOST appropriate immediate pharmacotherapy?",
+    "choices": [
+      { "k": "A", "text": "Oral indomethacin (or colchicine / corticosteroid) — do NOT start allopurinol now", "why": "Correct. Needle-shaped, **negatively birefringent** (yellow parallel) crystals confirm **acute gout** (monosodium urate). Treat acute inflammation with **NSAIDs (indomethacin/naproxen), colchicine, or steroids**. **Do NOT initiate urate-lowering therapy (allopurinol) during an acute flare**—sudden shifts in serum uric acid destabilize crystals and prolong the flare!" },
+      { "k": "B", "text": "Start oral allopurinol 300 mg daily immediately", "why": "Wrong (classic Step 2 trap!). Allopurinol is **chronic prophylaxis** (indicated for ≥ 2 flares/year, tophi, CKD, or urate stones). Wait ~2 weeks after the acute flare resolves before starting (with colchicine/NSAID flare prophylaxis)!" },
+      { "k": "C", "text": "Discontinue his long-term allopurinol if he were already taking it", "why": "Wrong. While you don't *start* allopurinol during an acute flare, if a patient is **already established** on allopurinol, **continue it**—stopping also causes rapid uric acid shifts that worsen flares." },
+      { "k": "D", "text": "Oral probenecid monotherapy during the acute attack", "why": "Wrong. Probenecid is a uricosuric agent used only for chronic maintenance (avoid if nephrolithiasis/CKD), NOT acute inflammation." },
+      { "k": "E", "text": "Oral low-dose aspirin (81 mg) for analgesia", "why": "Wrong. Low-dose aspirin actually **impairs renal uric acid excretion**, worsening hyperuricemia!" }
+    ],
+    "correct": "A",
+    "objective": "Acute gout (**needle-shaped, negatively birefringent MSU crystals; yellow when parallel**): treat with **NSAIDs, colchicine, or steroids**. **Never START (or STOP!) allopurinol during an acute attack**; also remember **thiazides** and low-dose aspirin precipitate gout.",
+    "chain": {
+      "clues": "1st MTP podagra, HCTZ, needle negatively birefringent crystals",
+      "step1": "MSU crystals activate NLRP3 inflammasome → IL-1β neutrophil influx",
+      "dx": "Acute gouty arthritis",
+      "step2": "Indomethacin/colchicine/steroids (defer starting allopurinol!)"
+    },
+    "step1": "Compare crystals: **Gout (MSU)** = **needle-shaped, NEGATIVELY birefringent (YELLOW when parallel)** vs **Pseudogout (CPPD)** = **rhomboid, POSITIVELY birefringent (BLUE when parallel)**. MSU activates macrophages via **NLRP3 inflammasome → IL-1β**. Colchicine binds **tubulin**, halting microtubule polymerization and neutrophil migration.",
+    "step2": "Always tap the joint to **exclude septic arthritis** (note: gout and septic arthritis can coexist!). Treat acute flare with NSAIDs (avoid in CKD/PUD), colchicine (GI toxicity/avoid strong CYP3A4 inhibitors), or **intra-articular/oral steroids** (safest in CKD!). Chronic prophylaxis = **allopurinol** (xanthine oxidase inhibitor; **screen HLA-B*5801** in certain East Asian/African ancestry groups to prevent SJS!).",
+    "trap": "Always check the crystal color mnemonic: **Y**ellow **P**arallel = **Y**o, that's **P**odagra (**N**egative = **G**out); **B**lue **P**arallel = **P**seudogout!"
+  },
+  {
+    "id": "q-derm-sjs",
+    "packId": "gi-endo-msk-derm",
+    "title": "Stevens-Johnson Syndrome / TEN",
+    "system": "Pharmacology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 42-year-old woman started oral lamotrigine 12 days ago for bipolar depression. She presents with 2 days of fever (39.1°C), severe painful swallowing, crusted hemorrhagic erosions on her lips and oral mucosa, bilateral purulent conjunctivitis, and painful dusky red coalescing macules across her chest and back (covering ~20% of total body surface area). Gentle lateral pressure on an erythematous plaque causes the epidermis to shear off cleanly.",
+    "labs": null,
+    "leadIn": "Which of the following is the MOST critical immediate management step?",
+    "choices": [
+      { "k": "A", "text": "Immediately discontinue lamotrigine and transfer to a burn unit for supportive fluid and wound care", "why": "Correct. Fever + **≥ 2 painful mucosal erosions** + dusky coalescing lesions + **positive Nikolsky sign** = **SJS/TEN overlap** (10–30% BSA; < 10% = SJS, > 30% = TEN). **Immediate cessation of the offending drug + burn-unit supportive care** (fluids, electrolytes, wound dressings, eye consult, pain/infection prevention) is life-saving!" },
+      { "k": "B", "text": "Administer oral amoxicillin for presumed impetigo", "why": "Wrong. Unnecessary antibiotics do not treat SJS/TEN (often *cause* it, e.g., TMP-SMX/β-lactams!). Monitor for true secondary sepsis instead." },
+      { "k": "C", "text": "Continue lamotrigine at half the dose and add oral diphenhydramine", "why": "Wrong (fatal!). Antihistamines only treat simple IgE urticaria; continuing lamotrigine drives full-thickness epidermal necrosis and lethal sepsis." },
+      { "k": "D", "text": "Perform prophylactic punch biopsy and wait 5 days before stopping lamotrigine", "why": "Wrong. Never delay stopping the suspected drug in SJS/TEN!" },
+      { "k": "E", "text": "Start oral acyclovir for disseminated varicella", "why": "Wrong. Chickenpox/shingles presents with asynchronous vesicles on an erythematous base ('dew drops on a rose petal') without diffuse full-thickness Nikolsky shearing after starting lamotrigine." }
+    ],
+    "correct": "A",
+    "objective": "SJS/TEN (**mucosal erosions + painful dusky skin + Nikolsky sign**; < 10% SJS, 10–30% overlap, > 30% TEN): **stop culprit drug immediately + burn-unit supportive care**. Common culprits: **lamotrigine, TMP-SMX, allopurinol, phenytoin/carbamazepine, NSAIDs**.",
+    "chain": {
+      "clues": "Lamotrigine 12 days ago + mucosa erosions + Nikolsky (+) + 20% BSA",
+      "step1": "Type IV HS: CD8+ cytotoxic T cells (granulysin/FasL) → keratinocyte apoptosis",
+      "dx": "SJS / TEN overlap syndrome",
+      "step2": "STOP culprit immediately + burn-unit fluids/wound/eye care"
+    },
+    "step1": "SJS/TEN is a **Type IV cytotoxic (CD8+ T cell)** hypersensitivity reaction mediated by **granulysin, perforin/granzyme B, and Fas-FasL**, triggering full-thickness **keratinocyte apoptosis**. Note classic HLA links: **HLA-B*1502** (carbamazepine) and **HLA-B*5801** (allopurinol). Compare **Staphylococcal Scalded Skin Syndrome (SSSS)**: **NO mucosal involvement**, superficial cleavage (granular layer via exfoliative toxin), infants/kids.",
+    "step2": "Calculate **BSA** (**< 10% SJS, 10–30% overlap, > 30% TEN**) and use **SCORTEN** for mortality risk. Top priorities: **(1) Stop the culprit**, **(2) Burn ICU fluid/electrolyte/temperature care**, **(3) Non-adherent dressings + ophthalmology consult** (prevents permanent symblepharon/blindness!). Document a lifelong severe allergy!",
+    "trap": "Confusing **SJS/TEN** (mucosal erosions, full-thickness necrosis, drugs) with **SSSS** (spares mucosa, *S. aureus* exfoliative toxin in children) or **erythema multiforme** (classic target lesions, HSV trigger, self-limited)."
+  }
+]

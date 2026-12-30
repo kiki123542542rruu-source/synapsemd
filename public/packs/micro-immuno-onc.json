@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q-micro-tb-inh",
+    "packId": "micro-immuno-onc",
+    "title": "Isoniazid Neuropathy & Pyridoxine",
+    "system": "Infectious Disease",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 46-year-old man started on standard 4-drug therapy (rifampin, isoniazid, pyrazinamide, ethambutol) 6 weeks ago for cavitary pulmonary tuberculosis presents with progressive tingling, numbness, and burning pain in both feet and hands. He reports adherence to therapy and has a history of heavy alcohol use. Physical examination shows decreased vibration and pinprick sensation in a stocking-glove distribution and diminished ankle reflexes. Serum hemoglobin is 11.4 g/dL with basophilic stippling and microcytic hypochromic indices.",
+    "labs": null,
+    "leadIn": "Deficiency of which vitamin explains both his peripheral neuropathy and anemia, and what enzymatic step in Mycobacterium tuberculosis is targeted by the responsible drug?",
+    "choices": [
+      { "k": "A", "text": "Vitamin B6 (pyridoxine); inhibition of mycolic acid synthesis via KatG activation", "why": "Correct. **Isoniazid (INH)** binds and depletes **pyridoxine (vitamin B6)**, causing stocking-glove peripheral neuropathy and sideroblastic anemia (impaired ALA synthase). INH is a prodrug activated by mycobacterial catalase-peroxidase (**KatG**) to inhibit **mycolic acid** cell wall synthesis." },
+      { "k": "B", "text": "Vitamin B12 (cobalamin); inhibition of DNA-dependent RNA polymerase", "why": "Wrong. Rifampin inhibits bacterial RNA polymerase (orange body fluids, potent CYP450 inducer). B12 deficiency causes macrocytic anemia and subacute combined degeneration (dorsal columns + lateral corticospinal tracts)." },
+      { "k": "C", "text": "Vitamin B3 (niacin); inhibition of arabinosyl transferase", "why": "Wrong. Ethambutol inhibits arabinosyl transferase (causes **red-green color blindness / optic neuritis**). Niacin deficiency produces pellagra (dermatitis, diarrhea, dementia)." },
+      { "k": "D", "text": "Vitamin B1 (thiamine); disruption of mycobacterial cell membranes in acidic pH", "why": "Wrong. Pyrazinamide works best in acidic macrophage phagolysosomes and causes hyperuricemia/hepatotoxicity. Thiamine deficiency causes Wernicke encephalopathy and wet/dry beriberi." },
+      { "k": "E", "text": "Folate (vitamin B9); inhibition of 30S ribosomal subunit", "why": "Wrong. Streptomycin targets the 30S subunit (second-line TB agent; ototoxicity/nephrotoxicity). Folate deficiency causes megaloblastic macrocytic anemia without neuropathy." }
+    ],
+    "correct": "A",
+    "objective": "Always co-prescribe **pyridoxine (vitamin B6)** with isoniazid (INH) to prevent peripheral neuropathy and sideroblastic anemia; INH requires activation by **KatG** to block mycolic acid synthesis.",
+    "chain": {
+      "clues": "RIPE therapy + stocking-glove neuropathy + microcytic anemia",
+      "step1": "INH (KatG-activated) blocks mycolic acids; depletes B6 (ALA synthase)",
+      "dx": "Isoniazid-induced pyridoxine (B6) deficiency",
+      "step2": "Co-administer vitamin B6 (especially alcohol use, DM, HIV, pregnancy)"
+    },
+    "step1": "INH is a prodrug activated by mycobacterial catalase-peroxidase (**KatG**); *katG* mutations drive INH resistance. In humans, INH forms hydrazones with pyridoxal phosphate (active B6) and enhances renal excretion. Because hepatic **NAT2** acetylates INH, slow acetylators (autosomal recessive) face higher toxicity risk.",
+    "step2": "Memorize the RIPE toxicity pairs: **R**ifampin (orange fluids, CYP inducer), **I**soniazid (hepatotoxicity, B6 neuropathy, drug-induced lupus), **P**yrazinamide (hyperuricemia/gout, hepatotoxicity), **E**thambutol (optic neuritis/red-green vision). Give prophylactic B6 with INH in high-risk patients (malnutrition, alcohol use, diabetes, HIV, pregnancy, CKD).",
+    "trap": "Attributing microcytic anemia with neuropathy on RIPE to iron or B12 deficiency—check for **B6-dependent ALA synthase** depletion and ringed sideroblasts."
+  },
+  {
+    "id": "q-micro-cdiff",
+    "packId": "micro-immuno-onc",
+    "title": "Clostridioides difficile First-Line Therapy",
+    "system": "Infectious Disease",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 68-year-old woman hospitalized 6 days ago for odontogenic abscess treated with intravenous clindamycin develops 8 episodes of foul-smelling watery diarrhea daily and crampy lower abdominal pain. Temperature is 38.4°C, blood pressure is 112/68 mm Hg, and pulse is 102/min. Labs reveal WBC 16,400/mm³ and creatinine 1.1 mg/dL. Stool nucleic acid amplification test is positive for Clostridioides difficile toxin B gene.",
+    "labs": null,
+    "leadIn": "In addition to discontinuing clindamycin and initiating contact isolation, which of the following is the most appropriate antibiotic regimen?",
+    "choices": [
+      { "k": "A", "text": "Oral vancomycin (or oral fidaxomicin)", "why": "Correct. First-line therapy for initial nonsevere OR severe *C. difficile* infection (IDSA/SHEA guidelines) is **oral fidaxomicin or oral vancomycin** for 10 days. Oral vancomycin is minimally absorbed from the gut, reaching high concentrations directly inside the colonic lumen where *C. difficile* acts." },
+      { "k": "B", "text": "Intravenous vancomycin monotherapy", "why": "Wrong (classic pharmacology trap!). Intravenous vancomycin is **NOT excreted into the colonic lumen** in therapeutic amounts, making it ineffective for *C. difficile* colitis. Vancomycin must be given **PO** (or via enema if ileus)." },
+      { "k": "C", "text": "Oral metronidazole monotherapy", "why": "Wrong. Metronidazole is NO longer first-line for adults—use it only if oral vancomycin and fidaxomicin are both unavailable for nonsevere initial episodes." },
+      { "k": "D", "text": "Oral loperamide to slow stool frequency", "why": "Wrong (dangerous!). Antimotility agents trap toxins A and B inside the colon, precipitating **toxic megacolon** and perforation." },
+      { "k": "E", "text": "Oral ciprofloxacin", "why": "Wrong. Fluoroquinolones lack *C. difficile* activity and actually increase the risk of selecting hypervirulent strains (NAP1/BI/027)." }
+    ],
+    "correct": "A",
+    "objective": "Treat initial *C. difficile* infection with **oral fidaxomicin or oral vancomycin** (never IV vancomycin alone!), stop the offending antibiotic, and use **soap-and-water handwashing** (alcohol gel does NOT kill spores).",
+    "chain": {
+      "clues": "Post-clindamycin watery diarrhea, WBC 16.4k, toxin B (+)",
+      "step1": "Toxins A/B glucosylate Rho GTPases → actin disruption & pseudomembranes",
+      "dx": "Severe C. difficile colitis (WBC ≥ 15k)",
+      "step2": "PO fidaxomicin/vancomycin + soap & water contact precautions"
+    },
+    "step1": "*C. difficile* is an obligate anaerobic, spore-forming, gram-positive rod. **Toxin A** (enterotoxin) and **Toxin B** (cytotoxin) inactivate Rho-family GTPases, disrupting the enterocyte cytoskeleton, inducing apoptosis, and creating yellow-white **pseudomembranes** (necrotic debris + fibrin + neutrophils).",
+    "step2": "Severity cutoff: **WBC ≥ 15,000/mm³ OR Cr > 1.5 mg/dL** = severe. First-line = **PO fidaxomicin or PO vancomycin**. Fulminant disease (hypotension, shock, ileus, megacolon) = **PO/NG vancomycin + IV metronidazole** (± rectal vancomycin if ileus). Use **soap and water**—alcohol rubs fail against spores.",
+    "trap": "Choosing **IV vancomycin** for *C. difficile* (zero colonic luminal delivery!) or giving loperamide (causes toxic megacolon)."
+  },
+  {
+    "id": "q-micro-lyme",
+    "packId": "micro-immuno-onc",
+    "title": "Early Disseminated Lyme Carditis",
+    "system": "Infectious Disease",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 29-year-old man who camped in Connecticut 3 weeks ago presents with 2 days of lightheadedness, palpitations, and near-syncope. He recalls a painless expanding red rash with central clearing on his thigh 2 weeks ago that faded without treatment. Blood pressure is 110/68 mm Hg and pulse is 38/min. ECG demonstrates complete (third-degree) atrioventricular block with narrow QRS escape beats.",
+    "labs": null,
+    "leadIn": "In addition to continuous cardiac telemetry and temporary pacing readiness, which of the following is the most appropriate antibiotic therapy?",
+    "choices": [
+      { "k": "A", "text": "Intravenous ceftriaxone", "why": "Correct. This patient has **early disseminated Lyme disease with high-grade AV block (Lyme carditis)**. While early localized erythema migrans (and isolated Bell palsy) is treated with **oral doxycycline**, severe manifestations (**carditis with 2nd/3rd-degree AV block or PR ≥ 300 ms, meningitis, encephalitis**) require **IV ceftriaxone**." },
+      { "k": "B", "text": "Oral doxycycline monotherapy", "why": "Wrong. Oral doxycycline is first-line for **early localized** Lyme (erythema migrans) and isolated cranial nerve VII palsy—NOT complete heart block requiring inpatient telemetry and IV therapy." },
+      { "k": "C", "text": "Permanent dual-chamber pacemaker implantation immediately", "why": "Wrong (classic Step 2 trap!). Lyme carditis AV block is almost always **transient and fully reversible** within days to weeks of IV ceftriaxone! Use temporary pacing only if unstable—do NOT place a permanent pacemaker." },
+      { "k": "D", "text": "Oral azithromycin monotherapy", "why": "Wrong. Azithromycin is reserved as a third-line option in mild Lyme disease when doxycycline, amoxicillin, and cefuroxime are contraindicated—inadequate for severe carditis." },
+      { "k": "E", "text": "Intravenous acyclovir", "why": "Wrong. Covers HSV/VZV encephalitis, not spirochetal *Borrelia burgdorferi* infection." }
+    ],
+    "correct": "A",
+    "objective": "Lyme carditis (high-grade AV block or PR ≥ 300 ms after *Ixodes* tick exposure/erythema migrans) is treated with **IV ceftriaxone** + telemetry (avoid permanent pacemaker; AV block resolves with antibiotics).",
+    "chain": {
+      "clues": "NE camping + erythema migrans → 3rd-degree AV block (HR 38)",
+      "step1": "Borrelia burgdorferi spirochete; Ixodes scapularis tick",
+      "dx": "Early disseminated Lyme carditis",
+      "step2": "IV ceftriaxone + telemetry (transient block; no perm pacer)"
+    },
+    "step1": "*Borrelia burgdorferi* is a large microaerophilic spirochete transmitted by the *Ixodes scapularis* deer tick (which also transmits *Babesia* and *Anaplasma*—watch for coinfection!). Remember the 3 stages: (1) Early localized: erythema migrans; (2) Early disseminated: bilateral CN VII palsy, **AV block**, meningitis; (3) Late: migratory monoarticular knee arthritis.",
+    "step2": "Match route to stage: **Early localized / isolated Bell palsy** → PO doxycycline (amoxicillin in pregnancy/allergy). **Carditis (PR ≥ 300 ms, 2nd/3rd-degree block) or CNS meningitis** → **IV ceftriaxone**. Diagnosed clinically in erythema migrans (no serology needed!), or 2-tier ELISA → Western blot in later stages.",
+    "trap": "Placing a **permanent pacemaker** in a young patient with Lyme heart block—almost all resolve completely on IV ceftriaxone!"
+  },
+  {
+    "id": "q-immuno-cg",
+    "packId": "micro-immuno-onc",
+    "title": "Chronic Granulomatous Disease (CGD)",
+    "system": "Hematology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 4-year-old boy has a history of recurrent cervical lymphadenitis, hepatic abscesses caused by Staphylococcus aureus, and invasive pulmonary Aspergillus infection. Physical examination shows healing scars from prior incision-and-drainage procedures. Dihydrorhodamine (DHR) 123 flow cytometry demonstrates failure of neutrophil green fluorescence after stimulation. Serum immunoglobulins (IgG, IgA, IgM), T-cell counts, and CH50 complement levels are normal.",
+    "labs": null,
+    "leadIn": "Deficiency of which enzyme impairs this patient's intracellular killing of catalase-positive organisms?",
+    "choices": [
+      { "k": "A", "text": "NADPH oxidase", "why": "Correct. Recurrent **catalase-positive** infections (*S. aureus*, *Aspergillus*, *Serratia*, *Nocardia*, *Burkholderia*) + abnormal **DHR flow cytometry** diagnose **Chronic Granulomatous Disease (CGD)**, caused by defective **NADPH oxidase** (most commonly X-linked recessive *CYBB* mutation) preventing the phagocyte respiratory burst." },
+      { "k": "B", "text": "Myeloperoxidase (MPO)", "why": "Wrong. MPO deficiency converts H2O2 → HOCl (bleach). Patients are typically **asymptomatic** (or have mild *Candida* infections), and **DHR/NBT tests remain NORMAL** because superoxide/H2O2 is still made!" },
+      { "k": "C", "text": "Bruton tyrosine kinase (BTK)", "why": "Wrong. X-linked agammaglobulinemia causes **absent B cells and very low IgG/IgA/IgM** after ~6 months of age (recurrent sinopulmonary *encapsulated* bacteria, Giardia)." },
+      { "k": "D", "text": "CD40 ligand (CD154)", "why": "Wrong. Hyper-IgM syndrome presents with normal/elevated IgM, very low IgG/IgA/IgE, and opportunistic infections (PJP, Cryptosporidium)." },
+      { "k": "E", "text": "LYST gene (lysosomal trafficking regulator)", "why": "Wrong. Chédiak-Higashi syndrome features **partial albinism**, **giant granules in neutrophils**, neuropathy, and recurrent pyogenic infections." }
+    ],
+    "correct": "A",
+    "objective": "CGD = defective **NADPH oxidase** (abnormal DHR / NBT test) → recurrent **catalase-positive** infections (*S. aureus, Aspergillus, Serratia, Nocardia, Burkholderia*). Prophylaxis: **TMP-SMX + itraconazole + IFN-γ**.",
+    "chain": {
+      "clues": "Boy + S. aureus/Aspergillus abscesses + abnormal DHR",
+      "step1": "NADPH oxidase defect → no O2•− / H2O2 respiratory burst",
+      "dx": "Chronic granulomatous disease (CGD)",
+      "step2": "TMP-SMX + itraconazole prophylaxis ± IFN-γ / HSCT"
+    },
+    "step1": "Catalase-negative bacteria generate their own H2O2, which CGD neutrophils can still borrow for MPO-mediated killing. **Catalase-positive** organisms (*S. aureus, Aspergillus, Serratia, Nocardia, Burkholderia cepacia*) destroy their own H2O2—completely escaping killing when host **NADPH oxidase** is broken!",
+    "step2": "Diagnose with **DHR 123 flow cytometry** (preferred over legacy NBT test) showing no oxidative burst. Prevent infections with lifelong **TMP-SMX** (antibacterial), **itraconazole** (antifungal), and **IFN-γ** (enhances macrophage killing); curative option is hematopoietic stem cell transplant.",
+    "trap": "Confusing **CGD** (absent DHR burst, severe catalase+ infections) with **MPO deficiency** (normal DHR burst, usually asymptomatic!)."
+  },
+  {
+    "id": "q-onc-tls",
+    "packId": "micro-immuno-onc",
+    "title": "Tumor Lysis Syndrome Electrolyte Pattern",
+    "system": "Hematology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 17-year-old boy with newly diagnosed Burkitt lymphoma (t(8;14); diffuse 'starry-sky' appearance on lymph node biopsy) develops nausea, muscle cramps, and decreased urine output 36 hours after initiating induction chemotherapy. His serum potassium is 6.3 mEq/L, phosphate is 8.4 mg/dL, calcium is 6.8 mg/dL, uric acid is 14.2 mg/dL, and creatinine has risen from 0.8 to 2.4 mg/dL.",
+    "labs": [
+      { "name": "Potassium (K+)", "val": "6.3 mEq/L", "ref": "3.5–5.0 mEq/L", "flag": "H" },
+      { "name": "Phosphate (PO4)", "val": "8.4 mg/dL", "ref": "3.0–4.5 mg/dL", "flag": "H" },
+      { "name": "Calcium (total)", "val": "6.8 mg/dL", "ref": "8.4–10.2 mg/dL", "flag": "L" },
+      { "name": "Uric acid", "val": "14.2 mg/dL", "ref": "3.5–7.2 mg/dL", "flag": "H" },
+      { "name": "Creatinine", "val": "2.4 mg/dL", "ref": "0.6–1.2 mg/dL", "flag": "H" }
+    ],
+    "leadIn": "In addition to aggressive intravenous isotonic hydration, which agent most rapidly lowers this patient's already severely elevated serum uric acid level (assuming normal G6PD status)?",
+    "choices": [
+      { "k": "A", "text": "Rasburicase", "why": "Correct. This is acute **tumor lysis syndrome (TLS)** (classic tetrad: **↑ K+, ↑ PO4, ↑ uric acid, ↓ Ca2+**). Unlike allopurinol (which only prevents *new* uric acid formation), **rasburicase** (recombinant urate oxidase) enzymatically converts *existing* insoluble uric acid into water-soluble **allantoin**, dropping levels within hours!" },
+      { "k": "B", "text": "Allopurinol monotherapy", "why": "Wrong. Allopurinol inhibits xanthine oxidase to **prevent NEW** uric acid production—great for **prophylaxis** in low/intermediate risk patients, but far slower than rasburicase once uric acid is already 14.2 mg/dL with AKI." },
+      { "k": "C", "text": "Intravenous sodium bicarbonate for routine urinary alkalinization", "why": "Wrong. Alkalinization is no longer routinely recommended in TLS because raising urine pH **precipitates calcium phosphate crystals** in renal tubules, worsening AKI!" },
+      { "k": "D", "text": "Intravenous calcium gluconate for asymptomatic hypocalcemia", "why": "Wrong. In TLS with hyperphosphatemia (PO4 = 8.4), aggressive Ca2+ replacement precipitates **metastatic calcium phosphate** in kidneys/tissues—give IV calcium ONLY for symptomatic hypocalcemia (tetany/seizures) or hyperkalemic ECG changes!" },
+      { "k": "E", "text": "Probenecid", "why": "Wrong. Increases renal uric acid excretion (uricosuric), which precipitates more uric acid crystals inside renal tubules and worsens acute uric acid nephropathy." }
+    ],
+    "correct": "A",
+    "objective": "Tumor lysis syndrome = **↑ K+, ↑ PO4, ↑ uric acid, ↓ Ca2+** (rapid cell turnover, e.g., Burkitt lymphoma). Use IV fluids + **rasburicase** (breaks down existing uric acid → allantoin; **contraindicated in G6PD deficiency!**).",
+    "chain": {
+      "clues": "Burkitt chemo + ↑ K+, ↑ PO4, ↑ uric acid, ↓ Ca2+, AKI",
+      "step1": "Purines → uric acid; PO4 binds Ca2+ → tubular crystals",
+      "dx": "Acute tumor lysis syndrome (TLS)",
+      "step2": "Aggressive IV fluids + rasburicase (check G6PD!)"
+    },
+    "step1": "Burkitt lymphoma carries **t(8;14)**, fusing *c-myc* (chr 8) to Ig heavy chain (chr 14)—producing extreme mitotic turnover and sensitivity to chemo. Massive lysis releases intracellular K+, PO4 (chelates Ca2+ → ↓ Ca2+), and nucleic acids (metabolized to uric acid). Humans lack **urate oxidase**; **rasburicase** supplies it (generates H2O2 → triggers **hemolysis in G6PD deficiency!**).",
+    "step2": "Prevent TLS with aggressive IV fluids + **allopurinol** (low/mod risk) or **rasburicase** (high risk like Burkitt/high-blast ALL). In established TLS with AKI and uric acid 14.2, use **rasburicase** (after excluding G6PD deficiency) and hold calcium unless symptomatic/ECG changes.",
+    "trap": "Always screen for **G6PD deficiency** before rasburicase—its urate oxidase reaction produces H2O2, which triggers acute hemolytic anemia!"
+  },
+  {
+    "id": "q-heme-hit",
+    "packId": "micro-immuno-onc",
+    "title": "Heparin-Induced Thrombocytopenia (HIT)",
+    "system": "Hematology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 64-year-old man hospitalized for hip fracture repair has been receiving unfractionated heparin prophylaxis for 6 days. On hospital day 6, his platelet count drops from a baseline of 265,000/mm³ to 92,000/mm³. The next morning, he develops acute unilateral swelling and tenderness of his right calf; duplex ultrasound confirms a proximal deep vein thrombosis.",
+    "labs": null,
+    "leadIn": "Which of the following is the most appropriate immediate next step in management?",
+    "choices": [
+      { "k": "A", "text": "Discontinue ALL heparin products and initiate argatroban", "why": "Correct. A **> 50% platelet drop** occurring **5–10 days** after heparin exposure accompanied by **new thrombosis** is classic **HIT type 2** (paradoxically **prothrombotic**, NOT bleeding!). Immediately **STOP all heparin** (including flushes & LMWH) and start a **direct thrombin inhibitor** (argatroban or bivalirudin)!" },
+      { "k": "B", "text": "Switch unfractionated heparin to subcutaneous enoxaparin (LMWH)", "why": "Wrong (dangerous!). Anti-PF4/heparin antibodies cross-react strongly with **LMWH**—enoxaparin continues triggering platelet activation and life-threatening thrombosis." },
+      { "k": "C", "text": "Stop heparin and immediately start warfarin monotherapy", "why": "Wrong (major trap!). Acutely starting warfarin depletes **protein C** before clotting factors II/X, driving a transient hypercoagulable surge that causes **warfarin-induced skin necrosis** and venous limb gangrene! Wait until **platelets recover > 150,000/mm³** before bridging to warfarin." },
+      { "k": "D", "text": "Transfuse 2 units of apheresis platelets", "why": "Wrong. HIT rarely causes bleeding; platelet transfusion adds fuel to the prothrombotic storm." },
+      { "k": "E", "text": "Stop heparin and observe without anticoagulation until platelets normalize", "why": "Wrong. HIT carries a ~50% risk of catastrophic thrombosis (PE, limb ischemia, stroke) if left un-anticoagulated!" }
+    ],
+    "correct": "A",
+    "objective": "HIT type 2 (**> 50% platelet drop at days 5–10** + thrombosis; IgG vs **PF4-heparin**): **stop ALL heparin (including LMWH)** and start a non-heparin anticoagulant (**argatroban/bivalirudin**). Never start warfarin until platelets ≥ 150k!",
+    "chain": {
+      "clues": "Day 6 on UFH, plts 265k→92k (> 50% drop) + new DVT",
+      "step1": "IgG vs PF4-heparin complex → FcγRIIa platelet activation",
+      "dx": "Heparin-induced thrombocytopenia (HIT type 2)",
+      "step2": "Stop ALL heparin + start argatroban (no acute warfarin!)"
+    },
+    "step1": "HIT type 2 is an autoimmune reaction: IgG antibodies bind a neoepitope on the **platelet factor 4 (PF4)–heparin complex**. Cross-linking Fc receptors on platelets causes hyperactivation, microparticle release, thrombin generation, and paradoxical **arterial + venous thrombosis**.",
+    "step2": "Use the **4Ts score** (Thrombocytopenia, Timing 5–10d, Thrombosis, oTher causes). With intermediate/high 4Ts, **do NOT wait for ELISA/serotonin release assay (SRA)**—stop ALL heparin immediately and start **argatroban** (hepatic clearance; safe in renal failure!) or bivalirudin/fondaparinux. Confirm with **SRA (gold standard)**.",
+    "trap": "Starting **warfarin** immediately while platelets are < 150k (causes **skin necrosis**!) or switching UFH → **LMWH** (cross-reacts with PF4 antibodies!)."
+  }
+]

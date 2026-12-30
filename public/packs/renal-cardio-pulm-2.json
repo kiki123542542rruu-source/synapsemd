@@ -1,0 +1,181 @@
+[
+  {
+    "id": "q-renal-nephrotic",
+    "packId": "renal-cardio-pulm-2",
+    "title": "Minimal Change Disease & Podocytes",
+    "system": "Renal",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "Moderate",
+    "stem": "A 5-year-old boy is brought to clinic with 4 days of puffy eyelids upon waking and bilateral ankle swelling 1 week after a mild viral upper respiratory infection. Blood pressure is 98/62 mm Hg. Urinalysis shows 4+ proteinuria, oval fat bodies, and no red blood cells or RBC casts. Serum albumin is 1.9 g/dL, total cholesterol is 320 mg/dL, creatinine is 0.4 mg/dL, and complement C3/C4 levels are normal.",
+    "labs": null,
+    "leadIn": "Which of the following electron microscopy findings and first-line treatments best correspond to this patient's diagnosis?",
+    "choices": [
+      { "k": "A", "text": "Diffuse effacement of podocyte foot processes; oral corticosteroids", "why": "Correct. This is **minimal change disease (MCD)**—the #1 cause of pediatric nephrotic syndrome (> 3.5 g/day proteinuria, edema, hypoalbuminemia, hyperlipidemia, fatty casts, **normal C3/C4**). Light microscopy and IF are **normal**, while EM shows **podocyte foot process effacement**. > 90% respond rapidly to **prednisone** (no biopsy needed upfront in classic children!)." },
+      { "k": "B", "text": "Subepithelial electron-dense 'spike-and-dome' deposits; ACE inhibitor + cyclophosphamide", "why": "Wrong. Describes **membranous nephropathy** (anti-PLA2R antibodies; adults, solid tumors, Hep B, NSAIDs, SLE class V)." },
+      { "k": "C", "text": "Subepithelial 'humps' on EM; supportive care only", "why": "Wrong. Describes **post-streptococcal glomerulonephritis (PSGN)**—nephritic syndrome (hematuria, RBC casts, hypertension, **LOW C3**)." },
+      { "k": "D", "text": "Splitting of glomerular basement membrane ('tram-track' appearance); steroids", "why": "Wrong. Describes **membranoproliferative glomerulonephritis (MPGN)** (Hep C/cryoglobulinemia, **LOW C3**)." },
+      { "k": "E", "text": "Subendothelial immune deposits with wire-loop lesions; mycophenolate", "why": "Wrong. Describes **diffuse proliferative lupus nephritis** (nephritic/mixed, **LOW C3/C4**, anti-dsDNA+)." }
+    ],
+    "correct": "A",
+    "objective": "Pediatric nephrotic syndrome (edema, 4+ protein, hypoalbuminemia, hyperlipidemia, normal C3) = **minimal change disease**: normal LM/IF, **podocyte foot process effacement on EM**, treat empirically with **corticosteroids**.",
+    "chain": {
+      "clues": "5 yo post-URI, puffy eyes, 4+ protein, alb 1.9, normal C3",
+      "step1": "Cytokine injury → loss of GBM negative charge (sialoprotein) → albuminuria",
+      "dx": "Minimal change disease (MCD)",
+      "step2": "Empiric prednisone (skip biopsy in classic young children!)"
+    },
+    "step1": "Selective loss of negatively charged heparan sulfate/sialoprotein along the glomerular filtration barrier allows negatively charged **albumin** to leak into urine while keeping larger immunoglobulins mostly behind (selective proteinuria). Note adult secondary link: **Hodgkin lymphoma** and **NSAIDs**.",
+    "step2": "In children aged 1–10 with classic nephrotic presentation, **start empiric corticosteroids WITHOUT renal biopsy**. Watch for nephrotic complications: **hypercoagulability / renal vein thrombosis** (urinary loss of **antithrombin III**), **infections** (urinary loss of IgG & opsonins → *S. pneumoniae* SBP!), and severe hyperlipidemia.",
+    "trap": "Ordering a renal biopsy before trying steroids in a classic 5-year-old nephrotic syndrome—biopsy only if steroid-resistant, atypical age, low C3, or hematuria!"
+  },
+  {
+    "id": "q-renal-hyperk",
+    "packId": "renal-cardio-pulm-2",
+    "title": "Hyperkalemia ECG Emergency Priority",
+    "system": "Renal",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 61-year-old man with end-stage renal disease who missed two hemodialysis sessions presents with generalized weakness and palpitations. Blood pressure is 118/74 mm Hg and pulse is 54/min. Stat basic metabolic panel shows serum potassium 6.9 mEq/L, creatinine 7.8 mg/dL, and bicarbonate 14 mEq/L. ECG demonstrates peaked T waves, flattened P waves, and a widened QRS complex (144 ms).",
+    "labs": null,
+    "leadIn": "Which of the following is the MOST appropriate immediate FIRST intervention?",
+    "choices": [
+      { "k": "A", "text": "Intravenous calcium gluconate", "why": "Correct. Whenever hyperkalemia produces **ECG changes** (peaked T waves, loss of P waves, **widened QRS**, sine wave), the **#1 immediate priority** is **IV calcium gluconate** to stabilize cardiac myocyte membranes within 1–3 minutes—preventing lethal ventricular fibrillation! Follow immediately with K+-shifting agents (insulin + dextrose) and elimination (hemodialysis)." },
+      { "k": "B", "text": "Intravenous regular insulin plus D50W", "why": "Wrong as the FIRST step! Insulin + glucose shifts K+ intracellularly within 15–30 minutes—essential *second* step, but **too slow** to prevent immediate VF arrest when QRS is already 144 ms!" },
+      { "k": "C", "text": "Oral sodium zirconium cyclosilicate (or patiromer)", "why": "Wrong. GI potassium binders take **hours** to lower serum K+; never rely on them first in an unstable widened-QRS ECG." },
+      { "k": "D", "text": "Urgent hemodialysis without prior medication", "why": "Wrong. Hemodialysis is the definitive method to *remove* total-body K+, but setting up access takes 30–60+ minutes—you must stabilize the heart with IV calcium FIRST!" },
+      { "k": "E", "text": "Nebulized albuterol monotherapy", "why": "Wrong. High-dose β2-agonist helps shift K+ intracellularly as an adjunct to insulin, NOT as the first membrane-stabilizing intervention." }
+    ],
+    "correct": "A",
+    "objective": "Hyperkalemia with **ANY ECG change** (peaked T, PR prolongation, wide QRS): **1) IV calcium gluconate** (stabilizes threshold potential, does NOT lower K+) → **2) Insulin + D50** (+ albuterol/bicarb) → **3) Dialysis / loop diuretic / binder**.",
+    "chain": {
+      "clues": "Missed dialysis, K+ 6.9, peaked T + wide QRS (144 ms)",
+      "step1": "Ca2+ raises threshold potential, restoring Na+ channel excitability",
+      "dx": "Life-threatening hyperkalemia with cardiotoxicity",
+      "step2": "1) IV Ca2+ gluconate → 2) Insulin+D50 → 3) Hemodialysis"
+    },
+    "step1": "High extracellular K+ makes the resting membrane potential less negative (partial depolarization), **inactivating fast voltage-gated Na+ channels** and slowing phase 0 depolarization (→ wide QRS → sine wave → VF). **IV calcium** does NOT change serum K+; it raises the **threshold potential** so Na+ channels reset and fire normally.",
+    "step2": "Memorize the exact 3-step ladder: **(1) Stabilize** (IV calcium gluconate; repeat in 5–10 min if QRS stays wide), **(2) Shift** (IV regular insulin + D50W, inhaled albuterol, ± sodium bicarb if acidotic), **(3) Remove** (emergent hemodialysis, loop diuretic if making urine, oral binder).",
+    "trap": "Thinking IV calcium lowers serum potassium—it lasts only 30–60 minutes as a cardiac shield, so you MUST follow immediately with insulin + elimination!"
+  },
+  {
+    "id": "q-cardio-hocm",
+    "packId": "renal-cardio-pulm-2",
+    "title": "HOCM Dynamic Murmur Maneuvers",
+    "system": "Cardiology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 19-year-old collegiate basketball player presents after a brief syncopal episode during sprint conditioning. His uncle died suddenly at age 26 while playing soccer. Exam reveals a harsh crescendo-decrescendo systolic murmur at the left lower sternal border without radiation to the carotid arteries. The murmur becomes markedly LOUDER during the strain phase of the Valsalva maneuver and when standing abruptly, and SOFTENS during squatting and sustained isometric handgrip.",
+    "labs": null,
+    "leadIn": "Which genetic mutation and first-line pharmacotherapy best fit this patient's condition?",
+    "choices": [
+      { "k": "A", "text": "β-myosin heavy chain (MYH7) mutation; beta-blocker", "why": "Correct. Young athlete exertional syncope + family history of sudden cardiac death + dynamic LLSB murmur (**louder with ↓ preload [Valsalva/standing], softer with ↑ preload/afterload [squatting/handgrip]**) diagnoses **HOCM**. Most commonly autosomal dominant **sarcomere mutation (β-myosin heavy chain / MYH7)**. First-line treatment: **non-vasodilating β-blocker** (slows HR, ↑ LV filling time, ↓ contractility)." },
+      { "k": "B", "text": "Fibrillin-1 (FBN1) mutation; losartan", "why": "Wrong. Marfan syndrome causes aortic root dilation/regurgitation (early diastolic decrescendo murmur) and MVP—not dynamic systolic outflow obstruction." },
+      { "k": "C", "text": "β-myosin heavy chain mutation; digoxin and furosemide", "why": "Wrong (dangerous!). **Digoxin** (↑ contractility) and **diuretics/nitrates** (↓ preload) narrow the LV outflow tract and **worsen** obstruction and syncope!" },
+      { "k": "D", "text": "SCN5A sodium channel mutation; oral flecainide", "why": "Wrong. Brugada syndrome (coved ST elevation in V1–V3) lacks a harsh dynamic systolic outflow murmur; flecainide actually *unmasks* Brugada." },
+      { "k": "E", "text": "Dystrophin deletion; ACE inhibitor", "why": "Wrong. Duchenne muscular dystrophy causes **dilated** (not hypertrophic obstructive) cardiomyopathy with calf pseudohypertrophy." }
+    ],
+    "correct": "A",
+    "objective": "HOCM (AD **β-myosin heavy chain**; **myofibrillar disarray** on histology): murmur **↑ with Valsalva/standing** (↓ LV volume) and **↓ with squatting/handgrip** (↑ LV volume). Treat with **β-blocker** (avoid nitrates/diuretics/digoxin/dehydration).",
+    "chain": {
+      "clues": "Athlete syncope, FHx SCD, LLSB murmur ↑ Valsalva / ↓ squat",
+      "step1": "AD sarcomere (MYH7) → asymmetric septal hypertrophy & SAM of mitral valve",
+      "dx": "Hypertrophic obstructive cardiomyopathy (HOCM)",
+      "step2": "Echo + β-blocker (or verapamil) + ICD if high SCD risk"
+    },
+    "step1": "Asymmetric interventricular septal hypertrophy pulls the anterior mitral leaflet toward the septum during systole (**systolic anterior motion [SAM]**), narrowing the LVOT. Anything that **shrinks LV volume** (Valsalva, standing, dehydration) makes obstruction and the murmur **louder** (same pattern as **MVP**!). Histology shows **myofibrillar disarray** with interstitial fibrosis.",
+    "step2": "Screen with transthoracic **echocardiography**. First-line therapy = **β-blocker** (metoprolol/nadolol) or non-DHP CCB (verapamil). Restrict competitive high-intensity sports pending risk stratification; place an **ICD** for unexplained syncope, family history of SCD, extreme wall thickness (≥ 30 mm), or nonsustained VT.",
+    "trap": "Reversing Valsalva vs aortic stenosis! **Aortic stenosis** gets **SOFTER** with Valsalva (less flow across fixed valve); **HOCM & MVP** get **LOUDER**!"
+  },
+  {
+    "id": "q-cardio-aortic-diss",
+    "packId": "renal-cardio-pulm-2",
+    "title": "Acute Type A Aortic Dissection",
+    "system": "Cardiology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 66-year-old man with long-standing untreated hypertension presents with sudden-onset 'tearing' substernal chest pain radiating directly to the interscapular back. Blood pressure is 192/106 mm Hg in the right arm and 150/88 mm Hg in the left arm; pulse is 98/min. Cardiac exam reveals a new soft early diastolic decrescendo murmur along the left sternal border. Upright portable chest radiograph shows a widened mediastinum (> 8 cm).",
+    "labs": null,
+    "leadIn": "Prior to emergent surgical consultation and confirmatory CT angiography, which of the following is the MOST appropriate immediate pharmacotherapy?",
+    "choices": [
+      { "k": "A", "text": "Intravenous esmolol (or labetalol) to reduce heart rate to < 60/min FIRST", "why": "Correct. Acute aortic dissection (tearing pain → back, inter-arm BP gap > 20 mm Hg, widened mediastinum, new aortic regurgitation) requires immediate **impulse control (↓ dP/dt)**. Start an **IV β-blocker (esmolol or labetalol) FIRST** to drop HR ≤ 60/min, *then* add IV sodium nitroprusside if SBP stays > 120 mm Hg." },
+      { "k": "B", "text": "Intravenous sodium nitroprusside monotherapy FIRST", "why": "Wrong (fatal trap!). Giving a direct vasodilator **BEFORE** β-blockade triggers **reflex tachycardia**, raising LV ejection velocity (**↑ dP/dt**), which shears and tears the aortic dissection flap farther!" },
+      { "k": "C", "text": "Intravenous alteplase (tPA) plus dual antiplatelet therapy", "why": "Wrong (catastrophic!). Misreading tearing aortic dissection (which can dissect into the RCA causing inferior ST elevation!) as a STEMI and giving thrombolytics/anticoagulation causes fatal aortic rupture!" },
+      { "k": "D", "text": "Emergent pericardiocentesis", "why": "Wrong. Indicated only if ascending dissection ruptures into the pericardium causing tamponade; rushing to needle drainage in dissection can acutely raise BP and trigger fatal free rupture." },
+      { "k": "E", "text": "Oral lisinopril and aspirin", "why": "Wrong. Too slow for acute impulse control, and antiplatelets worsen surgical bleeding during emergent Type A repair." }
+    ],
+    "correct": "A",
+    "objective": "Acute aortic dissection: start **IV β-blocker (esmolol/labetalol) FIRST** (goal HR < 60, SBP 100–120 mm Hg) before any vasodilator to blunt shearing **dP/dt**. **Type A (ascending) = emergent surgery; Type B (descending) = medical management**.",
+    "chain": {
+      "clues": "Tearing pain → back, BP gap 42, wide mediastinum, new AR murmur",
+      "step1": "Cystic medial degeneration (HTN/Marfan) → intimal tear, shearing dP/dt",
+      "dx": "Acute Stanford Type A aortic dissection",
+      "step2": "IV esmolol/labetalol FIRST → CT angio → emergent surgery"
+    },
+    "step1": "Chronic hypertension (most common risk in older adults) causes hyaline arteriolosclerosis of the **vasa vasorum**, weakening the tunica media (**cystic medial degeneration**). Note genetic links in young patients: **Marfan** (*FBN1*), **Loeys-Dietz**, **Ehlers-Danlos**, **bicuspid aortic valve**.",
+    "step2": "Goal: **HR ≤ 60/min and SBP 100–120 mm Hg** using **IV esmolol or labetalol FIRST** (add nitroprusside *only after* β-blockade). Confirm with **CT angiography** (or TEE if unstable/CKD). **Stanford Type A** (involves ascending aorta; here proven by new AR murmur!) → **emergent open surgery**; **Type B** (descending only) → medical BP/HR control.",
+    "trap": "Giving **nitroprusside alone first** (reflex tachycardia increases **dP/dt** and extends the tear!) or misdiagnosing as ACS and giving tPA/heparin."
+  },
+  {
+    "id": "q-pulm-pe",
+    "packId": "renal-cardio-pulm-2",
+    "title": "High-Probability Pulmonary Embolism Workup",
+    "system": "Pulmonology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "Moderate",
+    "stem": "A 54-year-old man who underwent open total knee replacement 5 days ago develops sudden-onset sharp right-sided pleuritic chest pain and shortness of breath. Temperature is 37.2°C, blood pressure is 124/78 mm Hg, pulse is 118/min, respirations are 26/min, and oxygen saturation is 91% on room air. His right calf is swollen and tender (+3 cm asymmetry). Chest radiograph is unremarkable. ECG shows sinus tachycardia.",
+    "labs": null,
+    "leadIn": "Assuming normal renal function and no contrast allergy, which of the following is the MOST appropriate next diagnostic step?",
+    "choices": [
+      { "k": "A", "text": "Proceed directly to CT pulmonary angiography (CTPA)", "why": "Correct. Calculate Modified Wells score: DVT signs (+3) + PE most likely (+3) + HR > 100 (+1.5) + recent surgery (+1.5) = **9.0 (> 4 = 'PE likely')**! In **high pretest probability**, skip D-dimer (a negative D-dimer cannot safely exclude PE) and proceed **directly to CTPA** (start empiric anticoagulation if no major bleeding risk!)." },
+      { "k": "B", "text": "Order serum D-dimer first and withhold imaging if negative", "why": "Wrong (classic Step 2 trap!). **D-dimer** is sensitive but nonspecific—useful **ONLY in low/intermediate pretest probability (Wells ≤ 4)** to *rule out* PE. At Wells 9.0 post-surgery, D-dimer will be elevated anyway and wastes critical time!" },
+      { "k": "C", "text": "Order arterial blood gas to check for A-a gradient before imaging", "why": "Wrong. An ABG is neither sensitive nor specific for diagnosing PE and should not delay definitive CTPA." },
+      { "k": "D", "text": "Administer systemic IV alteplase (tPA) immediately", "why": "Wrong. Systemic thrombolysis is reserved for **massive (high-risk) PE with persistent hypotension (SBP < 90 mm Hg)** or cardiac arrest; here BP is stable at 124/78 mm Hg." },
+      { "k": "E", "text": "Reassure and repeat chest radiograph in 48 hours", "why": "Wrong. Normal CXR is actually the *most common* finding in acute PE—never use a clear CXR to dismiss PE." }
+    ],
+    "correct": "A",
+    "objective": "Use **Modified Wells score** for PE: **Wells ≤ 4 (unlikely)** → D-dimer first; **Wells > 4 (likely)** → **skip D-dimer, go straight to CTPA** (use **V/Q scan** if severe renal failure/contrast allergy). Step 1: PE increases **alveolar dead space** (V/Q = ∞).",
+    "chain": {
+      "clues": "Post-op TKA, swollen calf, HR 118, SpO2 91%, Wells = 9.0",
+      "step1": "Occluded artery → ↑ alveolar dead space (V/Q = ∞) + resp alkalosis",
+      "dx": "Acute PE (high pretest probability)",
+      "step2": "Skip D-dimer → empiric anticoagulation + CTPA"
+    },
+    "step1": "Acute PE acutely blocks blood flow to ventilated alveoli, creating **alveolar dead space** (V/Q → ∞) and stimulating tachypnea → **respiratory alkalosis** (↓ PaCO2, ↑ pH) with an **elevated A-a gradient**. Remember Virchow triad: stasis (immobilization), endothelial injury (surgery), hypercoagulability.",
+    "step2": "High Wells (> 4) → **CTPA directly** (alternative: **V/Q scan** in severe CKD/contrast allergy/pregnancy with normal CXR). Hemodynamically **stable** → DOAC/LMWH/UFH anticoagulation. **Unstable (SBP < 90 mm Hg)** → **systemic tPA** (thrombolysis).",
+    "trap": "Ordering a **D-dimer** in a high-probability post-op patient—remember D-dimer only rules OUT low-risk PE!"
+  },
+  {
+    "id": "q-pulm-siadh",
+    "packId": "renal-cardio-pulm-2",
+    "title": "SIADH & Osmotic Demyelination Limit",
+    "system": "Pulmonology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 63-year-old man with a 45-pack-year smoking history presents with mild fatigue and subtle concentration difficulty. He appears euvolemic with no edema, dry mucous membranes, or orthostatic hypotension. Chest CT reveals a 4-cm central hilar mass causing right upper lobe bronchial narrowing; biopsy confirms small cell lung carcinoma. Laboratory studies show serum sodium 118 mEq/L, measured serum osmolality 252 mOsm/kg, urine osmolality 480 mOsm/kg, urine sodium 64 mEq/L, and normal TSH and morning cortisol.",
+    "labs": [
+      { "name": "Serum Na+", "val": "118 mEq/L", "ref": "136–145 mEq/L", "flag": "L" },
+      { "name": "Serum Osmolality", "val": "252 mOsm/kg", "ref": "275–295 mOsm/kg", "flag": "L" },
+      { "name": "Urine Osmolality", "val": "480 mOsm/kg", "ref": "50–1,200 mOsm/kg", "flag": "H" },
+      { "name": "Urine Na+", "val": "64 mEq/L", "ref": "< 20–40 mEq/L", "flag": "H" }
+    ],
+    "leadIn": "Which of the following is the MOST appropriate initial treatment for his hyponatremia?",
+    "choices": [
+      { "k": "A", "text": "Free water (fluid) restriction and treat the underlying malignancy", "why": "Correct. Euvolemic hypotonic hyponatremia + inappropriately concentrated urine (**Uosm > 100 [480]**) + elevated **UNa > 20 [64]** + normal thyroid/adrenal axes = **SIADH** (paraneoplastic **small cell lung cancer**!). For **mild/chronic symptoms** (no seizures/coma), **fluid restriction** is first-line!" },
+      { "k": "B", "text": "Infuse 0.9% normal saline rapidly", "why": "Wrong (classic Step 1/2 trap!). In SIADH with high urine osmolality (480 > NS 308!), infused **normal saline** lets the kidneys dump the Na+ into hypertonic urine while **retaining free water**—paradoxically **WORSENING** hyponatremia!" },
+      { "k": "C", "text": "Raise serum Na+ by 18 mEq/L over the next 24 hours using 3% NaCl", "why": "Wrong (catastrophic!). Overly rapid correction (> **6–8 mEq/L per 24 h**) in chronic hyponatremia triggers **osmotic demyelination syndrome (ODS)** in the central pons ('locked-in' syndrome: dysarthria, dysphagia, spastic quadriparesis)!" },
+      { "k": "D", "text": "Oral desmopressin (DDAVP)", "why": "Wrong. DDAVP is an **ADH (V2) agonist**—used for *central diabetes insipidus*, it would fatally worsen SIADH!" },
+      { "k": "E", "text": "Immediate high-dose IV furosemide alone without salt tabs", "why": "Wrong. Without pairing salt tablets (or fluid restriction), unmonitored loop diuretics risk volume depletion triggering even more ADH release." }
+    ],
+    "correct": "A",
+    "objective": "SIADH (euvolemic, ↓ serum Osm, **↑ Uosm > 100**, **↑ UNa > 20–40**): **fluid restriction** for mild symptoms; cautious **3% NaCl** only for severe CNS symptoms (seizures/coma). **Never exceed 6–8 mEq/L correction in 24 h** (prevents pontine ODS!).",
+    "chain": {
+      "clues": "Smoker + central mass, Na 118, SOsm 252, UOsm 480, UNa 64",
+      "step1": "Ectopic ADH (V2 → aquaporin-2) → free water retention, ANP natriuresis",
+      "dx": "Paraneoplastic SIADH (SCLC)",
+      "step2": "Fluid restriction (± salt tabs); cap Na+ rise ≤ 6–8/24h"
+    },
+    "step1": "ADH activates **V2 receptors** (Gs → cAMP) on principal cells of the collecting duct, inserting **aquaporin-2** channels to reabsorb free water. Transient volume expansion triggers **ANP/BNP** release → natriuresis (keeping patient **euvolemic** while explaining **urine Na+ > 20–40**!). Always rule out **hypothyroidism and adrenal insufficiency** first.",
+    "step2": "Match urgency to symptoms: **Mild/asymptomatic** → **fluid restriction** (± oral salt tabs, loop diuretic, or demeclocycline/tolvaptan if refractory). **Severe (seizures, coma, obtundation)** → cautious **3% hypertonic saline bolus** while capping correction at **≤ 6–8 mEq/L per 24 h** to avoid **central pontine myelinolysis (ODS)**.",
+    "trap": "Giving **0.9% NS** to a patient whose urine osmolality (480) exceeds NS osmolality (308)—it actually **drops** serum Na+ further!"
+  }
+]
