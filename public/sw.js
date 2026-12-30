@@ -1,5 +1,5 @@
 // Offline-first Service Worker for SynapseMD (relative paths for GitHub Pages)
-const CACHE_NAME = 'synapsemd-v2';
+const CACHE_NAME = 'synapsemd-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -13,7 +13,11 @@ const CORE_ASSETS = [
   './packs/micro-immuno-onc.json',
   './packs/renal-cardio-pulm-2.json',
   './packs/gi-endo-msk-derm.json',
-  './packs/peds-ob-neuro-psych-2.json'
+  './packs/peds-ob-neuro-psych-2.json',
+  './packs/micro-abx-2.json',
+  './packs/biochem-genetics-path.json',
+  './packs/ob-peds-surgery.json',
+  './packs/neuro-psych-biostats-2.json'
 ];
 
 self.addEventListener('install', (event) => {

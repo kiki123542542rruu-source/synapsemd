@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updated": "2026-12-30",
   "packs": [
     {
@@ -65,6 +65,38 @@
       "file": "packs/peds-ob-neuro-psych-2.json",
       "count": 6,
       "systems": ["Cardiology", "GI", "OB/GYN", "Neurology", "Psychiatry"]
+    },
+    {
+      "id": "micro-abx-2",
+      "title": "Microbiology & Antibiotics II",
+      "description": "Syphilis in pregnancy, Cryptococcus, Pseudomonas, HSV encephalitis, Histo, Red Man.",
+      "file": "packs/micro-abx-2.json",
+      "count": 6,
+      "systems": ["Infectious Disease", "Pharmacology"]
+    },
+    {
+      "id": "biochem-genetics-path",
+      "title": "Biochemistry, Genetics & Pathology",
+      "description": "G6PD false-normal, PKU, Wilson ATP7B, Goodpasture, Lynch MMR, and AL amyloid.",
+      "file": "packs/biochem-genetics-path.json",
+      "count": 6,
+      "systems": ["Hematology", "Endocrinology", "GI", "Renal"]
+    },
+    {
+      "id": "ob-peds-surgery",
+      "title": "OB/GYN, Pediatrics & Surgery",
+      "description": "Rh alloimmunization, PPH drugs, intussusception, epiglottitis, Boerhaave, and SBO.",
+      "file": "packs/ob-peds-surgery.json",
+      "count": 6,
+      "systems": ["OB/GYN", "GI", "Pulmonology"]
+    },
+    {
+      "id": "neuro-psych-biostats-2",
+      "title": "Neuro, Psych, Biostats & Ethics II",
+      "description": "Wernicke thiamine, cauda equina, bipolar switch, clozapine ANC, lead-time, capacity.",
+      "file": "packs/neuro-psych-biostats-2.json",
+      "count": 6,
+      "systems": ["Neurology", "Psychiatry", "Biostatistics", "Ethics"]
     }
   ]
 }

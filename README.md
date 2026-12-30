@@ -3,7 +3,7 @@
 A free, zero-backend, **offline-ready PWA** built with React + Vite + Vanilla CSS + IndexedDB. Host it anywhere for **$0** (GitHub Pages, Cloudflare Pages, Netlify) or run it completely offline on your laptop/phone.
 
 ## Features
-- **Modular question packs** (`public/packs/*.json`) — ships with **48 original integrated Step 1 ↔ Step 2 CK vignettes** across 8 packs (Cardio/Pulm/Renal, Endo/GI/Heme, Neuro/ID/OB/Psych, Pharm/Biostats/Ethics, Micro/Immuno/Onc, Renal/Cardio/Pulm II, GI/Endo/MSK/Derm, and Peds/OB/Neuro/Psych II).
+- **Modular question packs** (`public/packs/*.json`) — ships with **72 original integrated Step 1 ↔ Step 2 CK vignettes** across 12 packs covering Cardio, Pulm, Renal, Endo, GI, Heme/Onc, ID/Micro, Neuro, OB/GYN, Peds, Surgery, Psych, Pharm, Biochem/Genetics, Pathology, Biostats, and Ethics.
 - **SM-2 Spaced Repetition** — rate each reviewed case (`Again / Hard / Good / Easy`) to schedule active recall automatically in a live **Due Queue**.
 - **Custom block builder** — Tutor or Timed Exam mode (`90s/item`), sizes `5 / 10 / 20 / 40 / All`, filter by pack, organ system, unused, SM-2 due, incorrect, or flagged.
 - **Exam workbench tools** — stem text highlighting, choice strikethrough (`×` or right-click), Flag for Review, searchable USMLE lab reference, clinical & biostats calculators (`Anion Gap + Winter's`, `Corrected Na+`, `Osmolar Gap`, `A-a Gradient`, `NNT/ARR/RRR`, `PPV/NPV`), keyboard shortcuts, and dark/light theme.

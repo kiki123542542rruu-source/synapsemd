@@ -1,0 +1,176 @@
+[
+  {
+    "id": "q-micro-syphilis",
+    "packId": "micro-abx-2",
+    "title": "Syphilis in Pregnancy & Penicillin Allergy",
+    "system": "Infectious Disease",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 26-year-old primigravid woman at 22 weeks gestation presents for prenatal care with a nonpruritic copper-colored maculopapular rash involving her palms and soles and moist gray-white plaques on the vulva (condyloma lata). RPR is positive (titer 1:64) and confirmatory FTA-ABS is reactive. She has a documented history of severe IgE-mediated anaphylaxis to amoxicillin 4 years ago.",
+    "labs": null,
+    "leadIn": "Which of the following is the MOST appropriate management for this patient?",
+    "choices": [
+      { "k": "A", "text": "Hospitalize for penicillin desensitization followed by IM benzathine penicillin G", "why": "Correct. **Penicillin G** is the **ONLY** proven therapy that crosses the placenta and prevents **congenital syphilis** (saber shins, Hutchinson teeth, saddle nose, snuffles)! In a **pregnant patient with severe penicillin allergy**, **desensitize and STILL give penicillin** (the exact same rule applies to **neurosyphilis**!)." },
+      { "k": "B", "text": "Oral doxycycline for 14 days", "why": "Wrong (teratogenic!). Doxycycline is used for non-pregnant penicillin-allergic patients with primary/secondary syphilis—**strictly contraindicated in pregnancy** (fetal tooth discoloration/bone growth inhibition)." },
+      { "k": "C", "text": "Oral azithromycin single dose", "why": "Wrong. Azithromycin does **NOT** reliably cross the placenta to treat fetal infection and faces high macrolide resistance in *Treponema pallidum*." },
+      { "k": "D", "text": "Intramuscular ceftriaxone monotherapy", "why": "Wrong. Inadequate data for preventing congenital syphilis—**desensitize to penicillin** instead!" },
+      { "k": "E", "text": "Defer treatment until after delivery to avoid Jarisch-Herxheimer reaction", "why": "Wrong. Untreated maternal syphilis carries very high risk of stillbirth, hydrops fetalis, and severe congenital syphilis. Monitor fetus during treatment for Jarisch-Herxheimer (fever, myalgias, contractions), do NOT skip penicillin!" }
+    ],
+    "correct": "A",
+    "objective": "**Pregnant syphilis (or neurosyphilis)** with penicillin allergy → **desensitize and give penicillin G**! Secondary syphilis = **palmar/plantar rash + condyloma lata**; screen **RPR/VDRL**, confirm **FTA-ABS**.",
+    "chain": {
+      "clues": "Pregnant + palmar/plantar rash + condyloma lata + RPR/FTA-ABS (+)",
+      "step1": "Treponema pallidum spirochete; dark-field microscopy; IgG crosses placenta",
+      "dx": "Secondary syphilis in pregnancy (PCN anaphylaxis)",
+      "step2": "Penicillin desensitization → IM benzathine penicillin G"
+    },
+    "step1": "*Treponema pallidum* is too thin to see on standard Gram stain—visualize via **dark-field microscopy**. Screening uses non-treponemal tests (**RPR/VDRL** — track titers to confirm 4-fold drop after treatment! Watch false positives: **V**iruses, **D**rugs, **R**heumatic/SLE [anti-phospholipid], **L**eprosy); confirm with treponemal **FTA-ABS** (stays positive for life!).",
+    "step2": "Non-pregnant PCN allergy with primary/secondary syphilis → **doxycycline** (14 d). **Pregnant OR neurosyphilis** with PCN allergy → **desensitize and treat with penicillin G**. Warn about **Jarisch-Herxheimer reaction** (acute cytokine surge from lysed spirochetes within 24 h: fever, rigors, myalgias—supportive care, NOT drug allergy!).",
+    "trap": "Choosing **doxycycline** or **azithromycin** in a pregnant woman with penicillin allergy—remember **pregnant = desensitize to penicillin!**"
+  },
+  {
+    "id": "q-micro-crypto",
+    "packId": "micro-abx-2",
+    "title": "Cryptococcal Meningitis & Elevated ICP",
+    "system": "Infectious Disease",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 33-year-old man with untreated HIV (CD4 count 34/mm³) presents with 2 weeks of worsening headache, nausea, low-grade fever, and subtle confusion. Physical exam shows mild papilledema without focal weakness; noncontrast head CT is unremarkable. Lumbar puncture demonstrates opening pressure 36 cm H2O, WBC 12/mm³ (lymphocytic), glucose 38 mg/dL, and protein 92 mg/dL. India ink preparation shows encapsulated round yeast with wide clear halos, and CSF cryptococcal antigen is positive.",
+    "labs": null,
+    "leadIn": "Which induction antifungal regimen and adjunctive procedure are MOST appropriate?",
+    "choices": [
+      { "k": "A", "text": "Amphotericin B plus flucytosine, with serial therapeutic lumbar punctures", "why": "Correct. **Cryptococcal meningitis** (HIV **CD4 < 100**, **↑↑ opening pressure > 25 cm H2O**, **India ink halo / CrAg+**) requires **amphotericin B + flucytosine** induction (2 weeks), followed by **fluconazole** consolidation/maintenance. Because elevated ICP causes blindness/herniation, perform **serial therapeutic LPs** to keep opening pressure < 20 cm H2O!" },
+      { "k": "B", "text": "Oral fluconazole monotherapy for induction", "why": "Wrong. Fluconazole is for **consolidation and long-term maintenance** (until CD4 > 100–200 on ART)—far too slow for acute induction, causing higher mortality!" },
+      { "k": "C", "text": "Intravenous corticosteroids to lower intracranial pressure", "why": "Wrong. Routine dexamethasone is **NOT** beneficial (and may worsen fungal clearance/mortality) in cryptococcal meningitis—drain CSF mechanically via **serial therapeutic LPs** instead!" },
+      { "k": "D", "text": "Trimethoprim-sulfamethoxazole plus prednisone", "why": "Wrong. Treats *Pneumocystis jirovecii* pneumonia (PJP), NOT cryptococcal meningitis." },
+      { "k": "E", "text": "Immediate initiation of antiretroviral therapy (ART) today before antifungals", "why": "Wrong (IRIS trap!). Starting ART immediately triggers fatal **CNS immune reconstitution inflammatory syndrome (IRIS)**. **Delay ART for 4–6 weeks** after starting antifungals!" }
+    ],
+    "correct": "A",
+    "objective": "Cryptococcal meningitis (**HIV CD4 < 100, opening pressure > 25, CrAg+, India ink/mucicarmine+**): **amphotericin B + flucytosine** induction → **fluconazole** consolidation/maintenance + **serial therapeutic LPs** (delay ART 4–6 wks to avoid IRIS!).",
+    "chain": {
+      "clues": "CD4 34, subacute HA, OP 36 cm H2O, India ink halo, CrAg (+)",
+      "step1": "Heavily encapsulated yeast (pigeon droppings); mucicarmine/latex Ag+",
+      "dx": "Cryptococcal meningitis",
+      "step2": "Amphotericin B + flucytosine + serial LPs (delay ART 4–6 wks)"
+    },
+    "step1": "*Cryptococcus neoformans* is an encapsulated yeast (pigeon droppings) whose thick **polysaccharide capsule** blocks phagocytosis and **clogs arachnoid granulations**, causing sky-high opening pressure! Stains: **India ink** (negative halo), **mucicarmine** (bright red capsule), **methenamine silver**; most sensitive test = **CSF cryptococcal antigen (CrAg)**.",
+    "step2": "Induction = **liposomal amphotericin B** (watch ↓ K+/↓ Mg2+ & nephrotoxicity!) + **flucytosine** (converted to 5-FU inside fungus → myelosuppression). Consolidation/maintenance = **fluconazole** (AZOLE). Lower ICP with **serial therapeutic LPs** (NOT steroids!). **Delay ART 4–6 weeks** to prevent lethal CNS IRIS.",
+    "trap": "Giving **dexamethasone** or **starting ART on day 1**—use **serial LPs** for pressure and wait 4–6 weeks for ART!"
+  },
+  {
+    "id": "q-micro-pseudomonas",
+    "packId": "micro-abx-2",
+    "title": "Malignant Otitis Externa & Pseudomonas",
+    "system": "Infectious Disease",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 72-year-old man with poorly controlled type 2 diabetes mellitus (HbA1c 10.4%) presents with severe, throbbing left ear pain radiating to his jaw that is worst at night, plus purulent otorrhea. Exam reveals exquisite tenderness with tragal tug, granulation tissue along the floor of the external auditory canal, and new left-sided facial droop affecting both the forehead and mouth. Noncontrast CT shows skull-base osteomyelitis.",
+    "labs": null,
+    "leadIn": "Which pathogen and virulence factor best explain this presentation, and what is the most appropriate antibiotic therapy?",
+    "choices": [
+      { "k": "A", "text": "Pseudomonas aeruginosa (exotoxin A inactivates EF-2); IV ciprofloxacin or cefepime", "why": "Correct. Severe night ear pain + **granulation tissue in EAC** + **CN VII palsy** + skull-base osteomyelitis in an elderly diabetic = **malignant (necrotizing) otitis externa**, classically caused by **Pseudomonas aeruginosa**. Its **exotoxin A** ADP-ribosylates **EF-2** (same mechanism as diphtheria toxin!). Treat with **anti-pseudomonal systemic therapy** (ciprofloxacin, cefepime, or pip-tazo)." },
+      { "k": "B", "text": "Streptococcus pneumoniae (IgA protease); oral amoxicillin", "why": "Wrong. Causes acute otitis media (bulging tympanic membrane behind the canal), NOT invasive skull-base osteomyelitis with granulation tissue." },
+      { "k": "C", "text": "Staphylococcus aureus (TSST-1); topical neomycin drops only", "why": "Wrong. Topical drops alone are grossly inadequate for invasive skull-base osteomyelitis; systemic anti-pseudomonal antibiotics are mandatory." },
+      { "k": "D", "text": "Corynebacterium diphtheriae; erythromycin + antitoxin", "why": "Wrong. Shares the exact same **EF-2 ADP-ribosylation** mechanism (great Step 1 distractor!), but causes gray pharyngeal pseudomembranes and myocarditis—not diabetic ear granulation tissue." },
+      { "k": "E", "text": "Aspergillus fumigatus; oral amoxicillin-clavulanate", "why": "Wrong. Rare fungal cause of refractory malignant otitis externa—and amoxicillin-clavulanate has zero antifungal or anti-pseudomonal activity." }
+    ],
+    "correct": "A",
+    "objective": "Malignant (necrotizing) otitis externa (elderly **diabetic**, **severe ear pain**, **EAC granulation tissue**, **CN VII palsy**): **Pseudomonas aeruginosa** (exotoxin A → EF-2) → **systemic anti-pseudomonal abx** (ciprofloxacin / cefepime / pip-tazo).",
+    "chain": {
+      "clues": "72yo DM + severe ear pain + EAC granulation + LMN CN VII palsy",
+      "step1": "Pseudomonas (oxidase+, non-lactose fermenter): exotoxin A → EF-2",
+      "dx": "Malignant (necrotizing) otitis externa",
+      "step2": "IV cefepime / pip-tazo / ciprofloxacin (NOT topical drops alone!)"
+    },
+    "step1": "*Pseudomonas aeruginosa* is a **gram-negative, obligate aerobic, oxidase-positive, non-lactose-fermenting rod** producing **blue-green pyocyanin** and grape-like odor. Remember its classic quartet (**P-E-N-D**): **P**neumonia (CF/ventilator), **E**cthyma gangrenosum & **E**ar (malignant/swimmer's), **N**eutropenic fever / burn sepsis, **D**iabetic osteomyelitis / drug-use endocarditis.",
+    "step2": "Diagnose with CT/MRI (skull-base bone erosion) and deep tissue culture. Treat promptly with **6 weeks of systemic anti-pseudomonal antibiotics** (IV cefepime, piperacillin-tazobactam, or oral/IV **ciprofloxacin** — the ONLY oral anti-pseudomonal!). Note: **ceftriaxone does NOT cover Pseudomonas!**",
+    "trap": "Prescribing **ceftriaxone** or **topical ear drops alone**—malignant otitis externa invades bone and requires **systemic anti-pseudomonal** coverage!"
+  },
+  {
+    "id": "q-micro-herpes-en",
+    "packId": "micro-abx-2",
+    "title": "HSV-1 Encephalitis Empiric Acyclovir",
+    "system": "Infectious Disease",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 52-year-old woman is brought in with 2 days of fever (38.9°C), sudden bizarre personality changes, word-finding difficulty, and a witnessed generalized tonic-clonic seizure. MRI of the brain demonstrates asymmetric hyperintensity and edema in the left medial temporal lobe. Lumbar puncture reveals opening pressure 20 cm H2O, WBC 95/mm³ (90% lymphocytes), RBC 420/mm³, glucose 66 mg/dL (serum 98), and protein 78 mg/dL.",
+    "labs": null,
+    "leadIn": "Before PCR results return, which of the following is the MOST appropriate immediate therapy and mechanism of action?",
+    "choices": [
+      { "k": "A", "text": "IV acyclovir; guanosine analog phosphorylated by viral thymidine kinase causing chain termination", "why": "Correct. Fever + **bizarre behavior/seizure** + **temporal lobe MRI abnormality** + **lymphocytic CSF with elevated RBCs and normal glucose** = **HSV-1 encephalitis**! Start **IV acyclovir immediately** (don't wait for PCR!)—it requires **viral thymidine kinase (TK)** for initial monophosphorylation, then host kinases, inhibiting viral DNA polymerase!" },
+      { "k": "B", "text": "Wait for CSF HSV PCR result before initiating acyclovir", "why": "Wrong (fatal delay!). Untreated HSV encephalitis carries > 70% mortality—always start **empiric IV acyclovir** immediately upon suspicion!" },
+      { "k": "C", "text": "IV ganciclovir; targets viral UL97 kinase in temporal lobe encephalitis", "why": "Wrong. Ganciclovir targets **CMV** (retinitis, colitis, esophagitis, post-transplant); UL97 kinase is the CMV phosphorylating enzyme (not HSV TK)." },
+      { "k": "D", "text": "IV foscarnet first-line; pyrophosphate analog inhibiting DNA polymerase", "why": "Wrong. Reserve **foscarnet** (major nephrotoxicity/hypocalcemia!) for **TK-mutant acyclovir-resistant HSV** or **UL97-mutant ganciclovir-resistant CMV**." },
+      { "k": "E", "text": "IV ceftriaxone plus vancomycin alone", "why": "Wrong. Bacterial meningitis shows **PMN predominance + ↓ glucose**; omitting acyclovir leaves HSV encephalitis untreated." }
+    ],
+    "correct": "A",
+    "objective": "HSV-1 encephalitis (**fever + altered behavior/seizure + temporal lobe MRI + CSF lymphs/RBCs/normal glucose**): start **IV acyclovir immediately** (needs **viral thymidine kinase**!). Hydrate generously to prevent **crystalline nephropathy**.",
+    "chain": {
+      "clues": "Fever + bizarre behavior + temporal MRI + CSF lymphs & RBCs",
+      "step1": "Acyclovir (guanosine analog) → viral TK → viral DNA pol chain terminator",
+      "dx": "Acute HSV-1 encephalitis",
+      "step2": "Empiric IV acyclovir + IV fluids (don't wait for PCR!)"
+    },
+    "step1": "HSV-1 reactivates from the **trigeminal ganglion** and tracks along retro-orbital/dural pathways to cause hemorrhagic necrosis of the **inferior frontal and medial temporal lobes** (explaining personality change, aphasia, seizures, and **CSF RBCs**!). Resistance arises from **mutated viral thymidine kinase** (bypass with **foscarnet**).",
+    "step2": "Never wait for **CSF HSV PCR** (gold standard, > 95% sensitive) to start **IV acyclovir**. Co-administer **adequate IV hydration** because acyclovir precipitates as **needle-shaped crystals** in renal tubules (**crystalline nephropathy / ATN**!).",
+    "trap": "Waiting for **CSF PCR** before starting acyclovir—or forgetting to **hydrate** patients on high-dose IV acyclovir!"
+  },
+  {
+    "id": "q-micro-endemic-histo",
+    "packId": "micro-abx-2",
+    "title": "Histoplasmosis (Ohio/Mississippi Valley)",
+    "system": "Infectious Disease",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "Moderate",
+    "stem": "A 38-year-old spelunker who explored limestone caves in Kentucky 3 weeks ago presents with fever, nonproductive cough, hepatosplenomegaly, painful oral mucosal ulcers, and mild pancytopenia. His HIV test returns positive (CD4 count 48/mm³). Wright stain of a peripheral bone marrow aspirate reveals macrophages packed with numerous tiny oval yeast cells that are noticeably smaller than red blood cells.",
+    "labs": null,
+    "leadIn": "Which dimorphic fungus causes this patient's disseminated illness, and what is the preferred induction therapy for severe disease?",
+    "choices": [
+      { "k": "A", "text": "Histoplasma capsulatum; intravenous liposomal amphotericin B", "why": "Correct. **Ohio/Mississippi River Valley (Kentucky)** + **cave/bat droppings** + **tiny yeasts inside macrophages (< RBC size)** + **oral ulcers/pancytopenia in HIV** = **disseminated Histoplasmosis** (*Histoplasma capsulatum*). Severe/disseminated disease = **IV amphotericin B** induction → **itraconazole** step-down (mild = itraconazole alone)." },
+      { "k": "B", "text": "Blastomyces dermatitidis; oral fluconazole", "why": "Wrong. *Blastomyces* is **BROAD-based budding yeast the same size as an RBC** (no intracellular tiny clumps) causing verrucous skin/bone lesions." },
+      { "k": "C", "text": "Coccidioides immitis; oral terbinafine", "why": "Wrong. *Coccidioides* is **large spherules filled with endospores** from the **Southwestern US / Arizona/California** dust storms ('desert bumps' erythema nodosum)." },
+      { "k": "D", "text": "Paracoccidioides brasiliensis; caspofungin", "why": "Wrong. *Paracoccidioides* shows a **'captain's wheel'** budding yeast pattern in **Latin America**." },
+      { "k": "E", "text": "Cryptococcus neoformans; TMP-SMX", "why": "Wrong. Encapsulated yeast with clear India ink halo; TMP-SMX is for PJP, not fungi." }
+    ],
+    "correct": "A",
+    "objective": "**Histoplasma capsulatum** (**Ohio/Mississippi Valley, bat/bird droppings**, **yeasts inside macrophages < RBC size**): **mold in the cold (25°C), yeast in the heat (37°C)**. Mild = **itraconazole**; severe/disseminated = **amphotericin B**.",
+    "chain": {
+      "clues": "Kentucky cave/bat guano + CD4 48 + yeasts inside macrophages",
+      "step1": "Dimorphic fungus: Histo hides inside macrophages (< RBC size)",
+      "dx": "Disseminated histoplasmosis",
+      "step2": "IV amphotericin B (induction) → PO itraconazole"
+    },
+    "step1": "Classic dimorphic mnemonic: **Mold in the cold, yeast in the heat** (exception: *Coccidioides* forms **spherules** in tissue!). **Histo** = **H**ides inside macrophages (**tiny**, < RBC); **Blasto** = **B**road-based **B**udding (= RBC size); **Coccidio** = **S**pherules (Southwest, **E**rythema nodosum); **Paracoccidio** = **captain's wheel** (Latin America).",
+    "step2": "Diagnosis uses **urine/serum Histoplasma antigen** (fast, sensitive in disseminated disease) + fungal culture/biopsy. **Mild/localized** pulmonary disease → **PO itraconazole**. **Severe/disseminated** (especially HIV/CNS) → **IV liposomal amphotericin B** followed by long-term **itraconazole**.",
+    "trap": "Thinking *Histoplasma* has a true capsule because of its name—despite '**capsulatum**', it is **unencapsulated** (unlike *Cryptococcus*)!"
+  },
+  {
+    "id": "q-pharm-aminoglyc",
+    "packId": "micro-abx-2",
+    "title": "Vancomycin Red Man Syndrome",
+    "system": "Pharmacology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "Moderate",
+    "stem": "A 55-year-old man admitted for MRSA bacteremia receives his first dose of intravenous vancomycin infused rapidly over 20 minutes. Fifteen minutes later, he develops diffuse erythematous flushing and intense pruritus over his face, neck, and upper torso. His blood pressure is 126/78 mm Hg, pulse is 92/min, oxygen saturation is 98%, and lung auscultation is completely clear with no wheezing or tongue swelling.",
+    "labs": null,
+    "leadIn": "Which mechanism explains his reaction, and what is the MOST appropriate next step?",
+    "choices": [
+      { "k": "A", "text": "Direct non-IgE mast cell degranulation; pause infusion, give diphenhydramine, and restart slowly over ≥ 2 hours", "why": "Correct. Rapid IV vancomycin infusion causes **Vancomycin Flushing ('Red Man') Syndrome** via **direct, IgE-independent mast cell degranulation** (NOT true anaphylaxis!). Because his vitals and airway are completely normal, **pause, give an antihistamine (diphenhydramine), and resume vancomycin at a slower rate (over ≥ 2 hours)**—do NOT permanently discontinue needed MRSA therapy!" },
+      { "k": "B", "text": "IgE-mediated anaphylaxis; give IM epinephrine and permanently switch to daptomycin", "why": "Wrong. True anaphylaxis causes hypotension, bronchospasm/wheezing, or angioedema. Red Man Syndrome is **rate-dependent** and prevents itself simply by slowing infusion!" },
+      { "k": "C", "text": "Type IV delayed hypersensitivity; switch to cefazolin", "why": "Wrong. **Cefazolin** does **NOT** cover **MRSA** (altered PBP2a!), and Red Man is immediate non-IgE degranulation." },
+      { "k": "D", "text": "Complement-mediated C3a/C5a activation; start systemic prednisone for 14 days", "why": "Wrong. Unnecessary systemic steroids; slow infusion + H1 blocker completely solves it." },
+      { "k": "E", "text": "Switch vancomycin to oral vancomycin to avoid systemic flushing", "why": "Wrong (major trap!). **Oral vancomycin is NOT absorbed** into the bloodstream—useless for MRSA **bacteremia**!" }
+    ],
+    "correct": "A",
+    "objective": "**Vancomycin Flushing ('Red Man') Syndrome** = **direct non-IgE mast cell degranulation** from rapid infusion (flushing/itch, normal BP/lungs): **pause, give diphenhydramine, and slow infusion rate (≥ 2 h)**—do NOT ban vancomycin!",
+    "chain": {
+      "clues": "Rapid 20-min vanc infusion + face/torso flush + normal BP/lungs",
+      "step1": "Direct mast cell histamine release (no IgE); binds D-Ala-D-Ala",
+      "dx": "Vancomycin flushing ('Red Man') syndrome",
+      "step2": "Antihistamine + slow infusion rate (keep vanc for MRSA!)"
+    },
+    "step1": "Vancomycin inhibits peptidoglycan elongation by binding the **D-Ala-D-Ala** terminus of cell-wall precursors (gram-positive ONLY). **VRE (vancomycin-resistant *Enterococcus*)** substitutes **D-Ala-D-Lac**, removing a critical hydrogen bond! Classic **NOT** toxicities: **N**ephrotoxicity, **O**totoxicity, **T**hrombophlebitis (+ flushing).",
+    "step2": "Distinguish **Red Man Syndrome** (flushing/pruritus only, normal BP/airway → **slow infusion + H1 blocker**) from **true anaphylaxis** (hypotension, wheezing, angioedema → **IM epinephrine** + stop drug). Never switch **IV → PO** vancomycin for systemic infections!",
+    "trap": "Labeling a patient **'vancomycin allergic'** or giving **oral vancomycin** for MRSA bacteremia!"
+  }
+]

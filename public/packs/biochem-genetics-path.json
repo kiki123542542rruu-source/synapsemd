@@ -1,0 +1,176 @@
+[
+  {
+    "id": "q-biochem-g6pd",
+    "packId": "biochem-genetics-path",
+    "title": "G6PD Deficiency & False-Normal Timing",
+    "system": "Hematology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 22-year-old man of Mediterranean descent presents with sudden jaundice, dark tea-colored urine, and lumbar back pain 2 days after starting primaquine prophylaxis for travel. Labs show hemoglobin 8.4 g/dL, markedly elevated LDH and indirect bilirubin, undetectable haptoglobin, and reticulocyte count 9%. Peripheral blood smear reveals 'bite cells' and supravital staining shows Heinz bodies. A quantitative G6PD enzyme assay drawn today returns within normal limits.",
+    "labs": null,
+    "leadIn": "Which of the following explains the normal G6PD assay today, and what is the MOST appropriate diagnostic next step?",
+    "choices": [
+      { "k": "A", "text": "Young reticulocytes contain high G6PD levels; repeat the G6PD assay 4–8 weeks after the acute crisis resolves", "why": "Correct. During an acute hemolytic crisis, the oldest G6PD-depleted RBCs have **already lysed**, leaving behind a flood of **young reticulocytes** (9%!) with transiently high/normal enzyme levels! Confirm **G6PD deficiency** by **repeating the assay in 4–8 weeks** once steady state returns." },
+      { "k": "B", "text": "Normal G6PD rules out G6PD deficiency; perform direct Coombs test for warm AIHA", "why": "Wrong (classic Step 1/2 trap!). **Heinz bodies** (denatured oxidized hemoglobin) + **bite cells** (splenic macrophage removal) 2 days after **primaquine** is textbook G6PD—a single acute normal assay does **NOT** exclude it!" },
+      { "k": "C", "text": "Order osmotic fragility test to diagnose hereditary spherocytosis", "why": "Wrong. Hereditary spherocytosis has spherocytes (NO Heinz bodies/bite cells), MCHC ↑, and chronic splenomegaly." },
+      { "k": "D", "text": "Perform high-performance liquid chromatography (HPLC) for sickle cell disease", "why": "Wrong. Sickle cell shows crescent RBCs and vaso-occlusive crises, not acute oxidant hemolysis with bite cells post-primaquine." },
+      { "k": "E", "text": "Restart primaquine at half the dose while monitoring hemoglobin", "why": "Wrong. Immediately **stop the offending oxidant drug** (primaquine, dapsone, TMP-SMX, nitrofurantoin, rasburicase, fava beans!)." }
+    ],
+    "correct": "A",
+    "objective": "**G6PD deficiency** (X-linked recessive; ↓ **NADPH** → ↓ reduced glutathione → **Heinz bodies & bite cells**): acute triggers = **primaquine, TMP-SMX, dapsone, nitrofurantoin, rasburicase, fava beans, infections**. Acute assay can be **falsely normal**—recheck in **4–8 weeks**!",
+    "chain": {
+      "clues": "Post-primaquine dark urine + bite cells + Heinz bodies + 9% retics",
+      "step1": "X-linked G6PD defect → ↓ NADPH (HMP shunt) → oxidative Hb precipitation",
+      "dx": "G6PD deficiency (acute hemolytic crisis)",
+      "step2": "Stop trigger + supportive; repeat G6PD assay in 4–8 wks"
+    },
+    "step1": "RBCs lack mitochondria and rely solely on the **HMP shunt (G6PD)** to regenerate **NADPH**, which keeps **glutathione** reduced to neutralize H2O2. Without it, oxidative stress cross-links hemoglobin sulfhydryl groups into **Heinz bodies**; splenic macrophages chew them out, creating **bite cells**.",
+    "step2": "Most common trigger overall is **infection** (e.g., viral/bacterial!), followed by **fava beans & oxidant drugs** (primaquine, dapsone, sulfonamides/TMP-SMX, nitrofurantoin, **rasburicase**!). Always stop the trigger, hydrate, transfuse if severe, and **repeat G6PD testing after recovery**.",
+    "trap": "Ruling out G6PD deficiency because the **acute-phase enzyme level came back normal**!"
+  },
+  {
+    "id": "q-biochem-pku",
+    "packId": "biochem-genetics-path",
+    "title": "Phenylketonuria (PKU) & Essential Tyrosine",
+    "system": "Endocrinology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "Moderate",
+    "stem": "A 6-month-old infant who was born outside the hospital without newborn screening presents with severe developmental delay, new myoclonic seizures, fair skin and hair compared to his parents, and a distinctive 'mousy' musty odor to his urine. Serum phenylalanine is markedly elevated at 34 mg/dL.",
+    "labs": null,
+    "leadIn": "Deficiency of which enzyme (or its cofactor) causes this autosomal recessive disorder, and which amino acid becomes conditionally essential?",
+    "choices": [
+      { "k": "A", "text": "Phenylalanine hydroxylase (or BH4); tyrosine becomes essential", "why": "Correct. **PKU** (AR) results from defective **phenylalanine hydroxylase (PAH)**—or rarely **tetrahydrobiopterin (BH4)** cofactor—blocking conversion of **phenylalanine → tyrosine**. Consequently, **tyrosine becomes an essential amino acid** (causing ↓ melanin → fair skin/hair, and ↓ dopamine/NE/serotonin!)." },
+      { "k": "B", "text": "Homogentisic acid oxidase; cysteine becomes essential", "why": "Wrong. Describes **alkaptonuria** (ochronosis: black urine on standing, blue-black ear cartilage, severe degenerative arthritis)." },
+      { "k": "C", "text": "Branched-chain α-ketoacid dehydrogenase; valine becomes essential", "why": "Wrong. Describes **maple syrup urine disease (MSUD)** (burnt-sugar/maple odor, blocks **I**soleucine, **L**eucine, **V**aline!)." },
+      { "k": "D", "text": "Tyrosinase; phenylalanine becomes essential", "why": "Wrong. Causes **oculocutaneous albinism** without elevated phenylalanine, seizures, or musty odor." },
+      { "k": "E", "text": "Cystathionine β-synthase; methionine becomes essential", "why": "Wrong. Causes **homocystinuria** (Marfanoid habitus, **downward** lens dislocation, DVT/stroke, intellectual disability; treat with B6)." }
+    ],
+    "correct": "A",
+    "objective": "**PKU** (AR **PAH** or **BH4** defect): **↑ phenylalanine → musty/mousy odor, fair skin, seizures, intellectual disability**; **tyrosine becomes essential**. Treat with **low-Phe / high-Tyr diet** (avoid **aspartame**!).",
+    "chain": {
+      "clues": "No newborn screen, mousy odor, fair skin, seizures, ↑↑ Phe",
+      "step1": "PAH (needs BH4) converts Phe → Tyr (↓ melanin & catecholamines)",
+      "dx": "Phenylketonuria (PKU)",
+      "step2": "Low-Phe, Tyr-supplemented diet; avoid aspartame (maternal PKU!)"
+    },
+    "step1": "Always check **BH4 (tetrahydrobiopterin)** deficiency ('malignant PKU'): even on a strict low-Phe diet, patients worsen neurologically because **BH4 is also required for tyrosine hydroxylase (dopamine/NE) and tryptophan hydroxylase (serotonin)**! **Maternal PKU** (uncontrolled high Phe in pregnancy) causes **microcephaly, congenital heart defects, and growth restriction** in the fetus!",
+    "step2": "Newborn screening detects elevated Phe on days 2–3 (must follow protein feeding!). Start **Phe-restricted diet + tyrosine supplementation** immediately. Strictly avoid **aspartame** (found in diet soda/sugar-free gum—hydrolyzed to phenylalanine!).",
+    "trap": "Forgetting **BH4 deficiency** when a PKU infant continues having neurologic decline despite a low-phenylalanine diet!"
+  },
+  {
+    "id": "q-biochem-wilson",
+    "packId": "biochem-genetics-path",
+    "title": "Wilson Disease (ATP7B & Copper)",
+    "system": "GI",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 21-year-old college student presents with 6 months of worsening handwriting, dysarthria, emotional lability, and a coarse 'wing-beating' tremor. Labs show AST 148 U/L, ALT 162 U/L, negative viral hepatitis serologies, and mild Coombs-negative hemolytic anemia. Slit-lamp examination reveals golden-brown rings around the peripheral corneal limbus. Serum ceruloplasmin is markedly decreased (9 mg/dL; ref 20–50), and 24-hour urine copper is elevated.",
+    "labs": null,
+    "leadIn": "Which genetic mutation and pharmacologic treatment best correspond to this condition?",
+    "choices": [
+      { "k": "A", "text": "ATP7B mutation (chr 13); copper chelator (trientine or D-penicillamine) plus oral zinc", "why": "Correct. Young adult (< 40) with unexplained transaminitis + **movement/psychiatric symptoms** + **Coombs-negative hemolytic anemia** + **Kayser-Fleischer rings** + **↓ ceruloplasmin / ↑ urine Cu2+** = **Wilson disease** (AR **ATP7B** on **chr 13**). Treat with **copper chelators (trientine/penicillamine)** and/or **oral zinc** (blocks GI copper absorption!)." },
+      { "k": "B", "text": "HFE C282Y mutation (chr 6); serial phlebotomy", "why": "Wrong. Describes **hereditary hemochromatosis** (iron overload, older men, bronze diabetes, 2nd/3rd MCP arthritis, ↑↑ ferritin)." },
+      { "k": "C", "text": "ATP7A mutation (X-linked); subcutaneous copper injections", "why": "Wrong. **ATP7A** causes **Menkes disease** (**impaired** copper absorption → **kinky, brittle hair**, hypotonia, **LOW** copper/ceruloplasmin, infant boys!)." },
+      { "k": "D", "text": "SERPINA1 mutation (chr 14); lung transplantation", "why": "Wrong. α1-antitrypsin deficiency (panacinar emphysema + PAS+ liver globules, no Kayser-Fleischer rings)." },
+      { "k": "E", "text": "ATP7B mutation; high-dose oral vitamin B6 alone", "why": "Wrong. **B6** is added *alongside* penicillamine to prevent B6 deficiency, NOT as monotherapy for copper overload!" }
+    ],
+    "correct": "A",
+    "objective": "**Wilson disease** (**AR ATP7B, chr 13**): ↓ biliary copper excretion → **↑ liver/brain/cornea Cu2+** (**↓ ceruloplasmin, ↑ urine Cu2+, Kayser-Fleischer rings**, Coombs-neg hemolysis). Treat with **trientine/penicillamine + zinc** (transplant if fulminant!).",
+    "chain": {
+      "clues": "21 yo + ↑ AST/ALT + wing-beating tremor + KF rings + ↓ ceruloplasmin",
+      "step1": "ATP7B fails → no biliary Cu2+ export or apoceruloplasmin loading",
+      "dx": "Wilson disease (hepatolenticular degeneration)",
+      "step2": "Trientine / D-penicillamine + oral zinc (± liver transplant)"
+    },
+    "step1": "Keep the two ATP7 genes straight: **ATP7B** = **B**iliary excretion (**Wilson**, chr 13, AR, copper **excess** in liver & basal ganglia [lentiform nucleus]!). **ATP7A** = **A**bsorption (**Menkes**, X-linked, copper **deficiency**, **kinky hair**, ↓ lysyl oxidase!).",
+    "step2": "Screen with **serum ceruloplasmin (↓)** + **slit-lamp (KF rings)** + **24-h urine copper (↑)** (gold standard if uncertain = **hepatic biopsy dry copper content**). **Trientine** is preferred over **D-penicillamine** (fewer side effects like drug-induced lupus/nephrotic syndrome!). **Oral zinc** induces enterocyte **metallothionein**, trapping copper in gut mucosa.",
+    "trap": "Always consider **Wilson disease** in any patient **< 40 years old** with unexplained hepatitis, psychiatric changes, or **Coombs-negative hemolytic anemia**!"
+  },
+  {
+    "id": "q-path-goodpasture",
+    "packId": "biochem-genetics-path",
+    "title": "Goodpasture Syndrome (Anti-GBM)",
+    "system": "Renal",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 24-year-old man presents with 5 days of coughing up bright red blood and dark cola-colored urine. Blood pressure is 148/92 mm Hg. Chest radiograph shows bilateral patchy alveolar infiltrates. Urinalysis demonstrates dysmorphic red blood cells, RBC casts, and mild proteinuria. Creatinine has jumped from 0.9 to 3.4 mg/dL over 1 week. Renal biopsy shows crescentic glomerulonephritis with linear IgG deposition along the glomerular basement membrane on immunofluorescence.",
+    "labs": null,
+    "leadIn": "Autoantibodies against which specific molecular target produce this linear immunofluorescence pattern?",
+    "choices": [
+      { "k": "A", "text": "Noncollagenous (α3) domain of type IV collagen", "why": "Correct. **Hemoptysis + rapidly progressive glomerulonephritis (crescents) + LINEAR IgG IF** = **Goodpasture syndrome (anti-GBM disease)**—a **Type II hypersensitivity** targeting the **α3 chain of type IV collagen** shared by both **alveolar and glomerular basement membranes**!" },
+      { "k": "B", "text": "Proteinase 3 (c-ANCA) inside neutrophils", "why": "Wrong. Describes **GPA (Wegener)**—also causes pulmonary-renal syndrome + crescents, **BUT** shows **NO/pauci-immune immunofluorescence** (plus **upper airway sinusitis/nasal septum perforation**!)." },
+      { "k": "C", "text": "Myeloperoxidase (p-ANCA)", "why": "Wrong. Describes **microscopic polyangiitis (MPA)** or **EGPA (Churg-Strauss)**—**pauci-immune IF**, NOT linear IgG!" },
+      { "k": "D", "text": "Phospholipase A2 receptor (PLA2R) on podocytes", "why": "Wrong. Describes **primary membranous nephropathy** (nephrotic, **granular** IF, spike-and-dome EM, no hemoptysis)." },
+      { "k": "E", "text": "Mesangial IgA immune complexes", "why": "Wrong. Describes **IgA nephropathy (Berger)**—synpharyngitic gross hematuria, **granular mesangial IgA IF**, no lung hemorrhage." }
+    ],
+    "correct": "A",
+    "objective": "**Goodpasture syndrome** (pulmonary-renal, **Type II HS** vs **α3 chain of type IV collagen**): **crescentic RPGN** with **LINEAR IgG IF**! Treat urgently with **plasmapheresis + cyclophosphamide + corticosteroids**.",
+    "chain": {
+      "clues": "Young man + hemoptysis + RBC casts + LINEAR IgG IF",
+      "step1": "Type II HS: anti-α3(IV) collagen Ab (alveolar + glomerular BM)",
+      "dx": "Goodpasture syndrome (anti-GBM disease)",
+      "step2": "Plasmapheresis + corticosteroids + cyclophosphamide"
+    },
+    "step1": "Compare the **3 RPGN (crescentic) immunofluorescence patterns**: **(1) Linear** = **Goodpasture** (anti-GBM, Type II HS); **(2) Granular** = **PSGN / Lupus / IgA / MPGN** (immune complex, Type III HS); **(3) Pauci-immune (negative IF)** = **GPA (c-ANCA/PR3), MPA (p-ANCA/MPO), EGPA (p-ANCA + asthma/eosinophils)**!",
+    "step2": "Confirm rapidly with **serum anti-GBM antibodies** and renal biopsy (crescents = fibrin + proliferating parietal epithelial cells + macrophages). Immediate therapy: **plasmapheresis** (strips circulating antibodies!) + **high-dose steroids + cyclophosphamide**.",
+    "trap": "Don't confuse **Goodpasture** (**LINEAR IgG**, no sinusitis) with **GPA/Wegener** (**pauci-immune IF**, **c-ANCA+**, sinusitis/saddle nose)!"
+  },
+  {
+    "id": "q-path-lynch",
+    "packId": "biochem-genetics-path",
+    "title": "Lynch Syndrome (Mismatch Repair)",
+    "system": "GI",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 39-year-old man is diagnosed with ascending (right-sided) colon adenocarcinoma. His mother was diagnosed with endometrial carcinoma at age 44, his maternal aunt had colon cancer at age 47, and his maternal grandfather died of colon cancer at age 52. Colonoscopy showed only a single large tumor with zero surrounding adenomatous polyps. Tumor testing shows loss of MSH2 protein expression and high microsatellite instability.",
+    "labs": null,
+    "leadIn": "Deficiency of which DNA repair pathway explains this family's cancer syndrome, and how should his unaffected sibling be screened?",
+    "choices": [
+      { "k": "A", "text": "Mismatch repair (MMR); colonoscopy starting at age 20–25 (repeated every 1–2 years)", "why": "Correct. **Right-sided CRC < 50 + NO polyps + family history of endometrial/colorectal cancer** = **Lynch syndrome (HNPCC)**—**autosomal dominant** mutation in **DNA mismatch repair genes** (**MLH1, MSH2, MSH6, PMS2**) causing **MSI-high**! Screen at-risk relatives with **colonoscopy starting age 20–25 every 1–2 years**!" },
+      { "k": "B", "text": "APC tumor suppressor (chr 5q); prophylactic colectomy at age 15", "why": "Wrong. Describes **Familial Adenomatous Polyposis (FAP)**—**hundreds to thousands of polyps** (100% CRC risk without colectomy!). Here there are **ZERO surrounding polyps** (hence *nonpolyposis*!)." },
+      { "k": "C", "text": "Nucleotide excision repair (NER); annual skin checks only", "why": "Wrong. Describes **xeroderma pigmentosum** (UV-induced pyrimidine dimers, extreme skin cancers in childhood)." },
+      { "k": "D", "text": "Homologous recombination (BRCA1/2); FIT stool test starting at age 45", "why": "Wrong. Average-risk screening starts at 45; **Lynch syndrome** demands **colonoscopy starting at 20–25 every 1–2 years** (plus endometrial/ovarian discussion!)." },
+      { "k": "E", "text": "Non-homologous end joining; flexible sigmoidoscopy every 5 years", "why": "Wrong. Lynch cancers arise predominantly **proximal (right-sided!)**, completely missed by flexible sigmoidoscopy!" }
+    ],
+    "correct": "A",
+    "objective": "**Lynch syndrome (HNPCC)** = **AD mismatch repair defect (MLH1, MSH2, MSH6, PMS2)** → **MSI-high**, **right-sided CRC (no polyps!) + endometrial/ovarian cancer**. Screen with **colonoscopy q1–2 yrs starting age 20–25**.",
+    "chain": {
+      "clues": "39yo R-sided CRC, 0 polyps, mother endometrial CA, MSI-high",
+      "step1": "AD defect in MLH1/MSH2/MSH6/PMS2 → mismatch repair failure (MSI)",
+      "dx": "Lynch syndrome (HNPCC)",
+      "step2": "Full colonoscopy at age 20–25 q1–2 yrs (+ endometrial surveillance)"
+    },
+    "step1": "Compare CRC genetics: **(1) Lynch (HNPCC)** = **MMR** (*MLH1/MSH2/MSH6/PMS2*), **MSI-high**, **right-sided**, **endometrial/ovarian**; **(2) FAP** = **APC** (5q), **> 100 polyps** (100% risk → colectomy; variants: Gardner [osteomas/desmoids], Turcot [brain tumor]); **(3) Peutz-Jeghers** = **STK11**, **hamartomas + mucocutaneous pigmentation**.",
+    "step2": "Test **ALL newly diagnosed colorectal and endometrial cancers** for MMR/MSI! In confirmed Lynch families, offer genetic testing and **full colonoscopy** (NEVER flex sig—cancers are **proximal/right-sided!**) starting age **20–25 (or 2–5 yrs before youngest family case)** every **1–2 years**.",
+    "trap": "Choosing **flexible sigmoidoscopy** (misses **right-sided** Lynch tumors!) or confusing **Lynch** (few/no polyps + endometrial cancer) with **FAP** (100s of polyps!)."
+  },
+  {
+    "id": "q-path-amyloid",
+    "packId": "biochem-genetics-path",
+    "title": "Multiple Myeloma & AL Amyloidosis",
+    "system": "Hematology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 66-year-old man presents with worsening lower back pain, fatigue, constipation, and frothy urine. Labs reveal hemoglobin 9.2 g/dL, calcium 11.8 mg/dL, creatinine 2.6 mg/dL, total protein 9.8 g/dL, and albumin 2.8 g/dL. Peripheral smear shows stacked red blood cells (rouleaux formation). Skull radiograph displays multiple 'punched-out' lytic lesions. Renal biopsy demonstrates acellular eosinophilic mesangial deposits that show apple-green birefringence under polarized light with Congo red stain.",
+    "labs": null,
+    "leadIn": "Which protein composes the amyloid fibrils in this patient's kidney, and what serum/urine finding confirms the underlying malignancy?",
+    "choices": [
+      { "k": "A", "text": "Immunoglobulin light chains (λ or κ; AL amyloid); monoclonal M-spike on SPEP", "why": "Correct. **CRAB** (**C**a2+ 11.8, **R**enal 2.6, **A**nemia 9.2, **B**one lytic lesions) + **rouleaux** + **↑ protein/↓ albumin gap (9.8 − 2.8 = 7.0!)** = **Multiple Myeloma**! **Congo red apple-green birefringence** in myeloma represents **AL (primary) amyloidosis** built from **monoclonal immunoglobulin light chains** (also **Bence Jones proteinuria**!)." },
+      { "k": "B", "text": "Serum amyloid A (SAA; AA amyloid); elevated ANA", "why": "Wrong. **AA (secondary) amyloidosis** arises from chronic **inflammatory** conditions (RA, IBD, osteomyelitis, Familial Mediterranean Fever), NOT multiple myeloma!" },
+      { "k": "C", "text": "Transthyretin (ATTR); elevated BNP only", "why": "Wrong. **ATTR amyloidosis** causes **senile cardiac amyloidosis** (wild-type in elderly) or familial polyneuropathy—not punched-out lytic skull lesions with Ca2+ 11.8." },
+      { "k": "D", "text": "β2-microglobulin; positive hepatitis C RNA", "why": "Wrong. **β2-microglobulin** amyloidosis occurs in patients on **long-term hemodialysis** (causes carpal tunnel syndrome!)." },
+      { "k": "E", "text": "IgM pentamer causing hyperviscosity without lytic bone lesions", "why": "Wrong. Describes **Waldenström macroglobulinemia** (vision changes/headache/mucosal bleeding, **NO** lytic lesions, **NO** hypercalcemia!)." }
+    ],
+    "correct": "A",
+    "objective": "**Multiple myeloma (CRAB + rouleaux + high globulin gap + M-spike + ≥ 10% plasma cells)** causes **AL (light-chain) amyloidosis** (**Congo red → apple-green birefringence**). Note: **normal urine dipstick** can MISS Bence Jones light chains!",
+    "chain": {
+      "clues": "CRAB + rouleaux + prot 9.8 / alb 2.8 + Congo red apple-green",
+      "step1": "Clonal plasma cells (CD138+) → Ig light chains (AL β-pleated sheets)",
+      "dx": "Multiple myeloma with AL amyloidosis",
+      "step2": "SPEP/UPEP/free light chains + bone marrow biopsy (≥ 10%)"
+    },
+    "step1": "Remember the **3 classic amyloid types**: **(1) AL** = Ig light chains (**Multiple myeloma**), **(2) AA** = Serum amyloid A (**chronic inflammation: RA/IBD/FMF**), **(3) ATTR** = Transthyretin (**elderly cardiac**). All form **β-pleated sheets** staining **apple-green under polarized light (Congo red)**! Note: bone scans are **negative** in myeloma (pure **osteolytic**, zero osteoblastic activity!).",
+    "step2": "Workup: **SPEP + UPEP + serum free light chains** (best sensitivity!), **low-dose whole-body CT / skeletal survey** (NOT bone scan!), and **bone marrow biopsy** (**≥ 10% clonal plasma cells**). Remember the **globulin gap**: Total protein − Albumin **> 4 g/dL** screams monoclonal gammopathy!",
+    "trap": "Ordering a **nuclear bone scan** for myeloma (misses pure lytic lesions!) or trusting a **negative urine dipstick** (detects **albumin**, NOT Bence Jones light chains!)."
+  }
+]

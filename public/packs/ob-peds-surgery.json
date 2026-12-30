@@ -1,0 +1,176 @@
+[
+  {
+    "id": "q-ob-rh-allo",
+    "packId": "ob-peds-surgery",
+    "title": "Rh Alloimmunization & Kleihauer-Betke",
+    "system": "OB/GYN",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 29-year-old woman (G1P0, blood type O negative, negative antibody screen) at 28 weeks gestation is evaluated after a minor motor vehicle collision in which her seatbelt bruised her lower abdomen. Fetal heart tracing is reassuring without contractions or vaginal bleeding.",
+    "labs": null,
+    "leadIn": "Which of the following is the MOST appropriate management to prevent Rh(D) alloimmunization?",
+    "choices": [
+      { "k": "A", "text": "Administer Rho(D) immune globulin (RhoGAM) AND perform a Kleihauer-Betke test to calculate exact dosing", "why": "Correct. Every **unsensitized Rh-negative** pregnant patient gets **RhoGAM** at **28 weeks**, within **72 hours of delivery** (if infant Rh+), **AND** after ANY potential **fetomaternal hemorrhage** (abdominal trauma, bleeding, ectopic, amniocentesis)! Order a **Kleihauer-Betke test** after trauma to quantify fetal RBCs and confirm if *extra* RhoGAM vials are needed (1 vial [300 mcg] covers 30 mL fetal whole blood)." },
+      { "k": "B", "text": "Withhold RhoGAM because she has no vaginal bleeding", "why": "Wrong (dangerous!). Even blunt abdominal trauma **without visible vaginal bleeding** can cause silent fetomaternal hemorrhage and lifelong Rh sensitization!" },
+      { "k": "C", "text": "Perform a rosette screen only and skip RhoGAM until delivery", "why": "Wrong. Waiting until delivery allows **anti-D IgG** formation during the third trimester—IgG crosses the placenta and causes **hemolytic disease of the newborn** in subsequent Rh+ pregnancies!" },
+      { "k": "D", "text": "Administer IVIG and perform cordocentesis immediately", "why": "Wrong. Cordocentesis/MCA Doppler is reserved for **already sensitized** pregnancies with rising anti-D titers (≥ 1:16)—her antibody screen is **negative**!" },
+      { "k": "E", "text": "Give RhoGAM only if the indirect Coombs test becomes positive", "why": "Wrong (fatal timing mistake!). Once indirect Coombs (anti-D antibody) is **positive**, the mother is **already sensitized**—RhoGAM is **useless**!" }
+    ],
+    "correct": "A",
+    "objective": "**Unsensitized Rh− mothers** get **RhoGAM** at **28 wks**, **within 72 h post-delivery (Rh+ baby)**, AND after **any trauma/bleeding/procedure**. Order **Kleihauer-Betke** after trauma to quantify extra vials (300 mcg = 30 mL fetal blood).",
+    "chain": {
+      "clues": "Rh−, Ab screen (−), 28 wks + blunt abdominal MVC trauma",
+      "step1": "RhoGAM binds fetal D antigen → prevents maternal anti-D IgG memory",
+      "dx": "Potential fetomaternal hemorrhage (unsensitized Rh−)",
+      "step2": "RhoGAM + Kleihauer-Betke (quantify extra vials!)"
+    },
+    "step1": "Fetal hemoglobin (**HbF**) resists **acid elution**—on a **Kleihauer-Betke smear**, fetal RBCs stay **bright pink** while maternal HbA cells become **pale ghosts**! Note: **ABO incompatibility** (O mother, A/B baby) can happen in the **FIRST** pregnancy (pre-formed anti-A/B IgG!), whereas **Rh incompatibility** affects **subsequent** pregnancies (unless sensitized earlier!).",
+    "step2": "Remember **300 mcg standard vial covers 30 mL of fetal whole blood** (15 mL packed fetal RBCs). Give **RhoGAM** at **28 weeks**, **post-delivery (< 72 h)**, and **after trauma/ectopic/CVS/amniocentesis**. If already **sensitized** (high anti-D titer), follow fetal anemia with **MCA peak systolic velocity Doppler**!",
+    "trap": "Waiting to give **RhoGAM** until the mother becomes Coombs-positive—RhoGAM is **prophylaxis ONLY** (useless once sensitized!)."
+  },
+  {
+    "id": "q-ob-pph",
+    "packId": "ob-peds-surgery",
+    "title": "Postpartum Hemorrhage Contraindications",
+    "system": "OB/GYN",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 34-year-old woman (G4P4) has delivered a 4.3-kg infant after an oxytocin-augmented labor. Immediately after placental delivery, she passes 1,100 mL of bright red blood. Her blood pressure is 92/58 mm Hg and pulse is 124/min. Exam shows a soft, boggy uterine fundus extending above the umbilicus without cervical or vaginal lacerations. Her medical history is notable for severe persistent asthma.",
+    "labs": null,
+    "leadIn": "Bimanual uterine massage and IV oxytocin are initiated immediately. If brisk bleeding continues, which second-line uterotonic agent is STRICTLY CONTRAINDICATED in this patient?",
+    "choices": [
+      { "k": "A", "text": "Carboprost (15-methyl PGF2α)", "why": "Correct. **Uterine atony** (#1 cause of PPH — **4 T's**: **T**one, **T**rauma, **T**issue, **T**hrombin!). **Carboprost (PGF2α)** causes **potent bronchospasm** and is **STRICTLY CONTRAINDICATED in patients with ASTHMA**!" },
+      { "k": "B", "text": "Methylergonovine (ergot alkaloid)", "why": "Wrong. Methylergonovine is safe in asthma—its classic contraindication is **HYPERTENSION / PREECLAMPSIA** (potent α-mediated vasoconstriction!)." },
+      { "k": "C", "text": "Misoprostol (PGE1)", "why": "Wrong. Misoprostol (PGE1) is **safe in both asthma and hypertension** (causes fever/diarrhea side effects, NOT bronchospasm!)." },
+      { "k": "D", "text": "Intravenous tranexamic acid (TXA)", "why": "Wrong. TXA (antifibrinolytic; blocks plasminogen activation) is a helpful **adjunct** within 3 hours of PPH onset—safe in asthma!" },
+      { "k": "E", "text": "Intrauterine balloon tamponade (Bakri balloon)", "why": "Wrong. Mechanical tamponade is a safe, effective next step for refractory uterine atony prior to surgical artery ligation/B-Lynch suture." }
+    ],
+    "correct": "A",
+    "objective": "**Uterine atony** (#1 PPH; soft boggy fundus): **bimanual massage + IV oxytocin**. Match uterotonic contraindications: **Carboprost (PGF2α) = NO in ASTHMA**; **Methylergonovine = NO in HYPERTENSION**; **Misoprostol (PGE1) = safe in both**!",
+    "chain": {
+      "clues": "Macrosomia + prolonged labor + 1,100 mL bleed + boggy uterus + asthma",
+      "step1": "PGF2α activates smooth muscle → uterine contraction AND bronchospasm",
+      "dx": "Postpartum hemorrhage (uterine atony) in asthmatic",
+      "step2": "Massage + oxytocin + TXA + misoprostol (NO carboprost!)"
+    },
+    "step1": "Recall the **4 T's of PPH**: **T**one (atony ~80% — risk: macrosomia, twins, grand multiparity, chorioamnionitis, prolonged oxytocin), **T**rauma (lacerations — *firm* uterus!), **T**issue (retained placenta), **T**hrombin (coagulopathy/DIC). Prostaglandin **F2α** contracts *bronchial* smooth muscle, whereas **E1/E2** bronchodilates/causes fever.",
+    "step2": "Stepwise PPH management: **(1) Bimanual massage + IV oxytocin + 2 large-bore IVs/type & cross**, **(2) TXA within 3 h**, **(3) Second-line uterotonics** (screen comorbidities: **NO carboprost in asthma**, **NO methylergonovine in HTN/preeclampsia**!), **(4) Bakri balloon / B-Lynch suture / uterine artery embolization / hysterectomy**.",
+    "trap": "Swapping **carboprost** (**NO asthma!**) and **methylergonovine** (**NO hypertension!**)!"
+  },
+  {
+    "id": "q-peds-intuss",
+    "packId": "ob-peds-surgery",
+    "title": "Intussusception & Pneumatic Enema",
+    "system": "GI",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 9-month-old boy is brought to the emergency department with 8 hours of intermittent, severe crying episodes during which he abruptly draws his knees to his chest, separated by periods of striking lethargy. His diaper contains mucoid dark red 'currant-jelly' stool. Exam reveals a tender, sausage-shaped mass in the right upper quadrant without guarding or peritoneal signs. Abdominal ultrasound shows a 'target sign' (concentric alternating layers).",
+    "labs": null,
+    "leadIn": "In addition to intravenous fluid resuscitation, which of the following is the MOST appropriate next step?",
+    "choices": [
+      { "k": "A", "text": "Air (pneumatic) or saline hydrostatic enema under fluoroscopy/ultrasound", "why": "Correct. **6–36 months** + **episodic knees-to-chest crying + lethargy** + **currant-jelly stools** + **RUQ sausage mass** + **'target sign' on US** = **ileocolic intussusception**! Without peritonitis or free air, **air/saline enema** is BOTH **diagnostic AND therapeutic** (~85% reduction!)." },
+      { "k": "B", "text": "Immediate exploratory laparotomy", "why": "Wrong. Reserve **surgery** for **peritonitis, perforation (free air), hemodynamic instability, failed enema reduction**, or suspected pathologic lead point (older child)." },
+      { "k": "C", "text": "Oral metronidazole and discharge", "why": "Wrong. Missing a bowel obstruction risks mesenteric ischemia, gangrene, and perforation!" },
+      { "k": "D", "text": "Upper GI contrast series", "why": "Wrong. Evaluates **malrotation with midgut volvulus** (bilious vomiting, neonate); here **ultrasound** already confirmed the ileocolic target sign." },
+      { "k": "E", "text": "Oral polyethylene glycol laxative", "why": "Wrong. Laxatives are dangerous and ineffective in mechanical intussusception." }
+    ],
+    "correct": "A",
+    "objective": "**Intussusception** (**6–36 mo**, episodic knees-to-chest pain + lethargy, **currant-jelly stool**, **RUQ sausage mass**, **'target sign' US**): treat hemodynamically stable cases (no peritonitis) with **air/saline enema**! Common infant lead point = **Peyer patch hypertrophy**.",
+    "chain": {
+      "clues": "9-mo boy + knees-to-chest + lethargy + currant-jelly + target sign",
+      "step1": "Viral/rotavirus Peyer patch hypertrophy → ileocecal telescoping & venous ischemia",
+      "dx": "Ileocolic intussusception",
+      "step2": "IV fluids + air/saline enema (surgery if peritonitis/failed)"
+    },
+    "step1": "In infants/toddlers, **idiopathic Peyer patch hypertrophy** (often post-adenovirus or **rotavirus vaccine**!) acts as the lead point at the **ileocecal junction**, telescoping ileum into cecum. In **older children / adults**, ALWAYS hunt for a **pathologic lead point** (**Meckel diverticulum, IgA vasculitis [HSP], polyp, or lymphoma/lipoma**!).",
+    "step2": "Screen with **abdominal ultrasound** ('target' / 'doughnut' sign). Resuscitate with **IV fluids**, confirm **no free air/peritonitis**, then perform **pneumatic (air) or hydrostatic (saline) enema** (note: warn parents of small recurrence risk ~5–10%!).",
+    "trap": "Operating first on a **stable** toddler without peritonitis—try the **air/saline enema** first!"
+  },
+  {
+    "id": "q-peds-epiglott",
+    "packId": "ob-peds-surgery",
+    "title": "Acute Epiglottitis Airway Priority",
+    "system": "Pulmonology",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "An unimmunized 4-year-old boy is brought in acutely ill with 6 hours of high fever (39.6°C), muffled 'hot-potato' voice, inspiratory stridor, and copious drooling. He sits upright leaning forward with his neck extended and hands braced on his knees. He is anxious and working hard to breathe.",
+    "labs": null,
+    "leadIn": "Which of the following is the MOST appropriate immediate next step?",
+    "choices": [
+      { "k": "A", "text": "Keep the child calm and transport immediately to the operating room for controlled endotracheal intubation", "why": "Correct. **Unimmunized + toxic + 4 D's (Drooling, Dysphagia, Dysphonia, Distress) + tripod position** = **acute epiglottitis** (*H. influenzae* type b)! **#1 priority = secure the airway** in the **OR** with anesthesia/ENT (tracheostomy kit ready!). Avoid agitating the child, which triggers fatal **acute laryngospasm/complete airway occlusion**!" },
+      { "k": "B", "text": "Inspect the posterior pharynx with a tongue depressor", "why": "Wrong (lethal classic trap!). Using a tongue depressor triggers gagging, laryngospasm, and sudden **complete airway obstruction**!" },
+      { "k": "C", "text": "Obtain lateral neck radiograph in radiology before airway planning", "why": "Wrong. Never leave an unstable epiglottitis child unmonitored in radiology! A **'thumbprint sign'** is helpful ONLY in *mild/stable* ambiguous cases." },
+      { "k": "D", "text": "Administer nebulized racemic epinephrine and oral dexamethasone for croup", "why": "Wrong. Treats **viral croup** (barking 'seal' cough, low-grade fever, **steeple sign** on AP X-ray, no drooling/tripoding)." },
+      { "k": "E", "text": "Draw blood cultures and start IV vancomycin while observing on room air", "why": "Wrong. Never draw blood/place IVs before airway protection in a child with severe stridor & tripoding!" }
+    ],
+    "correct": "A",
+    "objective": "**Acute epiglottitis** (unimmunized, **toxic, drooling, tripod, muffled voice**; *H. influenzae* type b **PRP capsule**): **keep calm → controlled OR intubation FIRST!** Only after airway is secured, give **IV ceftriaxone** (rifampin ppx for unimmunized household contacts!).",
+    "chain": {
+      "clues": "Unimmunized 4yo + drooling + tripod + muffled voice + stridor",
+      "step1": "Hib PRP capsule (chocolate agar: needs Factor V [NAD] & X [heme])",
+      "dx": "Acute epiglottitis",
+      "step2": "NO tongue depressor! Controlled OR intubation → IV ceftriaxone"
+    },
+    "step1": "**Hib (*Haemophilus influenzae* type b)** is a small gram-negative coccobacillus with a **polyribosylribitol phosphate (PRP) capsule** (vaccine conjugates PRP to carrier protein → T-cell dependent **IgG**!). Grows on **chocolate agar** requiring **Factor V (NAD+)** and **Factor X (hematin)**.",
+    "step2": "Distinguish **Epiglottitis** (**toxic, drooling, tripod, thumbprint sign**) vs **Croup** (*parainfluenza*, **barking cough, low-grade fever, steeple sign**, oral dexamethasone ± racemic epi). In epiglottitis: **Airway FIRST in OR** → then **IV ceftriaxone** (or cefotaxime) + vancomycin until cultures return.",
+    "trap": "Reaching for a **tongue depressor, IV stick, or X-ray trip** before securing the airway!"
+  },
+  {
+    "id": "q-surg-boerhaave",
+    "packId": "ob-peds-surgery",
+    "title": "Boerhaave Esophageal Rupture",
+    "system": "GI",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "High-Yield",
+    "stem": "A 52-year-old man presents with acute excruciating retrosternal chest pain radiating to his back immediately following several episodes of forceful retching and vomiting after heavy alcohol intake. Temperature is 38.7°C, blood pressure is 94/60 mm Hg, and pulse is 126/min. Exam reveals palpable crackling (subcutaneous emphysema) over the left neck and a crunching sound synchronized with each heartbeat (Hamman sign). Chest radiograph shows left pleural effusion and pneumomediastinum.",
+    "labs": null,
+    "leadIn": "Which diagnostic study is MOST appropriate to confirm the suspected diagnosis safely?",
+    "choices": [
+      { "k": "A", "text": "Water-soluble (Gastrografin) contrast esophagogram (or CT esophagogram)", "why": "Correct. Forceful vomiting + tearing chest pain + **subcutaneous emphysema + Hamman crunch + left pleural effusion** = **Boerhaave syndrome** (full-thickness **transmural esophageal rupture**, usually left posterolateral distal esophagus!). Confirm with **water-soluble (Gastrografin) contrast**—**NEVER barium** (leaks into mediastinum causing severe chemical **mediastinitis**!)." },
+      { "k": "B", "text": "Barium swallow esophagogram first", "why": "Wrong (classic surgery trap!). **Barium sulfate** extravasates into the mediastinum/pleura causing severe, refractory **granulomatous mediastinitis** and shock! Always start with **water-soluble Gastrografin**." },
+      { "k": "C", "text": "Emergent upper endoscopy with vigorous air insufflation", "why": "Wrong. Air insufflation worsens mediastinal contamination and tension pneumothorax; contrast CT/esophagogram is safer first!" },
+      { "k": "D", "text": "Administer IV alteplase (tPA) for suspected STEMI", "why": "Wrong. Fatal in esophageal rupture with septic shock." },
+      { "k": "E", "text": "Reassurance and oral proton pump inhibitor (Mallory-Weiss tear)", "why": "Wrong. **Mallory-Weiss** is a *partial-thickness mucosal* tear (hematemesis, **NO** subcutaneous emphysema, **NO** pneumomediastinum, **NO** shock/fever!)." }
+    ],
+    "correct": "A",
+    "objective": "**Boerhaave syndrome** (transmural rupture post-retching, **subcutaneous emphysema + Hamman crunch + left pleural effusion [↑ amylase, low pH]**): **water-soluble (Gastrografin) esophagogram** (NO barium!) → **NPO, broad-spectrum abx + antifungal, urgent surgical repair**.",
+    "chain": {
+      "clues": "Forceful vomiting + crepitus + Hamman sign + L pleural effusion",
+      "step1": "Full-thickness left posterolateral distal tear (absent serosa!)",
+      "dx": "Boerhaave syndrome (esophageal perforation)",
+      "step2": "Gastrografin (NO barium!) → NPO, IV abx, urgent surgery"
+    },
+    "step1": "The esophagus **lacks a serosal layer**, so full-thickness tears (typically **left posterolateral distal esophagus**) rapidly dump saliva, food, and gastric acid straight into the **mediastinum & left pleura** (thoracentesis shows **↑↑ salivary amylase, low pH < 6.0, food particles**!). Contrast with **Mallory-Weiss** (submucosal tear only → painless hematemesis, self-limited!).",
+    "step2": "Resuscitate immediately: **NPO, IV fluids, broad-spectrum IV antibiotics (covering anaerobes/gram−) ± fluconazole, PPI**. Confirm with **water-soluble (Gastrografin) contrast** (or CT chest with oral water-soluble contrast); definitive management = **urgent surgical repair** (or endoscopic stenting in select stable patients).",
+    "trap": "Choosing **barium swallow** (causes severe mediastinitis!) or confusing **Boerhaave** (transmural, crepitus, sepsis) with **Mallory-Weiss** (mucosal tear, hematemesis, stable)."
+  },
+  {
+    "id": "q-surg-sbo",
+    "packId": "ob-peds-surgery",
+    "title": "Uncomplicated Small Bowel Obstruction",
+    "system": "GI",
+    "focus": "Step 1 + 2 CK",
+    "difficulty": "Moderate",
+    "stem": "A 61-year-old woman who underwent open appendectomy and total abdominal hysterectomy years ago presents with 18 hours of crampy periumbilical pain, bilious vomiting, abdominal distension, and inability to pass flatus. Temperature is 37.1°C, blood pressure is 128/80 mm Hg, and pulse is 92/min. Exam shows hyperactive high-pitched tinkling bowel sounds and mild diffuse tenderness without rebound or guarding. WBC is 9,400/mm³ and lactate is 1.1 mmol/L. Upright abdominal X-ray shows dilated loops of small bowel (> 3 cm) with multiple air-fluid levels and no free air under the diaphragm.",
+    "labs": null,
+    "leadIn": "What is the MOST common cause of this condition in adults, and what is the MOST appropriate initial management?",
+    "choices": [
+      { "k": "A", "text": "Postoperative adhesions; NPO, NG tube decompression, and IV isotonic fluid resuscitation", "why": "Correct. Prior abdominal surgeries + crampy pain + bilious vomiting + **dilated small bowel (> 3 cm) with air-fluid levels** = **SBO** (most common adult cause: **postoperative adhesions**!). With **normal vitals, normal WBC/lactate, NO peritonitis, and NO free air**, start **conservative management: NPO + NG tube suction + IV fluids/electrolytes**!" },
+      { "k": "B", "text": "Incarcerated hernia; immediate exploratory laparotomy", "why": "Wrong. Emergent **laparotomy** is required for **strangulation / ischemia** (**fever, tachycardia, rebound/guarding, ↑ WBC, ↑ lactate, free air**) or **complete closed-loop obstruction**—not stable adhesive partial SBO!" },
+      { "k": "C", "text": "Colorectal carcinoma; oral polyethylene glycol bowel prep", "why": "Wrong. Never give oral laxatives/bowel prep in mechanical bowel obstruction (risks perforation!), and colorectal cancer causes **large** bowel obstruction (peripheral dilated colon > 6 cm with haustra)." },
+      { "k": "D", "text": "Opioid-induced ileus; prescribe high-dose loperamide", "why": "Wrong. Loperamide worsens obstruction; distinguish **adynamic ileus** (silent bowel sounds, uniform air throughout small + large bowel) from **SBO** (high-pitched tinkling, decompressed distal colon)." },
+      { "k": "E", "text": "Postoperative adhesions; discharge home on clear liquid diet", "why": "Wrong. Active SBO requires inpatient **NPO, NG decompression, IV fluid resuscitation**, and serial abdominal exams." }
+    ],
+    "correct": "A",
+    "objective": "**Adhesions** = #1 cause of adult **SBO** (dilated SB > 3 cm, air-fluid levels, tinkling sounds). **Stable / no peritonitis**: **NPO + NG tube + IV fluids**; **strangulation / peritonitis / ↑ lactate / free air**: **emergent surgery**!",
+    "chain": {
+      "clues": "Prior surgeries, bilious vomit, tinkling sounds, air-fluid levels, lactate 1.1",
+      "step1": "Fibrous peritoneal bands kink SB → proximal dilation & 3rd-spacing",
+      "dx": "Uncomplicated adhesive small bowel obstruction (SBO)",
+      "step2": "NPO + NG decompression + IV fluids + serial exams"
+    },
+    "step1": "Causes of SBO (**'A-H-N'**): **A**dhesions (#1 in US/prior surgery), **H**ernias (#2; check groin!), **N**eoplasms (#3). Vomiting + third-spacing into bowel lumen causes **hypochloremic, hypokalemic metabolic alkalosis**; watch for **rising lactate** (bowel ischemia → metabolic acidosis!).",
+    "step2": "Confirm **no strangulation** (CT with IV contrast shows transition point & rules out closed-loop/ischemia). Treat stable partial adhesive SBO conservatively (**NPO, NG tube, IV NS/LR, electrolyte repletion, serial exams**)—most resolve within 48–72 hours! **Operate emergently** for **peritonitis, fever, ↑ WBC, ↑ lactate, free air, or closed-loop obstruction**.",
+    "trap": "Rushing straight to the OR when **vitals, WBC, lactate, and exam** show **zero signs of strangulation**!"
+  }
+]
